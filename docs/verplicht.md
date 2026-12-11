@@ -11,6 +11,8 @@ Legenda:
 - **O**: Optioneel
 - **C**: Condioneel (verplicht onder bepaalde voorwaarden, deze voorwaarden worden in de tabellen weergegeven)
 
+De verplichtheid in de tabellen gaat over het opnemen van objecten in de registratie. Een regel zonder type of subtype geldt voor alle objecten van dat objecttype of type. De regel `Verharding` met verplichtheid **V** betekent dus dat alle verhardingen moeten worden opgenomen, en niet dat een verharding zonder type mag voorkomen. Of de attributen `type` en `subtype` zelf een waarde moeten hebben, volgt uit de kardinaliteit van die attributen in het gegevensmodel.
+
 ### Kern
 
 | Objecttype         | Verplichtheid |

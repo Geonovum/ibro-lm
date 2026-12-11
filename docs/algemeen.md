@@ -34,6 +34,8 @@ Ieder object in de IBRO wordt getypeerd naar een <a data-cite="MIM12#objecttype"
 
 In sommige gevallen is een `subtype` verplicht, bijvoorbeeld bij het objecttype `Pand`. In andere gevallen is een `subtype` optioneel, zoals bij het objecttype `OverigeConstructie`. Wanneer een object een verplicht `subtype` heeft is het `type` afleidbaar uit het `subtype`. In andere gevallen is het `type` niet afleidbaar uit het `subtype`.
 
+Als `type` of `subtype` bij een objecttype verplicht is, moet ieder object van dat objecttype een waarde voor dat attribuut hebben. Een object zonder die waarde voldoet niet aan IMIBRO. Het model kent voor deze attributen geen lege of onbekende waarde.
+
 ## Levensfasen
 
 Om het beheer en gebruik van objecten in de IBRO te ondersteunen, wordt gewerkt met het concept van levensfasen. Een levensfase geeft aan in welke ontwikkelings- of gebruikstoestand een object zich bevindt. Dit is essentieel om verschillende gebruikerswensen rondom tijdreizen en het raadplegen van de registratie te kunnen faciliteren.
