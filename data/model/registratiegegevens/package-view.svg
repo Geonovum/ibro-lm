@@ -1,0 +1,365 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1453 761" width="1453" height="761" role="group" aria-label="Package View (Registratiegegevens)" font-family="Inter, ui-sans-serif, system-ui, -apple-system, &apos;Segoe UI&apos;, Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="md-5c7964b9-c9c2-3974-9063-28ecfb424dfe-triangle-filled" markerWidth="20" markerHeight="20" refX="20" refY="10" orient="auto" markerUnits="strokeWidth">
+      <line x1="16" y1="10" x2="20" y2="10" fill="none" stroke="white" stroke-width="2"/>
+      <path d="M 6 4 L 19 10 L 6 16 L 10 10 Z" fill="#4b5563" stroke="#4b5563" stroke-width="1"/>
+    </marker>
+    <marker id="md-5c7964b9-c9c2-3974-9063-28ecfb424dfe-triangle-hollow" markerWidth="24" markerHeight="24" refX="24" refY="12" orient="auto" markerUnits="strokeWidth">
+      <line x1="20" y1="12" x2="24" y2="12" fill="none" stroke="white" stroke-width="2"/>
+      <path d="M 6 2 L 22 12 L 6 22 Z" fill="white" stroke="#4b5563" stroke-width="2"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1453" height="761" fill="#ffffff"/>
+  <g data-md-element="5717564e-3278-4820-9f32-90632a82e136">
+    <a href="#informatiemodel_imibro_logisch_domein_registratiegegevens_objecttype_registratie_relatiesoort_verantwoordelijke_partij">
+      <title>⁨«Relatiesoort» verantwoordelijkePartij⁩ (⁨Registratie⁩ → ⁨Actor⁩)</title>
+      <desc>⁨Registratie⁩: ⁨0..*⁩; ⁨Actor⁩: ⁨1⁩</desc>
+      <path d="M421.25 255.5L421.25 95.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-5c7964b9-c9c2-3974-9063-28ecfb424dfe-triangle-filled)"/>
+      <path d="M421.25 255.5L421.25 95.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="b9afd679-0d8e-43b9-83c2-1013dca5d124">
+    <a href="#informatiemodel_imibro_logisch_domein_registratiegegevens_objecttype_registratie_relatiesoort_primaire_bron">
+      <title>⁨«Relatiesoort» primaireBron⁩ (⁨Registratie⁩ → ⁨Bronentiteit⁩)</title>
+      <desc>⁨Registratie⁩: ⁨0..*⁩; ⁨Bronentiteit⁩: ⁨0..1⁩</desc>
+      <path d="M637.25 255.5L637.25 122.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-5c7964b9-c9c2-3974-9063-28ecfb424dfe-triangle-filled)"/>
+      <path d="M637.25 255.5L637.25 122.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="0e09ffca-0ddb-43d5-a964-27c1f41951cf">
+    <a href="#informatiemodel_imibro_logisch_domein_registratiegegevens_objecttype_brondocument_generalisatie_bronentiteit">
+      <title>⁨«Generalisatie»⁩ (⁨Brondocument⁩ → ⁨Bronentiteit⁩)</title>
+      <path d="M834.25 305.5L834.25 122.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-5c7964b9-c9c2-3974-9063-28ecfb424dfe-triangle-hollow)"/>
+      <path d="M834.25 305.5L834.25 122.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="99c8e6aa-271b-4254-b237-6f9a613d9232">
+    <a href="#informatiemodel_imibro_logisch_domein_registratiegegevens_objecttype_overheidsorganisatie_generalisatie_organisatie">
+      <title>⁨«Generalisatie»⁩ (⁨Overheidsorganisatie⁩ → ⁨Organisatie⁩)</title>
+      <path d="M180.25 598.5L180.25 391.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-5c7964b9-c9c2-3974-9063-28ecfb424dfe-triangle-hollow)"/>
+      <path d="M180.25 598.5L180.25 391.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="b78ccdf6-efb8-4023-8913-2e571a434021">
+    <a href="#informatiemodel_imibro_logisch_domein_kern_objecttype_object_relatiesoort_geregistreerd_met">
+      <title>⁨«Relatiesoort» geregistreerdMet {id}⁩ (⁨Object⁩ → ⁨Registratie⁩)</title>
+      <desc>⁨Object⁩: ⁨1⁩; ⁨Registratie⁩: ⁨1 «Relatierol doel»⁩</desc>
+      <path d="M531.25 600.5L531.25 477.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-5c7964b9-c9c2-3974-9063-28ecfb424dfe-triangle-filled)"/>
+      <path d="M531.25 600.5L531.25 477.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="3b8a4723-677d-4a5b-9af1-78c9303c06db">
+    <a href="#informatiemodel_imibro_logisch_domein_registratiegegevens_objecttype_organisatie_generalisatie_actor">
+      <title>⁨«Generalisatie»⁩ (⁨Organisatie⁩ → ⁨Actor⁩)</title>
+      <path d="M211.25 342.5L211.25 95.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-5c7964b9-c9c2-3974-9063-28ecfb424dfe-triangle-hollow)"/>
+      <path d="M211.25 342.5L211.25 95.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="5717564e-3278-4820-9f32-90632a82e136">
+    <a href="#informatiemodel_imibro_logisch_domein_registratiegegevens_objecttype_registratie_relatiesoort_verantwoordelijke_partij">
+      <title>⁨«Relatiesoort» verantwoordelijkePartij⁩ (⁨Registratie⁩ → ⁨Actor⁩)</title>
+      <g>
+        <rect x="361.13" y="157.5" width="120.52" height="36.38" fill="#ffffff"/>
+        <text x="384.78" y="170.5" font-size="10.8" fill="#000000" textLength="73.2" lengthAdjust="spacingAndGlyphs">«Relatiesoort»</text>
+        <text x="363.13" y="186.69" font-size="10.8" fill="#000000" textLength="116.52" lengthAdjust="spacingAndGlyphs">verantwoordelijkePartij</text>
+      </g>
+      <g>
+        <text x="431.63" y="249.5" font-size="10.8" fill="#000000" textLength="18.17" lengthAdjust="spacingAndGlyphs">0..*</text>
+      </g>
+      <g>
+        <text x="407.63" y="107.5" font-size="10.8" fill="#000000" textLength="4.41" lengthAdjust="spacingAndGlyphs">1</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="b9afd679-0d8e-43b9-83c2-1013dca5d124">
+    <a href="#informatiemodel_imibro_logisch_domein_registratiegegevens_objecttype_registratie_relatiesoort_primaire_bron">
+      <title>⁨«Relatiesoort» primaireBron⁩ (⁨Registratie⁩ → ⁨Bronentiteit⁩)</title>
+      <g>
+        <rect x="598.88" y="170.75" width="77.2" height="36.38" fill="#ffffff"/>
+        <text x="600.88" y="183.75" font-size="10.8" fill="#000000" textLength="73.2" lengthAdjust="spacingAndGlyphs">«Relatiesoort»</text>
+        <text x="604.72" y="199.94" font-size="10.8" fill="#000000" textLength="65.52" lengthAdjust="spacingAndGlyphs">primaireBron</text>
+      </g>
+      <g>
+        <text x="647.38" y="249.5" font-size="10.8" fill="#000000" textLength="18.17" lengthAdjust="spacingAndGlyphs">0..*</text>
+      </g>
+      <g>
+        <text x="611.38" y="134" font-size="10.8" fill="#000000" textLength="16.22" lengthAdjust="spacingAndGlyphs">0..1</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="0e09ffca-0ddb-43d5-a964-27c1f41951cf">
+    <a href="#informatiemodel_imibro_logisch_domein_registratiegegevens_objecttype_brondocument_generalisatie_bronentiteit">
+      <title>⁨«Generalisatie»⁩ (⁨Brondocument⁩ → ⁨Bronentiteit⁩)</title>
+      <g>
+        <rect x="793.13" y="203.75" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="795.13" y="216.75" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="99c8e6aa-271b-4254-b237-6f9a613d9232">
+    <a href="#informatiemodel_imibro_logisch_domein_registratiegegevens_objecttype_overheidsorganisatie_generalisatie_organisatie">
+      <title>⁨«Generalisatie»⁩ (⁨Overheidsorganisatie⁩ → ⁨Organisatie⁩)</title>
+      <g>
+        <rect x="139" y="523" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="141" y="536" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="b78ccdf6-efb8-4023-8913-2e571a434021">
+    <a href="#informatiemodel_imibro_logisch_domein_kern_objecttype_object_relatiesoort_geregistreerd_met">
+      <title>⁨«Relatiesoort» geregistreerdMet {id}⁩ (⁨Object⁩ → ⁨Registratie⁩)</title>
+      <g>
+        <rect x="474" y="515" width="113.59" height="36.38" fill="#ffffff"/>
+        <text x="494.19" y="528" font-size="10.8" fill="#000000" textLength="73.2" lengthAdjust="spacingAndGlyphs">«Relatiesoort»</text>
+        <text x="476" y="544.19" font-size="10.8" fill="#000000" textLength="109.59" lengthAdjust="spacingAndGlyphs">geregistreerdMet {id}</text>
+      </g>
+      <g>
+        <text x="541" y="489.5" font-size="10.8" fill="#000000" textLength="84.8" lengthAdjust="spacingAndGlyphs">«Relatierol doel»</text>
+      </g>
+      <g>
+        <text x="541" y="594.5" font-size="10.8" fill="#000000" textLength="4.41" lengthAdjust="spacingAndGlyphs">1</text>
+      </g>
+      <g>
+        <text x="517" y="489.5" font-size="10.8" fill="#000000" textLength="4.41" lengthAdjust="spacingAndGlyphs">1</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="3b8a4723-677d-4a5b-9af1-78c9303c06db">
+    <a href="#informatiemodel_imibro_logisch_domein_registratiegegevens_objecttype_organisatie_generalisatie_actor">
+      <title>⁨«Generalisatie»⁩ (⁨Organisatie⁩ → ⁨Actor⁩)</title>
+      <g>
+        <rect x="169.88" y="208.75" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="171.88" y="221.75" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="9690c259-daa2-4bb4-ae7d-c344a09aac90">
+    <a href="#informatiemodel_imibro_logisch_domein_kern_objecttype_object">
+      <title>Object</title>
+      <rect x="391" y="600.5" width="280" height="138" rx="2" fill="#f5f7fd"/>
+      <rect x="391.5" y="601" width="279" height="137" rx="1.5" fill="none" stroke="#66718b" stroke-width="1"/>
+      <rect x="392" y="601.5" width="278" height="63.5" fill="#66718b"/>
+      <line x1="392" y1="664.5" x2="670" y2="664.5" stroke="#66718b" stroke-width="1"/>
+      <text x="494.05" y="617.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="502.72" y="638.5" font-size="18" font-weight="500" font-style="italic" fill="#ffffff" textLength="56.56" lengthAdjust="spacingAndGlyphs">Object</text>
+      <text x="499.34" y="656" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="63.31" lengthAdjust="spacingAndGlyphs">(from Kern)</text>
+      <text x="400" y="685" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+    </a>
+    <g data-md-element="639c91eb-eb30-4ced-81fe-91f174def78a">
+      <a href="#informatiemodel_imibro_logisch_domein_kern_objecttype_object_attribuutsoort_identificatie">
+        <title>identificatie</title>
+        <text x="400" y="704" font-size="14" font-weight="600" fill="#000000" textLength="80.27" lengthAdjust="spacingAndGlyphs">identificatie</text>
+        <text x="480.27" y="704" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="488.73" y="704" font-size="14" fill="#000000" textLength="104.59" lengthAdjust="spacingAndGlyphs">CharacterString</text>
+        <text x="597.33" y="704" font-size="14" fill="#000000" textLength="23.91" lengthAdjust="spacingAndGlyphs">{id}</text>
+      </a>
+    </g>
+    <g data-md-element="7b71faa2-b4c5-4d6d-856b-ef89e452d77e">
+      <a href="#informatiemodel_imibro_logisch_domein_kern_objecttype_object_attribuutsoort_domein">
+        <title>domein</title>
+        <text x="400" y="724" font-size="14" font-weight="600" fill="#000000" textLength="50.38" lengthAdjust="spacingAndGlyphs">domein</text>
+        <text x="450.38" y="724" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="458.84" y="724" font-size="14" fill="#000000" textLength="104.59" lengthAdjust="spacingAndGlyphs">CharacterString</text>
+        <text x="567.44" y="724" font-size="14" fill="#000000" textLength="23.91" lengthAdjust="spacingAndGlyphs">{id}</text>
+      </a>
+    </g>
+  </g>
+  <g data-md-element="475c4d38-c9c8-4564-8e01-2d36284d6b6e">
+    <a href="#informatiemodel_imibro_logisch_domein_registratiegegevens_objecttype_registratie">
+      <title>Registratie</title>
+      <rect x="389.5" y="255.5" width="283" height="222" rx="2" fill="#f5f7fd"/>
+      <rect x="390" y="256" width="282" height="221" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="390.5" y="256.5" width="281" height="47.5" fill="#4f73cc"/>
+      <line x1="390.5" y1="303.5" x2="671.5" y2="303.5" stroke="#4f73cc" stroke-width="1"/>
+      <text x="494.05" y="272.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="485.08" y="293.5" font-size="18" font-weight="500" fill="#ffffff" textLength="91.84" lengthAdjust="spacingAndGlyphs">Registratie</text>
+      <text x="398.5" y="324" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+    </a>
+    <g data-md-element="3cc1db8f-cd45-46dc-b1f9-6d00ee6f040c">
+      <a href="#informatiemodel_imibro_logisch_domein_registratiegegevens_objecttype_registratie_attribuutsoort_versie">
+        <title>versie</title>
+        <text x="398.5" y="343" font-size="14" font-weight="600" fill="#000000" textLength="41.44" lengthAdjust="spacingAndGlyphs">versie</text>
+        <text x="439.94" y="343" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="448.41" y="343" font-size="14" fill="#000000" textLength="104.59" lengthAdjust="spacingAndGlyphs">CharacterString</text>
+      </a>
+    </g>
+    <g data-md-element="417cce76-6c88-4a01-9dcd-a3c671d5df08">
+      <a href="#informatiemodel_imibro_logisch_domein_registratiegegevens_objecttype_registratie_attribuutsoort_status">
+        <title>status</title>
+        <text x="398.5" y="363" font-size="14" font-weight="600" fill="#000000" textLength="41.95" lengthAdjust="spacingAndGlyphs">status</text>
+        <text x="440.45" y="363" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="448.92" y="363" font-size="14" fill="#000000" textLength="111.92" lengthAdjust="spacingAndGlyphs">StatusRegistratie</text>
+      </a>
+    </g>
+    <g data-md-element="c0a12164-01e4-41e1-b87c-0b050d4c0254">
+      <a href="#informatiemodel_imibro_logisch_domein_registratiegegevens_objecttype_registratie_attribuutsoort_begin_geldigheid">
+        <title>beginGeldigheid</title>
+        <text x="398.5" y="383" font-size="14" font-weight="600" fill="#000000" textLength="110.84" lengthAdjust="spacingAndGlyphs">beginGeldigheid</text>
+        <text x="509.34" y="383" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="517.81" y="383" font-size="14" fill="#000000" textLength="30.58" lengthAdjust="spacingAndGlyphs">Date</text>
+      </a>
+    </g>
+    <g data-md-element="8fe8c27b-0720-4d65-a9ac-0674d8807a68">
+      <a href="#informatiemodel_imibro_logisch_domein_registratiegegevens_objecttype_registratie_attribuutsoort_eind_geldigheid">
+        <title>eindGeldigheid</title>
+        <text x="398.5" y="403" font-size="14" font-weight="600" fill="#000000" textLength="102.09" lengthAdjust="spacingAndGlyphs">eindGeldigheid</text>
+        <text x="500.59" y="403" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="509.06" y="403" font-size="14" fill="#000000" textLength="30.58" lengthAdjust="spacingAndGlyphs">Date</text>
+        <text x="543.64" y="403" font-size="14" fill="#000000" textLength="31.25" lengthAdjust="spacingAndGlyphs">[0..1]</text>
+      </a>
+    </g>
+    <g data-md-element="b4782980-efae-4550-b236-8e681d9798b1">
+      <a href="#informatiemodel_imibro_logisch_domein_registratiegegevens_objecttype_registratie_attribuutsoort_tijdstip_registratie">
+        <title>tijdstipRegistratie</title>
+        <text x="398.5" y="423" font-size="14" font-weight="600" fill="#000000" textLength="118.69" lengthAdjust="spacingAndGlyphs">tijdstipRegistratie</text>
+        <text x="517.19" y="423" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="525.66" y="423" font-size="14" fill="#000000" textLength="62.34" lengthAdjust="spacingAndGlyphs">DateTime</text>
+      </a>
+    </g>
+    <g data-md-element="b0c749dc-29ee-4e30-a034-e90736a49cca">
+      <a href="#informatiemodel_imibro_logisch_domein_registratiegegevens_objecttype_registratie_attribuutsoort_eind_registratie">
+        <title>eindRegistratie</title>
+        <text x="398.5" y="443" font-size="14" font-weight="600" fill="#000000" textLength="101.89" lengthAdjust="spacingAndGlyphs">eindRegistratie</text>
+        <text x="500.39" y="443" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="508.86" y="443" font-size="14" fill="#000000" textLength="62.34" lengthAdjust="spacingAndGlyphs">DateTime</text>
+        <text x="575.2" y="443" font-size="14" fill="#000000" textLength="31.25" lengthAdjust="spacingAndGlyphs">[0..1]</text>
+      </a>
+    </g>
+    <g data-md-element="b8df0011-8084-4775-8324-48e7130777fe">
+      <a href="#informatiemodel_imibro_logisch_domein_registratiegegevens_objecttype_registratie_attribuutsoort_indicatie_object_geconstateerd">
+        <title>indicatieObjectGeconstateerd</title>
+        <text x="398.5" y="463" font-size="14" font-weight="600" fill="#000000" textLength="202.48" lengthAdjust="spacingAndGlyphs">indicatieObjectGeconstateerd</text>
+        <text x="600.98" y="463" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="609.45" y="463" font-size="14" fill="#000000" textLength="53.78" lengthAdjust="spacingAndGlyphs">Boolean</text>
+      </a>
+    </g>
+  </g>
+  <g data-md-element="82427750-fd66-407a-888e-1d21076124d3">
+    <a href="#informatiemodel_imibro_logisch_domein_registratiegegevens_objecttype_overheidsorganisatie">
+      <title>Overheidsorganisatie</title>
+      <rect x="20" y="598.5" width="321.42" height="142" rx="2" fill="#f5f7fd"/>
+      <rect x="20.5" y="599" width="320.42" height="141" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="21" y="599.5" width="319.42" height="47.5" fill="#4f73cc"/>
+      <line x1="21" y1="646.5" x2="340.42" y2="646.5" stroke="#4f73cc" stroke-width="1"/>
+      <text x="143.75" y="615.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="88.83" y="636.5" font-size="18" font-weight="500" fill="#ffffff" textLength="183.77" lengthAdjust="spacingAndGlyphs">Overheidsorganisatie</text>
+      <text x="29" y="667" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+    </a>
+    <g data-md-element="da225da5-f3ab-44a1-bbfe-7ccfb6f75120">
+      <a href="#informatiemodel_imibro_logisch_domein_registratiegegevens_objecttype_overheidsorganisatie_attribuutsoort_naam">
+        <title>naam</title>
+        <text x="29" y="686" font-size="14" font-weight="600" fill="#000000" textLength="37.25" lengthAdjust="spacingAndGlyphs">naam</text>
+        <text x="66.25" y="686" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="74.72" y="686" font-size="14" fill="#000000" textLength="104.59" lengthAdjust="spacingAndGlyphs">CharacterString</text>
+      </a>
+    </g>
+    <g data-md-element="2b5609d1-e064-416a-9a8d-f60573f8d616">
+      <a href="#informatiemodel_imibro_logisch_domein_registratiegegevens_objecttype_overheidsorganisatie_attribuutsoort_officiele_naam_incl_soort">
+        <title>officieleNaamInclSoort</title>
+        <text x="29" y="706" font-size="14" font-weight="600" fill="#000000" textLength="155.11" lengthAdjust="spacingAndGlyphs">officieleNaamInclSoort</text>
+        <text x="184.11" y="706" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="192.58" y="706" font-size="14" fill="#000000" textLength="104.59" lengthAdjust="spacingAndGlyphs">CharacterString</text>
+        <text x="301.17" y="706" font-size="14" fill="#000000" textLength="31.25" lengthAdjust="spacingAndGlyphs">[0..1]</text>
+      </a>
+    </g>
+    <g data-md-element="b3d86618-f6cf-4319-9b58-645b4cd10fea">
+      <a href="#informatiemodel_imibro_logisch_domein_registratiegegevens_objecttype_overheidsorganisatie_attribuutsoort_organisatiecode">
+        <title>organisatiecode</title>
+        <text x="29" y="726" font-size="14" font-weight="600" fill="#000000" textLength="109.13" lengthAdjust="spacingAndGlyphs">organisatiecode</text>
+        <text x="138.13" y="726" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="146.59" y="726" font-size="14" fill="#000000" textLength="104.59" lengthAdjust="spacingAndGlyphs">CharacterString</text>
+      </a>
+    </g>
+  </g>
+  <g data-md-element="e5943198-bdf4-4bf6-95e2-13b5a5c2f7a1">
+    <a href="#informatiemodel_imibro_logisch_domein_registratiegegevens_objecttype_organisatie">
+      <title>Organisatie</title>
+      <rect x="40.5" y="342" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="41" y="342.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="41.5" y="343" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="143.55" y="359" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="131.34" y="380" font-size="18" font-weight="500" font-style="italic" fill="#ffffff" textLength="98.31" lengthAdjust="spacingAndGlyphs">Organisatie</text>
+    </a>
+  </g>
+  <g data-md-element="1c248bb5-f940-40e7-a41f-497e992e6dca">
+    <a href="#informatiemodel_imibro_logisch_domein_registratiegegevens_objecttype_brondocument">
+      <title>Brondocument</title>
+      <rect x="722.5" y="305.5" width="280" height="122" rx="2" fill="#f5f7fd"/>
+      <rect x="723" y="306" width="279" height="121" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="723.5" y="306.5" width="278" height="47.5" fill="#4f73cc"/>
+      <line x1="723.5" y1="353.5" x2="1001.5" y2="353.5" stroke="#4f73cc" stroke-width="1"/>
+      <text x="825.55" y="322.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="799.06" y="343.5" font-size="18" font-weight="500" fill="#ffffff" textLength="126.88" lengthAdjust="spacingAndGlyphs">Brondocument</text>
+      <text x="731.5" y="374" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+    </a>
+    <g data-md-element="4b0adb24-57a8-422b-ac2c-ed2de08b2ecf">
+      <a href="#informatiemodel_imibro_logisch_domein_registratiegegevens_objecttype_brondocument_attribuutsoort_documentnummer">
+        <title>documentnummer</title>
+        <text x="731.5" y="393" font-size="14" font-weight="600" fill="#000000" textLength="124.58" lengthAdjust="spacingAndGlyphs">documentnummer</text>
+        <text x="856.08" y="393" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="864.55" y="393" font-size="14" fill="#000000" textLength="104.59" lengthAdjust="spacingAndGlyphs">CharacterString</text>
+      </a>
+    </g>
+    <g data-md-element="0542d9e2-ce2d-4dff-8c16-b39601de77e9">
+      <a href="#informatiemodel_imibro_logisch_domein_registratiegegevens_objecttype_brondocument_attribuutsoort_documentdatum">
+        <title>documentdatum</title>
+        <text x="731.5" y="413" font-size="14" font-weight="600" fill="#000000" textLength="111.14" lengthAdjust="spacingAndGlyphs">documentdatum</text>
+        <text x="842.64" y="413" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="851.11" y="413" font-size="14" fill="#000000" textLength="30.58" lengthAdjust="spacingAndGlyphs">Date</text>
+      </a>
+    </g>
+  </g>
+  <g data-md-element="90760f1e-4b35-4301-bbd0-9310c761d986">
+    <a href="#informatiemodel_imibro_logisch_domein_registratiegegevens_objecttype_bronentiteit">
+      <title>Bronentiteit</title>
+      <rect x="596" y="20" width="280" height="102" rx="2" fill="#f5f7fd"/>
+      <rect x="596.5" y="20.5" width="279" height="101" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="597" y="21" width="278" height="47.5" fill="#4f73cc"/>
+      <line x1="597" y1="68" x2="875" y2="68" stroke="#4f73cc" stroke-width="1"/>
+      <text x="699.05" y="37" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="686.3" y="58" font-size="18" font-weight="500" font-style="italic" fill="#ffffff" textLength="99.39" lengthAdjust="spacingAndGlyphs">Bronentiteit</text>
+      <text x="605" y="88.5" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+    </a>
+    <g data-md-element="f0848a65-f30a-4302-ba85-9eb0963aa3a8">
+      <a href="#informatiemodel_imibro_logisch_domein_registratiegegevens_objecttype_bronentiteit_attribuutsoort_identificatie">
+        <title>identificatie</title>
+        <text x="605" y="107.5" font-size="14" font-weight="600" fill="#000000" textLength="80.27" lengthAdjust="spacingAndGlyphs">identificatie</text>
+        <text x="685.27" y="107.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="693.73" y="107.5" font-size="14" fill="#000000" textLength="104.59" lengthAdjust="spacingAndGlyphs">CharacterString</text>
+      </a>
+    </g>
+  </g>
+  <g data-md-element="6a4616e5-d6f6-4977-ac4e-6e509c3ac239">
+    <a href="#informatiemodel_imibro_logisch_domein_registratiegegevens_objecttype_actor">
+      <title>Actor</title>
+      <rect x="176.5" y="46.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="177" y="47" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="177.5" y="47.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="279.55" y="63.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="293.09" y="84.5" font-size="18" font-weight="500" font-style="italic" fill="#ffffff" textLength="46.8" lengthAdjust="spacingAndGlyphs">Actor</text>
+    </a>
+  </g>
+  <g data-md-element="8cddb096-c961-4b5b-b9f3-75d29fd1dc2a">
+    <a href="#informatiemodel_imibro_logisch_domein_registratiegegevens_enumeratie_status_registratie">
+      <title>StatusRegistratie</title>
+      <rect x="1152.5" y="20" width="280" height="106" rx="2" fill="#f5f7fd"/>
+      <rect x="1153" y="20.5" width="279" height="105" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="1153.5" y="21" width="278" height="47.5" fill="#4f73cc"/>
+      <line x1="1153.5" y1="68" x2="1431.5" y2="68" stroke="#4f73cc" stroke-width="1"/>
+      <text x="1254.61" y="37" font-size="12" font-weight="300" fill="#ffffff" textLength="75.78" lengthAdjust="spacingAndGlyphs">«Enumeratie»</text>
+      <text x="1219.22" y="58" font-size="18" font-weight="500" fill="#ffffff" textLength="146.55" lengthAdjust="spacingAndGlyphs">StatusRegistratie</text>
+    </a>
+    <g data-md-element="6508f3c3-096a-4070-a49d-b2ed8e823b6a">
+      <a href="#informatiemodel_imibro_logisch_domein_registratiegegevens_enumeratie_status_registratie_enumeratiewaarde_actief">
+        <title>Actief</title>
+        <text x="1161.5" y="91.5" font-size="14" font-weight="600" fill="#000000" textLength="40.45" lengthAdjust="spacingAndGlyphs">Actief</text>
+      </a>
+    </g>
+    <g data-md-element="0b76cd6e-910a-4e7a-a13d-1749ef8225a2">
+      <a href="#informatiemodel_imibro_logisch_domein_registratiegegevens_enumeratie_status_registratie_enumeratiewaarde_afgevoerd">
+        <title>Afgevoerd</title>
+        <text x="1161.5" y="111.5" font-size="14" font-weight="600" fill="#000000" textLength="70.73" lengthAdjust="spacingAndGlyphs">Afgevoerd</text>
+      </a>
+    </g>
+  </g>
+</svg>

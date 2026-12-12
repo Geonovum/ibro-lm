@@ -1,0 +1,302 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1740 805" width="1740" height="805" role="group" aria-label="Package View (Groen)" font-family="Inter, ui-sans-serif, system-ui, -apple-system, &apos;Segoe UI&apos;, Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="md-e87ef4ce-27d9-308b-86c6-6ac100680590-triangle-hollow" markerWidth="24" markerHeight="24" refX="24" refY="12" orient="auto" markerUnits="strokeWidth">
+      <line x1="20" y1="12" x2="24" y2="12" fill="none" stroke="white" stroke-width="2"/>
+      <path d="M 6 2 L 22 12 L 6 22 Z" fill="white" stroke="#4b5563" stroke-width="2"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1740" height="805" fill="#ffffff"/>
+  <g data-md-element="c548d8d1-41ef-4184-910f-2cf6f030afb6">
+    <a href="#informatiemodel_imibro_logisch_domein_groen_objecttype_begroeiing_generalisatie_reeel_object">
+      <title>⁨«Generalisatie»⁩ (⁨Begroeiing⁩ → ⁨ReeelObject⁩)</title>
+      <path d="M655 486.5L655 381.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-e87ef4ce-27d9-308b-86c6-6ac100680590-triangle-hollow)"/>
+      <path d="M655 486.5L655 381.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="59900758-7489-463a-9469-38bd9281b253">
+    <a href="#informatiemodel_imibro_logisch_domein_kern_objecttype_reeel_object_generalisatie_object">
+      <title>⁨«Generalisatie»⁩ (⁨ReeelObject⁩ → ⁨Object⁩)</title>
+      <path d="M655 263.5L655 158.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-e87ef4ce-27d9-308b-86c6-6ac100680590-triangle-hollow)"/>
+      <path d="M655 263.5L655 158.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="51c16c97-6f6a-4d17-a46f-1d3de268fec1">
+    <a href="#informatiemodel_imibro_logisch_domein_groen_objecttype_overige_begroeiing_generalisatie_begroeiing">
+      <title>⁨«Generalisatie»⁩ (⁨OverigeBegroeiing⁩ → ⁨Begroeiing⁩)</title>
+      <path d="M160 662.5L 160,580.5Q 160,575.5 165,575.5L 545,575.5Q 550,575.5 550,570.5L550 535.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-e87ef4ce-27d9-308b-86c6-6ac100680590-triangle-hollow)"/>
+      <path d="M160 662.5L 160,580.5Q 160,575.5 165,575.5L 545,575.5Q 550,575.5 550,570.5L550 535.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="84410bd5-3e3a-431b-946b-140215392666">
+    <a href="#informatiemodel_imibro_logisch_domein_groen_objecttype_bos_generalisatie_begroeiing">
+      <title>⁨«Generalisatie»⁩ (⁨Bos⁩ → ⁨Begroeiing⁩)</title>
+      <path d="M490 662.5L 490,590.5Q 490,585.5 495,585.5L 615,585.5Q 620,585.5 620,580.5L620 535.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-e87ef4ce-27d9-308b-86c6-6ac100680590-triangle-hollow)"/>
+      <path d="M490 662.5L 490,590.5Q 490,585.5 495,585.5L 615,585.5Q 620,585.5 620,580.5L620 535.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="75ec61cf-3e8c-4b77-8081-be2f38108da2">
+    <a href="#informatiemodel_imibro_logisch_domein_groen_objecttype_boom_generalisatie_begroeiing">
+      <title>⁨«Generalisatie»⁩ (⁨Boom⁩ → ⁨Begroeiing⁩)</title>
+      <path d="M820 672.5L 820,590.5Q 820,585.5 815,585.5L 695,585.5Q 690,585.5 690,580.5L690 535.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-e87ef4ce-27d9-308b-86c6-6ac100680590-triangle-hollow)"/>
+      <path d="M820 672.5L 820,590.5Q 820,585.5 815,585.5L 695,585.5Q 690,585.5 690,580.5L690 535.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="82279b74-762b-47d2-aa19-a6ba1f34a77d">
+    <a href="#informatiemodel_imibro_logisch_domein_groen_objecttype_fruit_of_kweekbomen_generalisatie_begroeiing">
+      <title>⁨«Generalisatie»⁩ (⁨FruitOfKweekbomen⁩ → ⁨Begroeiing⁩)</title>
+      <path d="M1150 662.5L 1150,580.5Q 1150,575.5 1145,575.5L 765,575.5Q 760,575.5 760,570.5L760 535.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-e87ef4ce-27d9-308b-86c6-6ac100680590-triangle-hollow)"/>
+      <path d="M1150 662.5L 1150,580.5Q 1150,575.5 1145,575.5L 765,575.5Q 760,575.5 760,570.5L760 535.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="c548d8d1-41ef-4184-910f-2cf6f030afb6">
+    <a href="#informatiemodel_imibro_logisch_domein_groen_objecttype_begroeiing_generalisatie_reeel_object">
+      <title>⁨«Generalisatie»⁩ (⁨Begroeiing⁩ → ⁨ReeelObject⁩)</title>
+      <g>
+        <rect x="613.5" y="418.5" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="615.5" y="431.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="59900758-7489-463a-9469-38bd9281b253">
+    <a href="#informatiemodel_imibro_logisch_domein_kern_objecttype_reeel_object_generalisatie_object">
+      <title>⁨«Generalisatie»⁩ (⁨ReeelObject⁩ → ⁨Object⁩)</title>
+      <g>
+        <rect x="613.5" y="195.5" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="615.5" y="208.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="51c16c97-6f6a-4d17-a46f-1d3de268fec1">
+    <a href="#informatiemodel_imibro_logisch_domein_groen_objecttype_overige_begroeiing_generalisatie_begroeiing">
+      <title>⁨«Generalisatie»⁩ (⁨OverigeBegroeiing⁩ → ⁨Begroeiing⁩)</title>
+      <g>
+        <rect x="118.5" y="595" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="120.5" y="608" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="84410bd5-3e3a-431b-946b-140215392666">
+    <a href="#informatiemodel_imibro_logisch_domein_groen_objecttype_bos_generalisatie_begroeiing">
+      <title>⁨«Generalisatie»⁩ (⁨Bos⁩ → ⁨Begroeiing⁩)</title>
+      <g>
+        <rect x="448.5" y="595" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="450.5" y="608" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="75ec61cf-3e8c-4b77-8081-be2f38108da2">
+    <a href="#informatiemodel_imibro_logisch_domein_groen_objecttype_boom_generalisatie_begroeiing">
+      <title>⁨«Generalisatie»⁩ (⁨Boom⁩ → ⁨Begroeiing⁩)</title>
+      <g>
+        <rect x="778.5" y="595" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="780.5" y="608" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="82279b74-762b-47d2-aa19-a6ba1f34a77d">
+    <a href="#informatiemodel_imibro_logisch_domein_groen_objecttype_fruit_of_kweekbomen_generalisatie_begroeiing">
+      <title>⁨«Generalisatie»⁩ (⁨FruitOfKweekbomen⁩ → ⁨Begroeiing⁩)</title>
+      <g>
+        <rect x="1108.5" y="595" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="1110.5" y="608" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="9690c259-daa2-4bb4-ae7d-c344a09aac90">
+    <a href="#informatiemodel_imibro_logisch_domein_kern_objecttype_object">
+      <title>Object</title>
+      <rect x="515" y="20" width="280" height="138" rx="2" fill="#f5f7fd"/>
+      <rect x="515.5" y="20.5" width="279" height="137" rx="1.5" fill="none" stroke="#66718b" stroke-width="1"/>
+      <rect x="516" y="21" width="278" height="63.5" fill="#66718b"/>
+      <line x1="516" y1="84" x2="794" y2="84" stroke="#66718b" stroke-width="1"/>
+      <text x="618.05" y="37" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="626.72" y="58" font-size="18" font-weight="500" font-style="italic" fill="#ffffff" textLength="56.56" lengthAdjust="spacingAndGlyphs">Object</text>
+      <text x="623.34" y="75.5" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="63.31" lengthAdjust="spacingAndGlyphs">(from Kern)</text>
+      <text x="524" y="104.5" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+    </a>
+    <g data-md-element="639c91eb-eb30-4ced-81fe-91f174def78a">
+      <a href="#informatiemodel_imibro_logisch_domein_kern_objecttype_object_attribuutsoort_identificatie">
+        <title>identificatie</title>
+        <text x="524" y="123.5" font-size="14" font-weight="600" fill="#000000" textLength="80.27" lengthAdjust="spacingAndGlyphs">identificatie</text>
+        <text x="604.27" y="123.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="612.73" y="123.5" font-size="14" fill="#000000" textLength="104.59" lengthAdjust="spacingAndGlyphs">CharacterString</text>
+        <text x="721.33" y="123.5" font-size="14" fill="#000000" textLength="23.91" lengthAdjust="spacingAndGlyphs">{id}</text>
+      </a>
+    </g>
+    <g data-md-element="7b71faa2-b4c5-4d6d-856b-ef89e452d77e">
+      <a href="#informatiemodel_imibro_logisch_domein_kern_objecttype_object_attribuutsoort_domein">
+        <title>domein</title>
+        <text x="524" y="143.5" font-size="14" font-weight="600" fill="#000000" textLength="50.38" lengthAdjust="spacingAndGlyphs">domein</text>
+        <text x="574.38" y="143.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="582.84" y="143.5" font-size="14" fill="#000000" textLength="104.59" lengthAdjust="spacingAndGlyphs">CharacterString</text>
+        <text x="691.44" y="143.5" font-size="14" fill="#000000" textLength="23.91" lengthAdjust="spacingAndGlyphs">{id}</text>
+      </a>
+    </g>
+  </g>
+  <g data-md-element="032d8967-294d-413e-8273-497f0e4c1adc">
+    <a href="#informatiemodel_imibro_logisch_domein_kern_objecttype_reeel_object">
+      <title>ReeelObject</title>
+      <rect x="515" y="263" width="280" height="118" rx="2" fill="#f5f7fd"/>
+      <rect x="515.5" y="263.5" width="279" height="117" rx="1.5" fill="none" stroke="#66718b" stroke-width="1"/>
+      <rect x="516" y="264" width="278" height="63.5" fill="#66718b"/>
+      <line x1="516" y1="327" x2="794" y2="327" stroke="#66718b" stroke-width="1"/>
+      <text x="618.05" y="280" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="602.88" y="301" font-size="18" font-weight="500" font-style="italic" fill="#ffffff" textLength="104.23" lengthAdjust="spacingAndGlyphs">ReeelObject</text>
+      <text x="623.34" y="318.5" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="63.31" lengthAdjust="spacingAndGlyphs">(from Kern)</text>
+      <text x="524" y="347.5" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+    </a>
+    <g data-md-element="be3cda88-295a-4a30-91a4-2e12607d631b">
+      <a href="#informatiemodel_imibro_logisch_domein_kern_objecttype_reeel_object_attribuutsoort_status">
+        <title>status</title>
+        <text x="524" y="366.5" font-size="14" font-weight="600" fill="#000000" textLength="41.95" lengthAdjust="spacingAndGlyphs">status</text>
+        <text x="565.95" y="366.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="574.42" y="366.5" font-size="14" fill="#000000" textLength="121.84" lengthAdjust="spacingAndGlyphs">StatusReeelObject</text>
+      </a>
+    </g>
+  </g>
+  <g data-md-element="ade4d28a-6a02-40c7-9cf7-a1640a330bd5">
+    <a href="#informatiemodel_imibro_logisch_domein_groen_objecttype_overige_begroeiing">
+      <title>OverigeBegroeiing</title>
+      <rect x="20" y="662.5" width="280" height="122" rx="2" fill="#f5f7fd"/>
+      <rect x="20.5" y="663" width="279" height="121" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="21" y="663.5" width="278" height="47.5" fill="#4f73cc"/>
+      <line x1="21" y1="710.5" x2="299" y2="710.5" stroke="#4f73cc" stroke-width="1"/>
+      <text x="123.05" y="679.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="79.8" y="700.5" font-size="18" font-weight="500" fill="#ffffff" textLength="160.41" lengthAdjust="spacingAndGlyphs">OverigeBegroeiing</text>
+      <text x="29" y="731" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+    </a>
+    <g data-md-element="e5517a29-8713-4dd6-8665-fe564c70958b">
+      <a href="#informatiemodel_imibro_logisch_domein_groen_objecttype_overige_begroeiing_attribuutsoort_type">
+        <title>type</title>
+        <text x="29" y="750" font-size="14" font-weight="600" fill="#000000" textLength="30.5" lengthAdjust="spacingAndGlyphs">type</text>
+        <text x="59.5" y="750" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="67.97" y="750" font-size="14" fill="#000000" textLength="155.92" lengthAdjust="spacingAndGlyphs">TypeOverigeBegroeiing</text>
+      </a>
+    </g>
+    <g data-md-element="f51dde3e-3917-4d4c-b12a-dba2111ff471">
+      <a href="#informatiemodel_imibro_logisch_domein_groen_objecttype_overige_begroeiing_attribuutsoort_geometrie">
+        <title>geometrie</title>
+        <text x="29" y="770" font-size="14" font-weight="600" fill="#000000" textLength="68.98" lengthAdjust="spacingAndGlyphs">geometrie</text>
+        <text x="97.98" y="770" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="106.45" y="770" font-size="14" fill="#000000" textLength="81.22" lengthAdjust="spacingAndGlyphs">GM_Surface</text>
+      </a>
+    </g>
+  </g>
+  <g data-md-element="5f766aea-0631-48c1-a1d7-e02cee2e8d28">
+    <a href="#informatiemodel_imibro_logisch_domein_groen_objecttype_begroeiing">
+      <title>Begroeiing</title>
+      <rect x="515" y="486" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="515.5" y="486.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="516" y="487" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="618.05" y="503" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="608.66" y="524" font-size="18" font-weight="500" font-style="italic" fill="#ffffff" textLength="92.67" lengthAdjust="spacingAndGlyphs">Begroeiing</text>
+    </a>
+  </g>
+  <g data-md-element="599d23bd-aff5-403d-868d-278d4689fdf3">
+    <a href="#informatiemodel_imibro_logisch_domein_groen_objecttype_fruit_of_kweekbomen">
+      <title>FruitOfKweekbomen</title>
+      <rect x="1010" y="662.5" width="280" height="122" rx="2" fill="#f5f7fd"/>
+      <rect x="1010.5" y="663" width="279" height="121" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="1011" y="663.5" width="278" height="47.5" fill="#4f73cc"/>
+      <line x1="1011" y1="710.5" x2="1289" y2="710.5" stroke="#4f73cc" stroke-width="1"/>
+      <text x="1113.05" y="679.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="1062.14" y="700.5" font-size="18" font-weight="500" fill="#ffffff" textLength="175.7" lengthAdjust="spacingAndGlyphs">FruitOfKweekbomen</text>
+      <text x="1019" y="731" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+    </a>
+    <g data-md-element="27f6ee45-3be1-48cc-a3c3-a5088b72f5f6">
+      <a href="#informatiemodel_imibro_logisch_domein_groen_objecttype_fruit_of_kweekbomen_attribuutsoort_type">
+        <title>type</title>
+        <text x="1019" y="750" font-size="14" font-weight="600" fill="#000000" textLength="30.5" lengthAdjust="spacingAndGlyphs">type</text>
+        <text x="1049.5" y="750" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="1057.97" y="750" font-size="14" fill="#000000" textLength="167.44" lengthAdjust="spacingAndGlyphs">TypeFruitOfKweekbomen</text>
+      </a>
+    </g>
+    <g data-md-element="b1e08cab-ba36-4392-892f-7f6b85e47b2c">
+      <a href="#informatiemodel_imibro_logisch_domein_groen_objecttype_fruit_of_kweekbomen_attribuutsoort_geometrie">
+        <title>geometrie</title>
+        <text x="1019" y="770" font-size="14" font-weight="600" fill="#000000" textLength="68.98" lengthAdjust="spacingAndGlyphs">geometrie</text>
+        <text x="1087.98" y="770" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="1096.45" y="770" font-size="14" fill="#000000" textLength="81.22" lengthAdjust="spacingAndGlyphs">GM_Surface</text>
+      </a>
+    </g>
+  </g>
+  <g data-md-element="07591fc9-9375-4a6c-b79e-9742e1a12765">
+    <a href="#informatiemodel_imibro_logisch_domein_groen_objecttype_boom">
+      <title>Boom</title>
+      <rect x="680" y="672.5" width="280" height="102" rx="2" fill="#f5f7fd"/>
+      <rect x="680.5" y="673" width="279" height="101" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="681" y="673.5" width="278" height="47.5" fill="#4f73cc"/>
+      <line x1="681" y1="720.5" x2="959" y2="720.5" stroke="#4f73cc" stroke-width="1"/>
+      <text x="783.05" y="689.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="795.22" y="710.5" font-size="18" font-weight="500" fill="#ffffff" textLength="49.56" lengthAdjust="spacingAndGlyphs">Boom</text>
+      <text x="689" y="741" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+    </a>
+    <g data-md-element="3918bb6b-b6f9-4c3b-aceb-39ec6b929517">
+      <a href="#informatiemodel_imibro_logisch_domein_groen_objecttype_boom_attribuutsoort_geometrie">
+        <title>geometrie</title>
+        <text x="689" y="760" font-size="14" font-weight="600" fill="#000000" textLength="68.98" lengthAdjust="spacingAndGlyphs">geometrie</text>
+        <text x="757.98" y="760" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="766.45" y="760" font-size="14" fill="#000000" textLength="63.45" lengthAdjust="spacingAndGlyphs">GM_Point</text>
+      </a>
+    </g>
+  </g>
+  <g data-md-element="6a8d3182-90b4-43d1-9c1f-0274b9bbe70b">
+    <a href="#informatiemodel_imibro_logisch_domein_groen_objecttype_bos">
+      <title>Bos</title>
+      <rect x="350" y="662.5" width="280" height="122" rx="2" fill="#f5f7fd"/>
+      <rect x="350.5" y="663" width="279" height="121" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="351" y="663.5" width="278" height="47.5" fill="#4f73cc"/>
+      <line x1="351" y1="710.5" x2="629" y2="710.5" stroke="#4f73cc" stroke-width="1"/>
+      <text x="453.05" y="679.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="473.8" y="700.5" font-size="18" font-weight="500" fill="#ffffff" textLength="32.39" lengthAdjust="spacingAndGlyphs">Bos</text>
+      <text x="359" y="731" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+    </a>
+    <g data-md-element="28a027d4-052e-4704-92c6-12e1ee0e9e14">
+      <a href="#informatiemodel_imibro_logisch_domein_groen_objecttype_bos_attribuutsoort_type">
+        <title>type</title>
+        <text x="359" y="750" font-size="14" font-weight="600" fill="#000000" textLength="30.5" lengthAdjust="spacingAndGlyphs">type</text>
+        <text x="389.5" y="750" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="397.97" y="750" font-size="14" fill="#000000" textLength="57.72" lengthAdjust="spacingAndGlyphs">TypeBos</text>
+        <text x="459.69" y="750" font-size="14" fill="#000000" textLength="31.25" lengthAdjust="spacingAndGlyphs">[0..1]</text>
+      </a>
+    </g>
+    <g data-md-element="e07e216e-8fe0-4cb2-9e49-cb8c22ab49b3">
+      <a href="#informatiemodel_imibro_logisch_domein_groen_objecttype_bos_attribuutsoort_geometrie">
+        <title>geometrie</title>
+        <text x="359" y="770" font-size="14" font-weight="600" fill="#000000" textLength="68.98" lengthAdjust="spacingAndGlyphs">geometrie</text>
+        <text x="427.98" y="770" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="436.45" y="770" font-size="14" fill="#000000" textLength="81.22" lengthAdjust="spacingAndGlyphs">GM_Surface</text>
+      </a>
+    </g>
+  </g>
+  <g data-md-element="d554dbef-f4d0-45fc-ac14-823842a523cb">
+    <a href="#informatiemodel_imibro_logisch_domein_groen_codelijst_type_bos">
+      <title>TypeBos</title>
+      <rect x="1440" y="20" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="1440.5" y="20.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="1441" y="21" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="1549.47" y="37" font-size="12" font-weight="300" fill="#ffffff" textLength="61.06" lengthAdjust="spacingAndGlyphs">«Codelijst»</text>
+      <text x="1542.45" y="58" font-size="18" font-weight="500" fill="#ffffff" textLength="75.08" lengthAdjust="spacingAndGlyphs">TypeBos</text>
+    </a>
+  </g>
+  <g data-md-element="5f3bbc20-7089-4148-8c81-8f5cd5047702">
+    <a href="#informatiemodel_imibro_logisch_domein_groen_codelijst_type_fruit_of_kweekbomen">
+      <title>TypeFruitOfKweekbomen</title>
+      <rect x="1440" y="109" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="1440.5" y="109.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="1441" y="110" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="1549.47" y="126" font-size="12" font-weight="300" fill="#ffffff" textLength="61.06" lengthAdjust="spacingAndGlyphs">«Codelijst»</text>
+      <text x="1470.81" y="147" font-size="18" font-weight="500" fill="#ffffff" textLength="218.38" lengthAdjust="spacingAndGlyphs">TypeFruitOfKweekbomen</text>
+    </a>
+  </g>
+  <g data-md-element="687a0699-7816-48ef-9390-401beb325c05">
+    <a href="#informatiemodel_imibro_logisch_domein_groen_codelijst_type_overige_begroeiing">
+      <title>TypeOverigeBegroeiing</title>
+      <rect x="1440" y="198" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="1440.5" y="198.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="1441" y="199" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="1549.47" y="215" font-size="12" font-weight="300" fill="#ffffff" textLength="61.06" lengthAdjust="spacingAndGlyphs">«Codelijst»</text>
+      <text x="1478.45" y="236" font-size="18" font-weight="500" fill="#ffffff" textLength="203.09" lengthAdjust="spacingAndGlyphs">TypeOverigeBegroeiing</text>
+    </a>
+  </g>
+</svg>

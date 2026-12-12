@@ -1,0 +1,2009 @@
+<section id="informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_installatie" data-md-element="4be0731f-b388-4350-9011-9f3dd1e16531" data-md-kind="Objecttype">
+<h2>Installatie</h2>
+
+<table style="width: 100%">
+<colgroup style="width: 30%"></colgroup>
+<colgroup style="width: 70%"></colgroup>
+<tr data-md-field="identificatie" data-md-detail>
+<th>Identificatie</th>
+<td>http://modellen.geostandaarden.nl/def/ibro#Installatie</td>
+</tr>
+<tr data-md-field="naam">
+<th>Naam</th>
+<td>Installatie</td>
+</tr>
+<tr data-md-field="herkomst" data-md-detail>
+<th>Herkomst</th>
+<td>EMSO</td>
+</tr>
+<tr data-md-field="definitie" data-md-definition>
+<th>Definitie</th>
+<td>Constructie die een technisch samenhangend systeem betreft dat een bepaald doel dient.</td>
+</tr>
+<tr data-md-field="herkomstDefinitie" data-md-detail>
+<th>Herkomst definitie</th>
+<td>Gebaseerd op installatie in IMGeo 2.2</td>
+</tr>
+<tr data-md-field="begrip">
+<th>Begrip</th>
+<td>
+<a href="https://definities.geostandaarden.nl/ibro/id/begrip/installatie">https://definities.geostandaarden.nl/ibro/id/begrip/installatie</a></td>
+</tr>
+<tr data-md-field="populatie">
+<th>Populatie</th>
+<td>Het betreft hier de bestaande populatie installatie en onderdelen van de bestaande populaties paal, kast en overig bouwwerk zoals deze zijn opgenomen in de basisregistratie grootschalige topografie.</td>
+</tr>
+<tr data-md-field="datumOpname" data-md-detail>
+<th>Datum opname</th>
+<td>2025-09-09</td>
+</tr>
+<tr data-md-field="indicatieAbstractObject">
+<th>Indicatie abstract object</th>
+<td>Ja</td>
+</tr>
+<tbody>
+</tbody>
+</table>
+
+<section class="notoc">
+<h5>Details generalisaties van Installatie</h5>
+<table id="informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_installatie_generalisatie_constructie" data-md-element="c58a7e9d-43e0-4608-85c0-52faf267685b" data-md-kind="Generalisatie" style="width: 100%">
+<colgroup style="width: 30%"></colgroup>
+<colgroup style="width: 70%"></colgroup>
+<tr data-md-field="identificatie" data-md-detail>
+<th>Identificatie</th>
+<td>http://modellen.geostandaarden.nl/def/ibro#Installatie.generalisatie-Constructie</td>
+</tr>
+<tr data-md-field="subtype">
+<th>Subtype</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_installatie" data-md-ref="4be0731f-b388-4350-9011-9f3dd1e16531">Installatie</a>
+</td>
+</tr>
+<tr data-md-field="supertype">
+<th>Supertype</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_kern_objecttype_constructie" data-md-ref="9df7f79a-5d4a-4913-a895-48c9c2b46a76">Constructie</a>
+</td>
+</tr>
+<tr data-md-field="datumOpname" data-md-detail>
+<th>Datum opname</th>
+<td>2025-09-09</td>
+</tr>
+<tr data-md-field="mixin">
+<th>Mixin</th>
+<td>Nee</td>
+</tr>
+<tbody>
+</tbody>
+</table>
+</section>
+
+<section class="notoc">
+<h5>Overzicht relaties van Installatie</h5>
+<table data-md-summary style="width: 100%">
+<colgroup style="width: 50%"></colgroup>
+<colgroup style="width: 50%"></colgroup>
+<tbody>
+<tr>
+  <th>Relatie</th>
+  <th>Definitie</th>
+</tr>
+<tr>
+<td>
+Installatie <a class="link" href="#informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_installatie_relatiesoort_hoort_bij" data-md-ref="f191bf25-4d5b-4408-91fe-54d167235a95">hoortBij</a>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_kern_objecttype_constructie" data-md-ref="9df7f79a-5d4a-4913-a895-48c9c2b46a76">Constructie</a>
+[ 0..* ]
+</td>
+<td>
+Object waar dit object bijhoort.</td>
+</tr>
+<tr>
+<td>
+Installatie <a class="link" href="#informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_installatie_generalisatie_constructie" data-md-ref="c58a7e9d-43e0-4608-85c0-52faf267685b">is specialisatie van</a>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_kern_objecttype_constructie" data-md-ref="9df7f79a-5d4a-4913-a895-48c9c2b46a76">Constructie</a>
+</td>
+<td>
+Gebouwd object dat direct of indirect met de bodem is verbonden en bedoeld is om ter plaatse te functioneren.</td>
+</tr>
+</tbody>
+</table>
+</section>
+
+<section class="notoc">
+<h5>Details Relatiesoorten van Installatie</h5>
+<section class="notoc" id="informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_installatie_relatiesoort_hoort_bij" data-md-element="f191bf25-4d5b-4408-91fe-54d167235a95" data-md-kind="Relatiesoort">
+<h6>hoortBij</h6>
+<p><strong>Relatiesoort hoortBij van <a class="link" href="#informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_installatie" data-md-ref="4be0731f-b388-4350-9011-9f3dd1e16531">Installatie</a></strong></p><table style="width: 100%">
+<colgroup style="width: 30%"></colgroup>
+<colgroup style="width: 70%"></colgroup>
+<tr data-md-field="identificatie" data-md-detail>
+<th>Identificatie</th>
+<td>http://modellen.geostandaarden.nl/def/ibro#hoortBij</td>
+</tr>
+<tr data-md-field="naam">
+<th>Naam</th>
+<td>hoortBij</td>
+</tr>
+<tr data-md-field="alias">
+<th>Alias</th>
+<td>hoort bij</td>
+</tr>
+<tr data-md-field="herkomst" data-md-detail>
+<th>Herkomst</th>
+<td>EMSO</td>
+</tr>
+<tr data-md-field="definitie" data-md-definition>
+<th>Definitie</th>
+<td>Object waar dit object bijhoort.</td>
+</tr>
+<tr data-md-field="herkomstDefinitie" data-md-detail>
+<th>Herkomst definitie</th>
+<td>EMSO</td>
+</tr>
+<tr data-md-field="datumOpname" data-md-detail>
+<th>Datum opname</th>
+<td>2025-09-09</td>
+</tr>
+<tr data-md-field="identificerend">
+<th>Identificerend</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="heeftTijdlijnGeldigheid">
+<th>heeft tijdlijn geldigheid</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="heeftTijdlijnRegistratie">
+<th>heeft tijdlijn registratie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="kardinaliteit">
+<th>Kardinaliteit</th>
+<td>0..*</td>
+</tr>
+<tr data-md-field="kardinaliteitRelatieBron">
+<th>Kardinaliteit relatie bron</th>
+<td>0..*</td>
+</tr>
+<tr data-md-field="unidirectioneel">
+<th>Unidirectioneel</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="aggregatietype">
+<th>Aggregatietype</th>
+<td>Geen</td>
+</tr>
+<tr data-md-field="authentiek">
+<th>Authentiek</th>
+<td>Overig</td>
+</tr>
+<tr data-md-field="indicatieAfleidbaar">
+<th>Indicatie afleidbaar</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="mogelijkGeenWaarde">
+<th>Mogelijk geen waarde</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="bron">
+<th>Bron</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_installatie" data-md-ref="4be0731f-b388-4350-9011-9f3dd1e16531">Installatie</a>
+</td>
+</tr>
+<tr data-md-field="doel">
+<th>Doel</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_kern_objecttype_constructie" data-md-ref="9df7f79a-5d4a-4913-a895-48c9c2b46a76">Constructie</a>
+</td>
+</tr>
+<tbody>
+</tbody>
+</table>
+</section>
+</section>
+
+<section id="informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_kast" data-md-element="b228c6fe-82bd-40e9-a42e-4a8481621c47" data-md-kind="Objecttype">
+<h3>Kast</h3>
+
+<table style="width: 100%">
+<colgroup style="width: 30%"></colgroup>
+<colgroup style="width: 70%"></colgroup>
+<tr data-md-field="identificatie" data-md-detail>
+<th>Identificatie</th>
+<td>http://modellen.geostandaarden.nl/def/ibro#Kast</td>
+</tr>
+<tr data-md-field="naam">
+<th>Naam</th>
+<td>Kast</td>
+</tr>
+<tr data-md-field="herkomst" data-md-detail>
+<th>Herkomst</th>
+<td>EMSO</td>
+</tr>
+<tr data-md-field="definitie" data-md-definition>
+<th>Definitie</th>
+<td>Constructie met een permanent karakter dat dient om iets in te bergen en te beschermen.</td>
+</tr>
+<tr data-md-field="herkomstDefinitie" data-md-detail>
+<th>Herkomst definitie</th>
+<td>EMSO</td>
+</tr>
+<tr data-md-field="begrip">
+<th>Begrip</th>
+<td>
+<a href="https://definities.geostandaarden.nl/ibro/id/begrip/kast">https://definities.geostandaarden.nl/ibro/id/begrip/kast</a></td>
+</tr>
+<tr data-md-field="datumOpname" data-md-detail>
+<th>Datum opname</th>
+<td>2025-09-09</td>
+</tr>
+<tr data-md-field="indicatieAbstractObject">
+<th>Indicatie abstract object</th>
+<td>Nee</td>
+</tr>
+<tbody>
+</tbody>
+</table>
+
+<section class="notoc">
+<h5>Details generalisaties van Kast</h5>
+<table id="informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_kast_generalisatie_installatie" data-md-element="835be2bf-30ba-4345-a0c1-f4f019366bb2" data-md-kind="Generalisatie" style="width: 100%">
+<colgroup style="width: 30%"></colgroup>
+<colgroup style="width: 70%"></colgroup>
+<tr data-md-field="identificatie" data-md-detail>
+<th>Identificatie</th>
+<td>http://modellen.geostandaarden.nl/def/ibro#Kast.generalisatie-Installatie</td>
+</tr>
+<tr data-md-field="subtype">
+<th>Subtype</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_kast" data-md-ref="b228c6fe-82bd-40e9-a42e-4a8481621c47">Kast</a>
+</td>
+</tr>
+<tr data-md-field="supertype">
+<th>Supertype</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_installatie" data-md-ref="4be0731f-b388-4350-9011-9f3dd1e16531">Installatie</a>
+</td>
+</tr>
+<tr data-md-field="datumOpname" data-md-detail>
+<th>Datum opname</th>
+<td>2025-09-09</td>
+</tr>
+<tr data-md-field="mixin">
+<th>Mixin</th>
+<td>Nee</td>
+</tr>
+<tbody>
+</tbody>
+</table>
+</section>
+
+<section class="notoc">
+<h5>Overzicht attribuutsoorten van Kast</h5>
+<table data-md-summary style="width: 100%">
+<colgroup style="width: 25%"></colgroup>
+<colgroup style="width: 50%"></colgroup>
+<colgroup style="width: 18%"></colgroup>
+<colgroup style="width: 7%"></colgroup>
+<tbody>
+<tr>
+  <th>Naam</th>
+  <th>Definitie</th>
+  <th>Type</th>
+  <th>Kard</th>
+</tr>
+<tr>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_kast_attribuutsoort_geometrie" data-md-ref="749827ef-aae4-45a8-b1b6-5f0e84aeb314">geometrie</a>
+</td>
+<td>
+Geometrische representatie van een object.</td>
+<td>
+<a class="external-link" href="https://geonovum.github.io/iso-19107-datatypen/#global_class_ISO191072003Spatialschema_GM_Point"> GM_Point</a>
+</td>
+<td>
+1</td>
+</tr>
+</tbody>
+</table>
+</section>
+
+<section class="notoc">
+<h5>Overzicht relaties van Kast</h5>
+<table data-md-summary style="width: 100%">
+<colgroup style="width: 50%"></colgroup>
+<colgroup style="width: 50%"></colgroup>
+<tbody>
+<tr>
+  <th>Relatie</th>
+  <th>Definitie</th>
+</tr>
+<tr>
+<td>
+Kast <a class="link" href="#informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_kast_generalisatie_installatie" data-md-ref="835be2bf-30ba-4345-a0c1-f4f019366bb2">is specialisatie van</a>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_installatie" data-md-ref="4be0731f-b388-4350-9011-9f3dd1e16531">Installatie</a>
+</td>
+<td>
+Constructie die een technisch samenhangend systeem betreft dat een bepaald doel dient.</td>
+</tr>
+</tbody>
+</table>
+</section>
+
+<section class="notoc">
+<h5>Details attribuutsoorten van Kast</h5>
+<section class="notoc" id="informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_kast_attribuutsoort_geometrie" data-md-element="749827ef-aae4-45a8-b1b6-5f0e84aeb314" data-md-kind="Attribuutsoort">
+<h6>geometrie</h6>
+<p><strong>Attribuutsoort geometrie van <a class="link" href="#informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_kast" data-md-ref="b228c6fe-82bd-40e9-a42e-4a8481621c47">Kast</a></strong></p><table style="width: 100%">
+<colgroup style="width: 30%"></colgroup>
+<colgroup style="width: 70%"></colgroup>
+<tr data-md-field="identificatie" data-md-detail>
+<th>Identificatie</th>
+<td>http://modellen.geostandaarden.nl/def/ibro#geometrie</td>
+</tr>
+<tr data-md-field="naam">
+<th>Naam</th>
+<td>geometrie</td>
+</tr>
+<tr data-md-field="herkomst" data-md-detail>
+<th>Herkomst</th>
+<td>EMSO</td>
+</tr>
+<tr data-md-field="definitie" data-md-definition>
+<th>Definitie</th>
+<td>Geometrische representatie van een object.</td>
+</tr>
+<tr data-md-field="herkomstDefinitie" data-md-detail>
+<th>Herkomst definitie</th>
+<td>EMSO</td>
+</tr>
+<tr data-md-field="datumOpname" data-md-detail>
+<th>Datum opname</th>
+<td>2025-09-09</td>
+</tr>
+<tr data-md-field="identificerend">
+<th>Identificerend</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="heeftTijdlijnGeldigheid">
+<th>heeft tijdlijn geldigheid</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="heeftTijdlijnRegistratie">
+<th>heeft tijdlijn registratie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="kardinaliteit">
+<th>Kardinaliteit</th>
+<td>1</td>
+</tr>
+<tr data-md-field="authentiek">
+<th>Authentiek</th>
+<td>Overig</td>
+</tr>
+<tr data-md-field="indicatieAfleidbaar">
+<th>Indicatie afleidbaar</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="indicatieClassificerend">
+<th>Indicatie classificerend</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="mogelijkGeenWaarde">
+<th>Mogelijk geen waarde</th>
+<td>Nee</td>
+</tr>
+<tbody>
+</tbody>
+</table>
+</section>
+</section>
+
+</section>
+
+<section id="informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_lift" data-md-element="4d213204-ceab-4a88-9a90-93caa07285e7" data-md-kind="Objecttype">
+<h3>Lift</h3>
+
+<table style="width: 100%">
+<colgroup style="width: 30%"></colgroup>
+<colgroup style="width: 70%"></colgroup>
+<tr data-md-field="identificatie" data-md-detail>
+<th>Identificatie</th>
+<td>http://modellen.geostandaarden.nl/def/ibro#Lift</td>
+</tr>
+<tr data-md-field="naam">
+<th>Naam</th>
+<td>Lift</td>
+</tr>
+<tr data-md-field="herkomst" data-md-detail>
+<th>Herkomst</th>
+<td>EMSO</td>
+</tr>
+<tr data-md-field="definitie" data-md-definition>
+<th>Definitie</th>
+<td>Installatie gericht op het verticaal vervoeren van personen en goederen.</td>
+</tr>
+<tr data-md-field="herkomstDefinitie" data-md-detail>
+<th>Herkomst definitie</th>
+<td>EMSO</td>
+</tr>
+<tr data-md-field="begrip">
+<th>Begrip</th>
+<td>
+<a href="https://definities.geostandaarden.nl/ibro/id/begrip/lift">https://definities.geostandaarden.nl/ibro/id/begrip/lift</a></td>
+</tr>
+<tr data-md-field="datumOpname" data-md-detail>
+<th>Datum opname</th>
+<td>2025-09-09</td>
+</tr>
+<tr data-md-field="indicatieAbstractObject">
+<th>Indicatie abstract object</th>
+<td>Nee</td>
+</tr>
+<tbody>
+</tbody>
+</table>
+
+<section class="notoc">
+<h5>Details generalisaties van Lift</h5>
+<table id="informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_lift_generalisatie_installatie" data-md-element="403ed9ce-3c38-4362-b0f2-87ed58874293" data-md-kind="Generalisatie" style="width: 100%">
+<colgroup style="width: 30%"></colgroup>
+<colgroup style="width: 70%"></colgroup>
+<tr data-md-field="identificatie" data-md-detail>
+<th>Identificatie</th>
+<td>http://modellen.geostandaarden.nl/def/ibro#Lift.generalisatie-Installatie</td>
+</tr>
+<tr data-md-field="subtype">
+<th>Subtype</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_lift" data-md-ref="4d213204-ceab-4a88-9a90-93caa07285e7">Lift</a>
+</td>
+</tr>
+<tr data-md-field="supertype">
+<th>Supertype</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_installatie" data-md-ref="4be0731f-b388-4350-9011-9f3dd1e16531">Installatie</a>
+</td>
+</tr>
+<tr data-md-field="datumOpname" data-md-detail>
+<th>Datum opname</th>
+<td>2025-09-09</td>
+</tr>
+<tr data-md-field="mixin">
+<th>Mixin</th>
+<td>Nee</td>
+</tr>
+<tbody>
+</tbody>
+</table>
+</section>
+
+<section class="notoc">
+<h5>Overzicht attribuutsoorten van Lift</h5>
+<table data-md-summary style="width: 100%">
+<colgroup style="width: 25%"></colgroup>
+<colgroup style="width: 50%"></colgroup>
+<colgroup style="width: 18%"></colgroup>
+<colgroup style="width: 7%"></colgroup>
+<tbody>
+<tr>
+  <th>Naam</th>
+  <th>Definitie</th>
+  <th>Type</th>
+  <th>Kard</th>
+</tr>
+<tr>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_lift_attribuutsoort_geometrie" data-md-ref="67129f75-d19e-4a2e-a022-5951f473a0d5">geometrie</a>
+</td>
+<td>
+Geometrische representatie van een object.</td>
+<td>
+<a class="external-link" href="https://geonovum.github.io/iso-19107-datatypen/#global_class_ISO191072003Spatialschema_GM_Surface"> GM_Surface</a>
+</td>
+<td>
+1</td>
+</tr>
+</tbody>
+</table>
+</section>
+
+<section class="notoc">
+<h5>Overzicht relaties van Lift</h5>
+<table data-md-summary style="width: 100%">
+<colgroup style="width: 50%"></colgroup>
+<colgroup style="width: 50%"></colgroup>
+<tbody>
+<tr>
+  <th>Relatie</th>
+  <th>Definitie</th>
+</tr>
+<tr>
+<td>
+Lift <a class="link" href="#informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_lift_generalisatie_installatie" data-md-ref="403ed9ce-3c38-4362-b0f2-87ed58874293">is specialisatie van</a>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_installatie" data-md-ref="4be0731f-b388-4350-9011-9f3dd1e16531">Installatie</a>
+</td>
+<td>
+Constructie die een technisch samenhangend systeem betreft dat een bepaald doel dient.</td>
+</tr>
+</tbody>
+</table>
+</section>
+
+<section class="notoc">
+<h5>Details attribuutsoorten van Lift</h5>
+<section class="notoc" id="informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_lift_attribuutsoort_geometrie" data-md-element="67129f75-d19e-4a2e-a022-5951f473a0d5" data-md-kind="Attribuutsoort">
+<h6>geometrie</h6>
+<p><strong>Attribuutsoort geometrie van <a class="link" href="#informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_lift" data-md-ref="4d213204-ceab-4a88-9a90-93caa07285e7">Lift</a></strong></p><table style="width: 100%">
+<colgroup style="width: 30%"></colgroup>
+<colgroup style="width: 70%"></colgroup>
+<tr data-md-field="identificatie" data-md-detail>
+<th>Identificatie</th>
+<td>http://modellen.geostandaarden.nl/def/ibro#geometrie</td>
+</tr>
+<tr data-md-field="naam">
+<th>Naam</th>
+<td>geometrie</td>
+</tr>
+<tr data-md-field="herkomst" data-md-detail>
+<th>Herkomst</th>
+<td>EMSO</td>
+</tr>
+<tr data-md-field="definitie" data-md-definition>
+<th>Definitie</th>
+<td>Geometrische representatie van een object.</td>
+</tr>
+<tr data-md-field="herkomstDefinitie" data-md-detail>
+<th>Herkomst definitie</th>
+<td>EMSO</td>
+</tr>
+<tr data-md-field="datumOpname" data-md-detail>
+<th>Datum opname</th>
+<td>2025-09-09</td>
+</tr>
+<tr data-md-field="identificerend">
+<th>Identificerend</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="heeftTijdlijnGeldigheid">
+<th>heeft tijdlijn geldigheid</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="heeftTijdlijnRegistratie">
+<th>heeft tijdlijn registratie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="kardinaliteit">
+<th>Kardinaliteit</th>
+<td>1</td>
+</tr>
+<tr data-md-field="authentiek">
+<th>Authentiek</th>
+<td>Overig</td>
+</tr>
+<tr data-md-field="indicatieAfleidbaar">
+<th>Indicatie afleidbaar</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="indicatieClassificerend">
+<th>Indicatie classificerend</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="mogelijkGeenWaarde">
+<th>Mogelijk geen waarde</th>
+<td>Nee</td>
+</tr>
+<tbody>
+</tbody>
+</table>
+</section>
+</section>
+
+</section>
+
+<section id="informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_oplaadpunt" data-md-element="fd33edfc-ef23-43df-9435-7ff587b5735a" data-md-kind="Objecttype">
+<h3>Oplaadpunt</h3>
+
+<table style="width: 100%">
+<colgroup style="width: 30%"></colgroup>
+<colgroup style="width: 70%"></colgroup>
+<tr data-md-field="identificatie" data-md-detail>
+<th>Identificatie</th>
+<td>http://modellen.geostandaarden.nl/def/ibro#Oplaadpunt</td>
+</tr>
+<tr data-md-field="naam">
+<th>Naam</th>
+<td>Oplaadpunt</td>
+</tr>
+<tr data-md-field="herkomst" data-md-detail>
+<th>Herkomst</th>
+<td>EMSO</td>
+</tr>
+<tr data-md-field="definitie" data-md-definition>
+<th>Definitie</th>
+<td>Systeem voor opladen van elektrische auto&#39;s.</td>
+</tr>
+<tr data-md-field="herkomstDefinitie" data-md-detail>
+<th>Herkomst definitie</th>
+<td>EMSO</td>
+</tr>
+<tr data-md-field="begrip">
+<th>Begrip</th>
+<td>
+<a href="https://definities.geostandaarden.nl/ibro/id/begrip/oplaadpunt">https://definities.geostandaarden.nl/ibro/id/begrip/oplaadpunt</a></td>
+</tr>
+<tr data-md-field="datumOpname" data-md-detail>
+<th>Datum opname</th>
+<td>2025-09-09</td>
+</tr>
+<tr data-md-field="indicatieAbstractObject">
+<th>Indicatie abstract object</th>
+<td>Nee</td>
+</tr>
+<tbody>
+</tbody>
+</table>
+
+<section class="notoc">
+<h5>Details generalisaties van Oplaadpunt</h5>
+<table id="informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_oplaadpunt_generalisatie_installatie" data-md-element="56f4b8de-4e56-48dc-b932-8a58a7bec32b" data-md-kind="Generalisatie" style="width: 100%">
+<colgroup style="width: 30%"></colgroup>
+<colgroup style="width: 70%"></colgroup>
+<tr data-md-field="identificatie" data-md-detail>
+<th>Identificatie</th>
+<td>http://modellen.geostandaarden.nl/def/ibro#Oplaadpunt.generalisatie-Installatie</td>
+</tr>
+<tr data-md-field="subtype">
+<th>Subtype</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_oplaadpunt" data-md-ref="fd33edfc-ef23-43df-9435-7ff587b5735a">Oplaadpunt</a>
+</td>
+</tr>
+<tr data-md-field="supertype">
+<th>Supertype</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_installatie" data-md-ref="4be0731f-b388-4350-9011-9f3dd1e16531">Installatie</a>
+</td>
+</tr>
+<tr data-md-field="datumOpname" data-md-detail>
+<th>Datum opname</th>
+<td>2025-09-09</td>
+</tr>
+<tr data-md-field="mixin">
+<th>Mixin</th>
+<td>Nee</td>
+</tr>
+<tbody>
+</tbody>
+</table>
+</section>
+
+<section class="notoc">
+<h5>Overzicht attribuutsoorten van Oplaadpunt</h5>
+<table data-md-summary style="width: 100%">
+<colgroup style="width: 25%"></colgroup>
+<colgroup style="width: 50%"></colgroup>
+<colgroup style="width: 18%"></colgroup>
+<colgroup style="width: 7%"></colgroup>
+<tbody>
+<tr>
+  <th>Naam</th>
+  <th>Definitie</th>
+  <th>Type</th>
+  <th>Kard</th>
+</tr>
+<tr>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_oplaadpunt_attribuutsoort_geometrie" data-md-ref="43ae7a28-5287-4b4f-8175-03a77a48a236">geometrie</a>
+</td>
+<td>
+Geometrische representatie van een object.</td>
+<td>
+<a class="external-link" href="https://geonovum.github.io/iso-19107-datatypen/#global_class_ISO191072003Spatialschema_GM_Point"> GM_Point</a>
+</td>
+<td>
+1</td>
+</tr>
+</tbody>
+</table>
+</section>
+
+<section class="notoc">
+<h5>Overzicht relaties van Oplaadpunt</h5>
+<table data-md-summary style="width: 100%">
+<colgroup style="width: 50%"></colgroup>
+<colgroup style="width: 50%"></colgroup>
+<tbody>
+<tr>
+  <th>Relatie</th>
+  <th>Definitie</th>
+</tr>
+<tr>
+<td>
+Oplaadpunt <a class="link" href="#informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_oplaadpunt_generalisatie_installatie" data-md-ref="56f4b8de-4e56-48dc-b932-8a58a7bec32b">is specialisatie van</a>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_installatie" data-md-ref="4be0731f-b388-4350-9011-9f3dd1e16531">Installatie</a>
+</td>
+<td>
+Constructie die een technisch samenhangend systeem betreft dat een bepaald doel dient.</td>
+</tr>
+</tbody>
+</table>
+</section>
+
+<section class="notoc">
+<h5>Details attribuutsoorten van Oplaadpunt</h5>
+<section class="notoc" id="informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_oplaadpunt_attribuutsoort_geometrie" data-md-element="43ae7a28-5287-4b4f-8175-03a77a48a236" data-md-kind="Attribuutsoort">
+<h6>geometrie</h6>
+<p><strong>Attribuutsoort geometrie van <a class="link" href="#informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_oplaadpunt" data-md-ref="fd33edfc-ef23-43df-9435-7ff587b5735a">Oplaadpunt</a></strong></p><table style="width: 100%">
+<colgroup style="width: 30%"></colgroup>
+<colgroup style="width: 70%"></colgroup>
+<tr data-md-field="identificatie" data-md-detail>
+<th>Identificatie</th>
+<td>http://modellen.geostandaarden.nl/def/ibro#geometrie</td>
+</tr>
+<tr data-md-field="naam">
+<th>Naam</th>
+<td>geometrie</td>
+</tr>
+<tr data-md-field="herkomst" data-md-detail>
+<th>Herkomst</th>
+<td>EMSO</td>
+</tr>
+<tr data-md-field="definitie" data-md-definition>
+<th>Definitie</th>
+<td>Geometrische representatie van een object.</td>
+</tr>
+<tr data-md-field="herkomstDefinitie" data-md-detail>
+<th>Herkomst definitie</th>
+<td>EMSO</td>
+</tr>
+<tr data-md-field="datumOpname" data-md-detail>
+<th>Datum opname</th>
+<td>2025-09-09</td>
+</tr>
+<tr data-md-field="identificerend">
+<th>Identificerend</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="heeftTijdlijnGeldigheid">
+<th>heeft tijdlijn geldigheid</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="heeftTijdlijnRegistratie">
+<th>heeft tijdlijn registratie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="kardinaliteit">
+<th>Kardinaliteit</th>
+<td>1</td>
+</tr>
+<tr data-md-field="authentiek">
+<th>Authentiek</th>
+<td>Overig</td>
+</tr>
+<tr data-md-field="indicatieAfleidbaar">
+<th>Indicatie afleidbaar</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="indicatieClassificerend">
+<th>Indicatie classificerend</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="mogelijkGeenWaarde">
+<th>Mogelijk geen waarde</th>
+<td>Nee</td>
+</tr>
+<tbody>
+</tbody>
+</table>
+</section>
+</section>
+
+</section>
+
+<section id="informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_pomp" data-md-element="06886e04-cdb2-42b8-9bfe-4239c84f1258" data-md-kind="Objecttype">
+<h3>Pomp</h3>
+
+<table style="width: 100%">
+<colgroup style="width: 30%"></colgroup>
+<colgroup style="width: 70%"></colgroup>
+<tr data-md-field="identificatie" data-md-detail>
+<th>Identificatie</th>
+<td>http://modellen.geostandaarden.nl/def/ibro#Pomp</td>
+</tr>
+<tr data-md-field="naam">
+<th>Naam</th>
+<td>Pomp</td>
+</tr>
+<tr data-md-field="herkomst" data-md-detail>
+<th>Herkomst</th>
+<td>EMSO</td>
+</tr>
+<tr data-md-field="definitie" data-md-definition>
+<th>Definitie</th>
+<td>Technische inrichting om vloeistoffen en/of gassen te verplaatsen.</td>
+</tr>
+<tr data-md-field="herkomstDefinitie" data-md-detail>
+<th>Herkomst definitie</th>
+<td>EMSO</td>
+</tr>
+<tr data-md-field="toelichting">
+<th>Toelichting</th>
+<td>Als het een werkende pomp is, wordt deze als Pomp opgenomen; in andere gevallen (bv historische, niet-werkende pomp) als straatmeubilair zijnde kunstobject.</td>
+</tr>
+<tr data-md-field="begrip">
+<th>Begrip</th>
+<td>
+<a href="https://definities.geostandaarden.nl/ibro/id/begrip/pomp">https://definities.geostandaarden.nl/ibro/id/begrip/pomp</a></td>
+</tr>
+<tr data-md-field="datumOpname" data-md-detail>
+<th>Datum opname</th>
+<td>2025-09-09</td>
+</tr>
+<tr data-md-field="indicatieAbstractObject">
+<th>Indicatie abstract object</th>
+<td>Nee</td>
+</tr>
+<tbody>
+</tbody>
+</table>
+
+<section class="notoc">
+<h5>Details generalisaties van Pomp</h5>
+<table id="informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_pomp_generalisatie_installatie" data-md-element="d3130fe9-bacf-4acd-837f-643426d82b8d" data-md-kind="Generalisatie" style="width: 100%">
+<colgroup style="width: 30%"></colgroup>
+<colgroup style="width: 70%"></colgroup>
+<tr data-md-field="identificatie" data-md-detail>
+<th>Identificatie</th>
+<td>http://modellen.geostandaarden.nl/def/ibro#Pomp.generalisatie-Installatie</td>
+</tr>
+<tr data-md-field="subtype">
+<th>Subtype</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_pomp" data-md-ref="06886e04-cdb2-42b8-9bfe-4239c84f1258">Pomp</a>
+</td>
+</tr>
+<tr data-md-field="supertype">
+<th>Supertype</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_installatie" data-md-ref="4be0731f-b388-4350-9011-9f3dd1e16531">Installatie</a>
+</td>
+</tr>
+<tr data-md-field="datumOpname" data-md-detail>
+<th>Datum opname</th>
+<td>2025-09-09</td>
+</tr>
+<tr data-md-field="mixin">
+<th>Mixin</th>
+<td>Nee</td>
+</tr>
+<tbody>
+</tbody>
+</table>
+</section>
+
+<section class="notoc">
+<h5>Overzicht attribuutsoorten van Pomp</h5>
+<table data-md-summary style="width: 100%">
+<colgroup style="width: 25%"></colgroup>
+<colgroup style="width: 50%"></colgroup>
+<colgroup style="width: 18%"></colgroup>
+<colgroup style="width: 7%"></colgroup>
+<tbody>
+<tr>
+  <th>Naam</th>
+  <th>Definitie</th>
+  <th>Type</th>
+  <th>Kard</th>
+</tr>
+<tr>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_pomp_attribuutsoort_geometrie" data-md-ref="b3a020e7-3bf4-4f91-a3fd-97595f89157b">geometrie</a>
+</td>
+<td>
+Geometrische representatie van een object.</td>
+<td>
+<a class="external-link" href="https://geonovum.github.io/iso-19107-datatypen/#global_class_ISO191072003Spatialschema_GM_Point"> GM_Point</a>
+</td>
+<td>
+1</td>
+</tr>
+</tbody>
+</table>
+</section>
+
+<section class="notoc">
+<h5>Overzicht relaties van Pomp</h5>
+<table data-md-summary style="width: 100%">
+<colgroup style="width: 50%"></colgroup>
+<colgroup style="width: 50%"></colgroup>
+<tbody>
+<tr>
+  <th>Relatie</th>
+  <th>Definitie</th>
+</tr>
+<tr>
+<td>
+Pomp <a class="link" href="#informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_pomp_generalisatie_installatie" data-md-ref="d3130fe9-bacf-4acd-837f-643426d82b8d">is specialisatie van</a>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_installatie" data-md-ref="4be0731f-b388-4350-9011-9f3dd1e16531">Installatie</a>
+</td>
+<td>
+Constructie die een technisch samenhangend systeem betreft dat een bepaald doel dient.</td>
+</tr>
+</tbody>
+</table>
+</section>
+
+<section class="notoc">
+<h5>Details attribuutsoorten van Pomp</h5>
+<section class="notoc" id="informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_pomp_attribuutsoort_geometrie" data-md-element="b3a020e7-3bf4-4f91-a3fd-97595f89157b" data-md-kind="Attribuutsoort">
+<h6>geometrie</h6>
+<p><strong>Attribuutsoort geometrie van <a class="link" href="#informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_pomp" data-md-ref="06886e04-cdb2-42b8-9bfe-4239c84f1258">Pomp</a></strong></p><table style="width: 100%">
+<colgroup style="width: 30%"></colgroup>
+<colgroup style="width: 70%"></colgroup>
+<tr data-md-field="identificatie" data-md-detail>
+<th>Identificatie</th>
+<td>http://modellen.geostandaarden.nl/def/ibro#geometrie</td>
+</tr>
+<tr data-md-field="naam">
+<th>Naam</th>
+<td>geometrie</td>
+</tr>
+<tr data-md-field="herkomst" data-md-detail>
+<th>Herkomst</th>
+<td>EMSO</td>
+</tr>
+<tr data-md-field="definitie" data-md-definition>
+<th>Definitie</th>
+<td>Geometrische representatie van een object.</td>
+</tr>
+<tr data-md-field="herkomstDefinitie" data-md-detail>
+<th>Herkomst definitie</th>
+<td>EMSO</td>
+</tr>
+<tr data-md-field="datumOpname" data-md-detail>
+<th>Datum opname</th>
+<td>2025-09-09</td>
+</tr>
+<tr data-md-field="identificerend">
+<th>Identificerend</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="heeftTijdlijnGeldigheid">
+<th>heeft tijdlijn geldigheid</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="heeftTijdlijnRegistratie">
+<th>heeft tijdlijn registratie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="kardinaliteit">
+<th>Kardinaliteit</th>
+<td>1</td>
+</tr>
+<tr data-md-field="authentiek">
+<th>Authentiek</th>
+<td>Overig</td>
+</tr>
+<tr data-md-field="indicatieAfleidbaar">
+<th>Indicatie afleidbaar</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="indicatieClassificerend">
+<th>Indicatie classificerend</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="mogelijkGeenWaarde">
+<th>Mogelijk geen waarde</th>
+<td>Nee</td>
+</tr>
+<tbody>
+</tbody>
+</table>
+</section>
+</section>
+
+</section>
+
+<section id="informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_sirene" data-md-element="e86f9594-db97-4147-b524-80f143b7d857" data-md-kind="Objecttype">
+<h3>Sirene</h3>
+
+<table style="width: 100%">
+<colgroup style="width: 30%"></colgroup>
+<colgroup style="width: 70%"></colgroup>
+<tr data-md-field="identificatie" data-md-detail>
+<th>Identificatie</th>
+<td>http://modellen.geostandaarden.nl/def/ibro#Sirene</td>
+</tr>
+<tr data-md-field="naam">
+<th>Naam</th>
+<td>Sirene</td>
+</tr>
+<tr data-md-field="herkomst" data-md-detail>
+<th>Herkomst</th>
+<td>EMSO</td>
+</tr>
+<tr data-md-field="definitie" data-md-definition>
+<th>Definitie</th>
+<td>Installatie welke geluiden van variabele toonhoogte kan voortbrengen om de bevolking te waarschuwen voor gevaarlijke situaties.</td>
+</tr>
+<tr data-md-field="herkomstDefinitie" data-md-detail>
+<th>Herkomst definitie</th>
+<td>EMSO</td>
+</tr>
+<tr data-md-field="begrip">
+<th>Begrip</th>
+<td>
+<a href="https://definities.geostandaarden.nl/ibro/id/begrip/sirene">https://definities.geostandaarden.nl/ibro/id/begrip/sirene</a></td>
+</tr>
+<tr data-md-field="datumOpname" data-md-detail>
+<th>Datum opname</th>
+<td>2025-09-09</td>
+</tr>
+<tr data-md-field="indicatieAbstractObject">
+<th>Indicatie abstract object</th>
+<td>Nee</td>
+</tr>
+<tbody>
+</tbody>
+</table>
+
+<section class="notoc">
+<h5>Details generalisaties van Sirene</h5>
+<table id="informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_sirene_generalisatie_installatie" data-md-element="fd12a790-80ed-42be-a913-590cb9c97c85" data-md-kind="Generalisatie" style="width: 100%">
+<colgroup style="width: 30%"></colgroup>
+<colgroup style="width: 70%"></colgroup>
+<tr data-md-field="identificatie" data-md-detail>
+<th>Identificatie</th>
+<td>http://modellen.geostandaarden.nl/def/ibro#Sirene.generalisatie-Installatie</td>
+</tr>
+<tr data-md-field="subtype">
+<th>Subtype</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_sirene" data-md-ref="e86f9594-db97-4147-b524-80f143b7d857">Sirene</a>
+</td>
+</tr>
+<tr data-md-field="supertype">
+<th>Supertype</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_installatie" data-md-ref="4be0731f-b388-4350-9011-9f3dd1e16531">Installatie</a>
+</td>
+</tr>
+<tr data-md-field="datumOpname" data-md-detail>
+<th>Datum opname</th>
+<td>2025-09-09</td>
+</tr>
+<tr data-md-field="mixin">
+<th>Mixin</th>
+<td>Nee</td>
+</tr>
+<tbody>
+</tbody>
+</table>
+</section>
+
+<section class="notoc">
+<h5>Overzicht attribuutsoorten van Sirene</h5>
+<table data-md-summary style="width: 100%">
+<colgroup style="width: 25%"></colgroup>
+<colgroup style="width: 50%"></colgroup>
+<colgroup style="width: 18%"></colgroup>
+<colgroup style="width: 7%"></colgroup>
+<tbody>
+<tr>
+  <th>Naam</th>
+  <th>Definitie</th>
+  <th>Type</th>
+  <th>Kard</th>
+</tr>
+<tr>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_sirene_attribuutsoort_geometrie" data-md-ref="a190db85-7c51-4d48-a314-733734d18355">geometrie</a>
+</td>
+<td>
+Geometrische representatie van een object.</td>
+<td>
+<a class="external-link" href="https://geonovum.github.io/iso-19107-datatypen/#global_class_ISO191072003Spatialschema_GM_Point"> GM_Point</a>
+</td>
+<td>
+1</td>
+</tr>
+</tbody>
+</table>
+</section>
+
+<section class="notoc">
+<h5>Overzicht relaties van Sirene</h5>
+<table data-md-summary style="width: 100%">
+<colgroup style="width: 50%"></colgroup>
+<colgroup style="width: 50%"></colgroup>
+<tbody>
+<tr>
+  <th>Relatie</th>
+  <th>Definitie</th>
+</tr>
+<tr>
+<td>
+Sirene <a class="link" href="#informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_sirene_generalisatie_installatie" data-md-ref="fd12a790-80ed-42be-a913-590cb9c97c85">is specialisatie van</a>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_installatie" data-md-ref="4be0731f-b388-4350-9011-9f3dd1e16531">Installatie</a>
+</td>
+<td>
+Constructie die een technisch samenhangend systeem betreft dat een bepaald doel dient.</td>
+</tr>
+</tbody>
+</table>
+</section>
+
+<section class="notoc">
+<h5>Details attribuutsoorten van Sirene</h5>
+<section class="notoc" id="informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_sirene_attribuutsoort_geometrie" data-md-element="a190db85-7c51-4d48-a314-733734d18355" data-md-kind="Attribuutsoort">
+<h6>geometrie</h6>
+<p><strong>Attribuutsoort geometrie van <a class="link" href="#informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_sirene" data-md-ref="e86f9594-db97-4147-b524-80f143b7d857">Sirene</a></strong></p><table style="width: 100%">
+<colgroup style="width: 30%"></colgroup>
+<colgroup style="width: 70%"></colgroup>
+<tr data-md-field="identificatie" data-md-detail>
+<th>Identificatie</th>
+<td>http://modellen.geostandaarden.nl/def/ibro#geometrie</td>
+</tr>
+<tr data-md-field="naam">
+<th>Naam</th>
+<td>geometrie</td>
+</tr>
+<tr data-md-field="herkomst" data-md-detail>
+<th>Herkomst</th>
+<td>EMSO</td>
+</tr>
+<tr data-md-field="definitie" data-md-definition>
+<th>Definitie</th>
+<td>Geometrische representatie van een object.</td>
+</tr>
+<tr data-md-field="herkomstDefinitie" data-md-detail>
+<th>Herkomst definitie</th>
+<td>EMSO</td>
+</tr>
+<tr data-md-field="datumOpname" data-md-detail>
+<th>Datum opname</th>
+<td>2025-09-09</td>
+</tr>
+<tr data-md-field="identificerend">
+<th>Identificerend</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="heeftTijdlijnGeldigheid">
+<th>heeft tijdlijn geldigheid</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="heeftTijdlijnRegistratie">
+<th>heeft tijdlijn registratie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="kardinaliteit">
+<th>Kardinaliteit</th>
+<td>1</td>
+</tr>
+<tr data-md-field="authentiek">
+<th>Authentiek</th>
+<td>Overig</td>
+</tr>
+<tr data-md-field="indicatieAfleidbaar">
+<th>Indicatie afleidbaar</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="indicatieClassificerend">
+<th>Indicatie classificerend</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="mogelijkGeenWaarde">
+<th>Mogelijk geen waarde</th>
+<td>Nee</td>
+</tr>
+<tbody>
+</tbody>
+</table>
+</section>
+</section>
+
+</section>
+
+<section id="informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_transformator" data-md-element="dd1d19b3-cbfa-4bdd-9cff-422a68e16881" data-md-kind="Objecttype">
+<h3>Transformator</h3>
+
+<table style="width: 100%">
+<colgroup style="width: 30%"></colgroup>
+<colgroup style="width: 70%"></colgroup>
+<tr data-md-field="identificatie" data-md-detail>
+<th>Identificatie</th>
+<td>http://modellen.geostandaarden.nl/def/ibro#Transformator</td>
+</tr>
+<tr data-md-field="naam">
+<th>Naam</th>
+<td>Transformator</td>
+</tr>
+<tr data-md-field="herkomst" data-md-detail>
+<th>Herkomst</th>
+<td>IMIBRO</td>
+</tr>
+<tr data-md-field="definitie" data-md-definition>
+<th>Definitie</th>
+<td>Installatie voor het transformeren van elektrische wisselspanning van hoge naar lage spanning en andersom.</td>
+</tr>
+<tr data-md-field="herkomstDefinitie" data-md-detail>
+<th>Herkomst definitie</th>
+<td>IMBOR</td>
+</tr>
+<tr data-md-field="begrip">
+<th>Begrip</th>
+<td>
+<a href="https://definities.geostandaarden.nl/ibro/id/begrip/transformator">https://definities.geostandaarden.nl/ibro/id/begrip/transformator</a></td>
+</tr>
+<tr data-md-field="datumOpname" data-md-detail>
+<th>Datum opname</th>
+<td>2025-09-09</td>
+</tr>
+<tr data-md-field="indicatieAbstractObject">
+<th>Indicatie abstract object</th>
+<td>Nee</td>
+</tr>
+<tbody>
+</tbody>
+</table>
+
+<section class="notoc">
+<h5>Details generalisaties van Transformator</h5>
+<table id="informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_transformator_generalisatie_installatie" data-md-element="c472539e-f8a2-4de0-97eb-419165946f3b" data-md-kind="Generalisatie" style="width: 100%">
+<colgroup style="width: 30%"></colgroup>
+<colgroup style="width: 70%"></colgroup>
+<tr data-md-field="identificatie" data-md-detail>
+<th>Identificatie</th>
+<td>http://modellen.geostandaarden.nl/def/ibro#Transformator.generalisatie-Installatie</td>
+</tr>
+<tr data-md-field="subtype">
+<th>Subtype</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_transformator" data-md-ref="dd1d19b3-cbfa-4bdd-9cff-422a68e16881">Transformator</a>
+</td>
+</tr>
+<tr data-md-field="supertype">
+<th>Supertype</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_installatie" data-md-ref="4be0731f-b388-4350-9011-9f3dd1e16531">Installatie</a>
+</td>
+</tr>
+<tr data-md-field="datumOpname" data-md-detail>
+<th>Datum opname</th>
+<td>2025-09-09</td>
+</tr>
+<tr data-md-field="mixin">
+<th>Mixin</th>
+<td>Nee</td>
+</tr>
+<tbody>
+</tbody>
+</table>
+</section>
+
+<section class="notoc">
+<h5>Overzicht attribuutsoorten van Transformator</h5>
+<table data-md-summary style="width: 100%">
+<colgroup style="width: 25%"></colgroup>
+<colgroup style="width: 50%"></colgroup>
+<colgroup style="width: 18%"></colgroup>
+<colgroup style="width: 7%"></colgroup>
+<tbody>
+<tr>
+  <th>Naam</th>
+  <th>Definitie</th>
+  <th>Type</th>
+  <th>Kard</th>
+</tr>
+<tr>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_transformator_attribuutsoort_geometrie" data-md-ref="f98562a0-3bfc-49e6-9c7f-2b897cc96815">geometrie</a>
+</td>
+<td>
+Geometrische representatie van een object.</td>
+<td>
+<a class="external-link" href="https://geonovum.github.io/iso-19107-datatypen/#global_class_ISO191072003Spatialschema_GM_Point"> GM_Point</a>
+</td>
+<td>
+1</td>
+</tr>
+</tbody>
+</table>
+</section>
+
+<section class="notoc">
+<h5>Overzicht relaties van Transformator</h5>
+<table data-md-summary style="width: 100%">
+<colgroup style="width: 50%"></colgroup>
+<colgroup style="width: 50%"></colgroup>
+<tbody>
+<tr>
+  <th>Relatie</th>
+  <th>Definitie</th>
+</tr>
+<tr>
+<td>
+Transformator <a class="link" href="#informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_transformator_generalisatie_installatie" data-md-ref="c472539e-f8a2-4de0-97eb-419165946f3b">is specialisatie van</a>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_installatie" data-md-ref="4be0731f-b388-4350-9011-9f3dd1e16531">Installatie</a>
+</td>
+<td>
+Constructie die een technisch samenhangend systeem betreft dat een bepaald doel dient.</td>
+</tr>
+</tbody>
+</table>
+</section>
+
+<section class="notoc">
+<h5>Details attribuutsoorten van Transformator</h5>
+<section class="notoc" id="informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_transformator_attribuutsoort_geometrie" data-md-element="f98562a0-3bfc-49e6-9c7f-2b897cc96815" data-md-kind="Attribuutsoort">
+<h6>geometrie</h6>
+<p><strong>Attribuutsoort geometrie van <a class="link" href="#informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_transformator" data-md-ref="dd1d19b3-cbfa-4bdd-9cff-422a68e16881">Transformator</a></strong></p><table style="width: 100%">
+<colgroup style="width: 30%"></colgroup>
+<colgroup style="width: 70%"></colgroup>
+<tr data-md-field="identificatie" data-md-detail>
+<th>Identificatie</th>
+<td>http://modellen.geostandaarden.nl/def/ibro#geometrie</td>
+</tr>
+<tr data-md-field="naam">
+<th>Naam</th>
+<td>geometrie</td>
+</tr>
+<tr data-md-field="herkomst" data-md-detail>
+<th>Herkomst</th>
+<td>EMSO</td>
+</tr>
+<tr data-md-field="definitie" data-md-definition>
+<th>Definitie</th>
+<td>Geometrische representatie van een object.</td>
+</tr>
+<tr data-md-field="herkomstDefinitie" data-md-detail>
+<th>Herkomst definitie</th>
+<td>EMSO</td>
+</tr>
+<tr data-md-field="datumOpname" data-md-detail>
+<th>Datum opname</th>
+<td>2025-09-09</td>
+</tr>
+<tr data-md-field="identificerend">
+<th>Identificerend</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="heeftTijdlijnGeldigheid">
+<th>heeft tijdlijn geldigheid</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="heeftTijdlijnRegistratie">
+<th>heeft tijdlijn registratie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="kardinaliteit">
+<th>Kardinaliteit</th>
+<td>1</td>
+</tr>
+<tr data-md-field="authentiek">
+<th>Authentiek</th>
+<td>Overig</td>
+</tr>
+<tr data-md-field="indicatieAfleidbaar">
+<th>Indicatie afleidbaar</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="indicatieClassificerend">
+<th>Indicatie classificerend</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="mogelijkGeenWaarde">
+<th>Mogelijk geen waarde</th>
+<td>Nee</td>
+</tr>
+<tbody>
+</tbody>
+</table>
+</section>
+</section>
+
+</section>
+
+<section id="informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_verlichtingsarmatuur" data-md-element="b0f61c95-8918-483b-9b0c-2f106be2148c" data-md-kind="Objecttype">
+<h3>Verlichtingsarmatuur</h3>
+
+<table style="width: 100%">
+<colgroup style="width: 30%"></colgroup>
+<colgroup style="width: 70%"></colgroup>
+<tr data-md-field="identificatie" data-md-detail>
+<th>Identificatie</th>
+<td>http://modellen.geostandaarden.nl/def/ibro#Verlichtingsarmatuur</td>
+</tr>
+<tr data-md-field="naam">
+<th>Naam</th>
+<td>Verlichtingsarmatuur</td>
+</tr>
+<tr data-md-field="herkomst" data-md-detail>
+<th>Herkomst</th>
+<td>EMSO</td>
+</tr>
+<tr data-md-field="definitie" data-md-definition>
+<th>Definitie</th>
+<td>Installatie bedoeld voor verlichten van de openbare ruimte.</td>
+</tr>
+<tr data-md-field="herkomstDefinitie" data-md-detail>
+<th>Herkomst definitie</th>
+<td>EMSO</td>
+</tr>
+<tr data-md-field="begrip">
+<th>Begrip</th>
+<td>
+<a href="https://definities.geostandaarden.nl/ibro/id/begrip/verlichtingsarmatuur">https://definities.geostandaarden.nl/ibro/id/begrip/verlichtingsarmatuur</a></td>
+</tr>
+<tr data-md-field="datumOpname" data-md-detail>
+<th>Datum opname</th>
+<td>2025-09-09</td>
+</tr>
+<tr data-md-field="indicatieAbstractObject">
+<th>Indicatie abstract object</th>
+<td>Nee</td>
+</tr>
+<tbody>
+</tbody>
+</table>
+
+<section class="notoc">
+<h5>Details generalisaties van Verlichtingsarmatuur</h5>
+<table id="informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_verlichtingsarmatuur_generalisatie_installatie" data-md-element="64bd77e2-d47b-435e-8f74-521057c1fc13" data-md-kind="Generalisatie" style="width: 100%">
+<colgroup style="width: 30%"></colgroup>
+<colgroup style="width: 70%"></colgroup>
+<tr data-md-field="identificatie" data-md-detail>
+<th>Identificatie</th>
+<td>http://modellen.geostandaarden.nl/def/ibro#Verlichtingsarmatuur.generalisatie-Installatie</td>
+</tr>
+<tr data-md-field="subtype">
+<th>Subtype</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_verlichtingsarmatuur" data-md-ref="b0f61c95-8918-483b-9b0c-2f106be2148c">Verlichtingsarmatuur</a>
+</td>
+</tr>
+<tr data-md-field="supertype">
+<th>Supertype</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_installatie" data-md-ref="4be0731f-b388-4350-9011-9f3dd1e16531">Installatie</a>
+</td>
+</tr>
+<tr data-md-field="datumOpname" data-md-detail>
+<th>Datum opname</th>
+<td>2025-09-09</td>
+</tr>
+<tr data-md-field="mixin">
+<th>Mixin</th>
+<td>Nee</td>
+</tr>
+<tbody>
+</tbody>
+</table>
+</section>
+
+<section class="notoc">
+<h5>Overzicht attribuutsoorten van Verlichtingsarmatuur</h5>
+<table data-md-summary style="width: 100%">
+<colgroup style="width: 25%"></colgroup>
+<colgroup style="width: 50%"></colgroup>
+<colgroup style="width: 18%"></colgroup>
+<colgroup style="width: 7%"></colgroup>
+<tbody>
+<tr>
+  <th>Naam</th>
+  <th>Definitie</th>
+  <th>Type</th>
+  <th>Kard</th>
+</tr>
+<tr>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_verlichtingsarmatuur_attribuutsoort_geometrie" data-md-ref="18351838-db65-4696-907d-125a633ee07f">geometrie</a>
+</td>
+<td>
+Geometrische representatie van een object.</td>
+<td>
+<a class="external-link" href="https://geonovum.github.io/iso-19107-datatypen/#global_class_ISO191072003Spatialschema_GM_Point"> GM_Point</a>
+</td>
+<td>
+1</td>
+</tr>
+</tbody>
+</table>
+</section>
+
+<section class="notoc">
+<h5>Overzicht relaties van Verlichtingsarmatuur</h5>
+<table data-md-summary style="width: 100%">
+<colgroup style="width: 50%"></colgroup>
+<colgroup style="width: 50%"></colgroup>
+<tbody>
+<tr>
+  <th>Relatie</th>
+  <th>Definitie</th>
+</tr>
+<tr>
+<td>
+Verlichtingsarmatuur <a class="link" href="#informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_verlichtingsarmatuur_generalisatie_installatie" data-md-ref="64bd77e2-d47b-435e-8f74-521057c1fc13">is specialisatie van</a>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_installatie" data-md-ref="4be0731f-b388-4350-9011-9f3dd1e16531">Installatie</a>
+</td>
+<td>
+Constructie die een technisch samenhangend systeem betreft dat een bepaald doel dient.</td>
+</tr>
+</tbody>
+</table>
+</section>
+
+<section class="notoc">
+<h5>Details attribuutsoorten van Verlichtingsarmatuur</h5>
+<section class="notoc" id="informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_verlichtingsarmatuur_attribuutsoort_geometrie" data-md-element="18351838-db65-4696-907d-125a633ee07f" data-md-kind="Attribuutsoort">
+<h6>geometrie</h6>
+<p><strong>Attribuutsoort geometrie van <a class="link" href="#informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_verlichtingsarmatuur" data-md-ref="b0f61c95-8918-483b-9b0c-2f106be2148c">Verlichtingsarmatuur</a></strong></p><table style="width: 100%">
+<colgroup style="width: 30%"></colgroup>
+<colgroup style="width: 70%"></colgroup>
+<tr data-md-field="identificatie" data-md-detail>
+<th>Identificatie</th>
+<td>http://modellen.geostandaarden.nl/def/ibro#geometrie</td>
+</tr>
+<tr data-md-field="naam">
+<th>Naam</th>
+<td>geometrie</td>
+</tr>
+<tr data-md-field="herkomst" data-md-detail>
+<th>Herkomst</th>
+<td>EMSO</td>
+</tr>
+<tr data-md-field="definitie" data-md-definition>
+<th>Definitie</th>
+<td>Geometrische representatie van een object.</td>
+</tr>
+<tr data-md-field="herkomstDefinitie" data-md-detail>
+<th>Herkomst definitie</th>
+<td>EMSO</td>
+</tr>
+<tr data-md-field="datumOpname" data-md-detail>
+<th>Datum opname</th>
+<td>2025-09-09</td>
+</tr>
+<tr data-md-field="identificerend">
+<th>Identificerend</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="heeftTijdlijnGeldigheid">
+<th>heeft tijdlijn geldigheid</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="heeftTijdlijnRegistratie">
+<th>heeft tijdlijn registratie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="kardinaliteit">
+<th>Kardinaliteit</th>
+<td>1</td>
+</tr>
+<tr data-md-field="authentiek">
+<th>Authentiek</th>
+<td>Overig</td>
+</tr>
+<tr data-md-field="indicatieAfleidbaar">
+<th>Indicatie afleidbaar</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="indicatieClassificerend">
+<th>Indicatie classificerend</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="mogelijkGeenWaarde">
+<th>Mogelijk geen waarde</th>
+<td>Nee</td>
+</tr>
+<tbody>
+</tbody>
+</table>
+</section>
+</section>
+
+</section>
+
+<section id="informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_windturbine" data-md-element="850c32f6-c12e-4094-8640-7a13e88cc9da" data-md-kind="Objecttype">
+<h3>Windturbine</h3>
+
+<table style="width: 100%">
+<colgroup style="width: 30%"></colgroup>
+<colgroup style="width: 70%"></colgroup>
+<tr data-md-field="identificatie" data-md-detail>
+<th>Identificatie</th>
+<td>http://modellen.geostandaarden.nl/def/ibro#Windturbine</td>
+</tr>
+<tr data-md-field="naam">
+<th>Naam</th>
+<td>Windturbine</td>
+</tr>
+<tr data-md-field="herkomst" data-md-detail>
+<th>Herkomst</th>
+<td>EMSO</td>
+</tr>
+<tr data-md-field="definitie" data-md-definition>
+<th>Definitie</th>
+<td>Turbine waarin winddruk omgezet wordt in mechanische energie.</td>
+</tr>
+<tr data-md-field="herkomstDefinitie" data-md-detail>
+<th>Herkomst definitie</th>
+<td>EMSO</td>
+</tr>
+<tr data-md-field="begrip">
+<th>Begrip</th>
+<td>
+<a href="https://definities.geostandaarden.nl/ibro/id/begrip/windturbine">https://definities.geostandaarden.nl/ibro/id/begrip/windturbine</a></td>
+</tr>
+<tr data-md-field="datumOpname" data-md-detail>
+<th>Datum opname</th>
+<td>2025-09-09</td>
+</tr>
+<tr data-md-field="indicatieAbstractObject">
+<th>Indicatie abstract object</th>
+<td>Nee</td>
+</tr>
+<tbody>
+</tbody>
+</table>
+
+<section class="notoc">
+<h5>Details generalisaties van Windturbine</h5>
+<table id="informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_windturbine_generalisatie_installatie" data-md-element="1870b676-c2ab-492e-815f-168d8cb81381" data-md-kind="Generalisatie" style="width: 100%">
+<colgroup style="width: 30%"></colgroup>
+<colgroup style="width: 70%"></colgroup>
+<tr data-md-field="identificatie" data-md-detail>
+<th>Identificatie</th>
+<td>http://modellen.geostandaarden.nl/def/ibro#Windturbine.generalisatie-Installatie</td>
+</tr>
+<tr data-md-field="subtype">
+<th>Subtype</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_windturbine" data-md-ref="850c32f6-c12e-4094-8640-7a13e88cc9da">Windturbine</a>
+</td>
+</tr>
+<tr data-md-field="supertype">
+<th>Supertype</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_installatie" data-md-ref="4be0731f-b388-4350-9011-9f3dd1e16531">Installatie</a>
+</td>
+</tr>
+<tr data-md-field="datumOpname" data-md-detail>
+<th>Datum opname</th>
+<td>2025-09-09</td>
+</tr>
+<tr data-md-field="mixin">
+<th>Mixin</th>
+<td>Nee</td>
+</tr>
+<tbody>
+</tbody>
+</table>
+</section>
+
+<section class="notoc">
+<h5>Overzicht attribuutsoorten van Windturbine</h5>
+<table data-md-summary style="width: 100%">
+<colgroup style="width: 25%"></colgroup>
+<colgroup style="width: 50%"></colgroup>
+<colgroup style="width: 18%"></colgroup>
+<colgroup style="width: 7%"></colgroup>
+<tbody>
+<tr>
+  <th>Naam</th>
+  <th>Definitie</th>
+  <th>Type</th>
+  <th>Kard</th>
+</tr>
+<tr>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_windturbine_attribuutsoort_geometrie" data-md-ref="fd68560b-f527-4e46-a38f-4509796599fc">geometrie</a>
+</td>
+<td>
+Geometrische representatie van een object.</td>
+<td>
+<a class="external-link" href="https://geonovum.github.io/iso-19107-datatypen/#global_class_ISO191072003Spatialschema_GM_Point"> GM_Point</a>
+</td>
+<td>
+1</td>
+</tr>
+</tbody>
+</table>
+</section>
+
+<section class="notoc">
+<h5>Overzicht relaties van Windturbine</h5>
+<table data-md-summary style="width: 100%">
+<colgroup style="width: 50%"></colgroup>
+<colgroup style="width: 50%"></colgroup>
+<tbody>
+<tr>
+  <th>Relatie</th>
+  <th>Definitie</th>
+</tr>
+<tr>
+<td>
+Windturbine <a class="link" href="#informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_windturbine_generalisatie_installatie" data-md-ref="1870b676-c2ab-492e-815f-168d8cb81381">is specialisatie van</a>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_installatie" data-md-ref="4be0731f-b388-4350-9011-9f3dd1e16531">Installatie</a>
+</td>
+<td>
+Constructie die een technisch samenhangend systeem betreft dat een bepaald doel dient.</td>
+</tr>
+</tbody>
+</table>
+</section>
+
+<section class="notoc">
+<h5>Details attribuutsoorten van Windturbine</h5>
+<section class="notoc" id="informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_windturbine_attribuutsoort_geometrie" data-md-element="fd68560b-f527-4e46-a38f-4509796599fc" data-md-kind="Attribuutsoort">
+<h6>geometrie</h6>
+<p><strong>Attribuutsoort geometrie van <a class="link" href="#informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_windturbine" data-md-ref="850c32f6-c12e-4094-8640-7a13e88cc9da">Windturbine</a></strong></p><table style="width: 100%">
+<colgroup style="width: 30%"></colgroup>
+<colgroup style="width: 70%"></colgroup>
+<tr data-md-field="identificatie" data-md-detail>
+<th>Identificatie</th>
+<td>http://modellen.geostandaarden.nl/def/ibro#geometrie</td>
+</tr>
+<tr data-md-field="naam">
+<th>Naam</th>
+<td>geometrie</td>
+</tr>
+<tr data-md-field="herkomst" data-md-detail>
+<th>Herkomst</th>
+<td>EMSO</td>
+</tr>
+<tr data-md-field="definitie" data-md-definition>
+<th>Definitie</th>
+<td>Geometrische representatie van een object.</td>
+</tr>
+<tr data-md-field="herkomstDefinitie" data-md-detail>
+<th>Herkomst definitie</th>
+<td>EMSO</td>
+</tr>
+<tr data-md-field="datumOpname" data-md-detail>
+<th>Datum opname</th>
+<td>2025-09-09</td>
+</tr>
+<tr data-md-field="identificerend">
+<th>Identificerend</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="heeftTijdlijnGeldigheid">
+<th>heeft tijdlijn geldigheid</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="heeftTijdlijnRegistratie">
+<th>heeft tijdlijn registratie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="kardinaliteit">
+<th>Kardinaliteit</th>
+<td>1</td>
+</tr>
+<tr data-md-field="authentiek">
+<th>Authentiek</th>
+<td>Overig</td>
+</tr>
+<tr data-md-field="indicatieAfleidbaar">
+<th>Indicatie afleidbaar</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="indicatieClassificerend">
+<th>Indicatie classificerend</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="mogelijkGeenWaarde">
+<th>Mogelijk geen waarde</th>
+<td>Nee</td>
+</tr>
+<tbody>
+</tbody>
+</table>
+</section>
+</section>
+
+</section>
+
+<section id="informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_zonnepanelen" data-md-element="95711460-02c9-4303-8125-ab50668aadfc" data-md-kind="Objecttype">
+<h3>Zonnepanelen</h3>
+
+<table style="width: 100%">
+<colgroup style="width: 30%"></colgroup>
+<colgroup style="width: 70%"></colgroup>
+<tr data-md-field="identificatie" data-md-detail>
+<th>Identificatie</th>
+<td>http://modellen.geostandaarden.nl/def/ibro#Zonnepanelen</td>
+</tr>
+<tr data-md-field="naam">
+<th>Naam</th>
+<td>Zonnepanelen</td>
+</tr>
+<tr data-md-field="herkomst" data-md-detail>
+<th>Herkomst</th>
+<td>EMSO</td>
+</tr>
+<tr data-md-field="definitie" data-md-definition>
+<th>Definitie</th>
+<td>Installatie om zonne-energie om te zetten in energie.</td>
+</tr>
+<tr data-md-field="herkomstDefinitie" data-md-detail>
+<th>Herkomst definitie</th>
+<td>EMSO</td>
+</tr>
+<tr data-md-field="begrip">
+<th>Begrip</th>
+<td>
+<a href="https://definities.geostandaarden.nl/ibro/id/begrip/zonnepanelen">https://definities.geostandaarden.nl/ibro/id/begrip/zonnepanelen</a></td>
+</tr>
+<tr data-md-field="datumOpname" data-md-detail>
+<th>Datum opname</th>
+<td>2025-09-09</td>
+</tr>
+<tr data-md-field="indicatieAbstractObject">
+<th>Indicatie abstract object</th>
+<td>Nee</td>
+</tr>
+<tbody>
+</tbody>
+</table>
+
+<section class="notoc">
+<h5>Details generalisaties van Zonnepanelen</h5>
+<table id="informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_zonnepanelen_generalisatie_installatie" data-md-element="e803cfad-2cd6-4181-902b-1570e4864883" data-md-kind="Generalisatie" style="width: 100%">
+<colgroup style="width: 30%"></colgroup>
+<colgroup style="width: 70%"></colgroup>
+<tr data-md-field="identificatie" data-md-detail>
+<th>Identificatie</th>
+<td>http://modellen.geostandaarden.nl/def/ibro#Zonnepanelen.generalisatie-Installatie</td>
+</tr>
+<tr data-md-field="subtype">
+<th>Subtype</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_zonnepanelen" data-md-ref="95711460-02c9-4303-8125-ab50668aadfc">Zonnepanelen</a>
+</td>
+</tr>
+<tr data-md-field="supertype">
+<th>Supertype</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_installatie" data-md-ref="4be0731f-b388-4350-9011-9f3dd1e16531">Installatie</a>
+</td>
+</tr>
+<tr data-md-field="datumOpname" data-md-detail>
+<th>Datum opname</th>
+<td>2025-09-09</td>
+</tr>
+<tr data-md-field="mixin">
+<th>Mixin</th>
+<td>Nee</td>
+</tr>
+<tbody>
+</tbody>
+</table>
+</section>
+
+<section class="notoc">
+<h5>Overzicht attribuutsoorten van Zonnepanelen</h5>
+<table data-md-summary style="width: 100%">
+<colgroup style="width: 25%"></colgroup>
+<colgroup style="width: 50%"></colgroup>
+<colgroup style="width: 18%"></colgroup>
+<colgroup style="width: 7%"></colgroup>
+<tbody>
+<tr>
+  <th>Naam</th>
+  <th>Definitie</th>
+  <th>Type</th>
+  <th>Kard</th>
+</tr>
+<tr>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_zonnepanelen_attribuutsoort_geometrie" data-md-ref="55762e68-5a83-4eed-b1d4-4e7976b196f3">geometrie</a>
+</td>
+<td>
+Geometrische representatie van een object.</td>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_kern_keuze_datatype__punt_of_vlak" data-md-ref="ba47ac41-84e2-4512-a62a-55904a00fc08">PuntOfVlak</a>
+</td>
+<td>
+1</td>
+</tr>
+</tbody>
+</table>
+</section>
+
+<section class="notoc">
+<h5>Overzicht relaties van Zonnepanelen</h5>
+<table data-md-summary style="width: 100%">
+<colgroup style="width: 50%"></colgroup>
+<colgroup style="width: 50%"></colgroup>
+<tbody>
+<tr>
+  <th>Relatie</th>
+  <th>Definitie</th>
+</tr>
+<tr>
+<td>
+Zonnepanelen <a class="link" href="#informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_zonnepanelen_generalisatie_installatie" data-md-ref="e803cfad-2cd6-4181-902b-1570e4864883">is specialisatie van</a>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_installatie" data-md-ref="4be0731f-b388-4350-9011-9f3dd1e16531">Installatie</a>
+</td>
+<td>
+Constructie die een technisch samenhangend systeem betreft dat een bepaald doel dient.</td>
+</tr>
+</tbody>
+</table>
+</section>
+
+<section class="notoc">
+<h5>Details attribuutsoorten van Zonnepanelen</h5>
+<section class="notoc" id="informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_zonnepanelen_attribuutsoort_geometrie" data-md-element="55762e68-5a83-4eed-b1d4-4e7976b196f3" data-md-kind="Attribuutsoort">
+<h6>geometrie</h6>
+<p><strong>Attribuutsoort geometrie van <a class="link" href="#informatiemodel_imibro_logisch_domein_overige_constructies_objecttype_zonnepanelen" data-md-ref="95711460-02c9-4303-8125-ab50668aadfc">Zonnepanelen</a></strong></p><table style="width: 100%">
+<colgroup style="width: 30%"></colgroup>
+<colgroup style="width: 70%"></colgroup>
+<tr data-md-field="identificatie" data-md-detail>
+<th>Identificatie</th>
+<td>http://modellen.geostandaarden.nl/def/ibro#geometrie</td>
+</tr>
+<tr data-md-field="naam">
+<th>Naam</th>
+<td>geometrie</td>
+</tr>
+<tr data-md-field="herkomst" data-md-detail>
+<th>Herkomst</th>
+<td>EMSO</td>
+</tr>
+<tr data-md-field="definitie" data-md-definition>
+<th>Definitie</th>
+<td>Geometrische representatie van een object.</td>
+</tr>
+<tr data-md-field="herkomstDefinitie" data-md-detail>
+<th>Herkomst definitie</th>
+<td>EMSO</td>
+</tr>
+<tr data-md-field="datumOpname" data-md-detail>
+<th>Datum opname</th>
+<td>2025-09-09</td>
+</tr>
+<tr data-md-field="identificerend">
+<th>Identificerend</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="heeftTijdlijnGeldigheid">
+<th>heeft tijdlijn geldigheid</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="heeftTijdlijnRegistratie">
+<th>heeft tijdlijn registratie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="kardinaliteit">
+<th>Kardinaliteit</th>
+<td>1</td>
+</tr>
+<tr data-md-field="authentiek">
+<th>Authentiek</th>
+<td>Overig</td>
+</tr>
+<tr data-md-field="indicatieAfleidbaar">
+<th>Indicatie afleidbaar</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="indicatieClassificerend">
+<th>Indicatie classificerend</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="mogelijkGeenWaarde">
+<th>Mogelijk geen waarde</th>
+<td>Nee</td>
+</tr>
+<tbody>
+</tbody>
+</table>
+</section>
+</section>
+
+</section>
+</section>

@@ -121,5 +121,12 @@ let respecConfig = {
       date: "20 juni 2022",
       publisher: "NEN",
     }
-  }
+  },
+  modeldesk: {
+    features: {
+      diagramBacklinks: true,
+      hoverCards: true,
+      layout: true,
+    },
+  },
 };

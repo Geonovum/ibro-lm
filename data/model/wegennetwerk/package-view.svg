@@ -1,0 +1,1003 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1724 1889" width="1724" height="1889" role="group" aria-label="Package View (Wegennetwerk)" font-family="Inter, ui-sans-serif, system-ui, -apple-system, &apos;Segoe UI&apos;, Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="md-a2940f5a-55f1-35d3-8e76-0ae85b9eea9d-triangle-filled" markerWidth="20" markerHeight="20" refX="20" refY="10" orient="auto" markerUnits="strokeWidth">
+      <line x1="16" y1="10" x2="20" y2="10" fill="none" stroke="white" stroke-width="2"/>
+      <path d="M 6 4 L 19 10 L 6 16 L 10 10 Z" fill="#4b5563" stroke="#4b5563" stroke-width="1"/>
+    </marker>
+    <marker id="md-a2940f5a-55f1-35d3-8e76-0ae85b9eea9d-triangle-hollow" markerWidth="24" markerHeight="24" refX="24" refY="12" orient="auto" markerUnits="strokeWidth">
+      <line x1="20" y1="12" x2="24" y2="12" fill="none" stroke="white" stroke-width="2"/>
+      <path d="M 6 2 L 22 12 L 6 22 Z" fill="white" stroke="#4b5563" stroke-width="2"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1724" height="1889" fill="#ffffff"/>
+  <g data-md-element="2b348825-8563-4450-a73f-87246573f00b">
+    <a href="#informatiemodel_imibro_logisch_domein_kern_objecttype_functionele_ruimte_generalisatie_object">
+      <title>⁨«Generalisatie»⁩ (⁨FunctioneleRuimte⁩ → ⁨Object⁩)</title>
+      <path d="M656.75 275L656.75 158" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-a2940f5a-55f1-35d3-8e76-0ae85b9eea9d-triangle-hollow)"/>
+      <path d="M656.75 275L656.75 158" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="7ecccab4-f5d3-4f74-81e2-bdab742dbd07">
+    <a href="#informatiemodel_imibro_logisch_domein_transportnetwerk_objecttype_netwerkeigenschap_generalisatie_object">
+      <title>⁨«Generalisatie»⁩ (⁨Netwerkeigenschap⁩ → ⁨Object⁩)</title>
+      <path d="M871.75 302L871.75 158" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-a2940f5a-55f1-35d3-8e76-0ae85b9eea9d-triangle-hollow)"/>
+      <path d="M871.75 302L871.75 158" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="c974db44-601a-468c-8412-6715d169a4ca">
+    <a href="#informatiemodel_imibro_logisch_domein_wegennetwerk_objecttype_baanknoop_generalisatie_transportknoop">
+      <title>⁨«Generalisatie»⁩ (⁨Baanknoop⁩ → ⁨Transportknoop⁩)</title>
+      <path d="M449.75 1281L 449.75,1261Q 449.75,1256 444.75,1256L 352.75,1256Q 347.75,1256 347.75,1251L347.75 819" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-a2940f5a-55f1-35d3-8e76-0ae85b9eea9d-triangle-hollow)"/>
+      <path d="M449.75 1281L 449.75,1261Q 449.75,1256 444.75,1256L 352.75,1256Q 347.75,1256 347.75,1251L347.75 819" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="efa7d693-4f2e-44e2-878c-5da15cdd8057">
+    <a href="#informatiemodel_imibro_logisch_domein_wegennetwerk_objecttype_strookknoop_generalisatie_transportknoop">
+      <title>⁨«Generalisatie»⁩ (⁨Strookknoop⁩ → ⁨Transportknoop⁩)</title>
+      <path d="M253.75 1547L253.75 819" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-a2940f5a-55f1-35d3-8e76-0ae85b9eea9d-triangle-hollow)"/>
+      <path d="M253.75 1547L253.75 819" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="1d2b503f-9bf2-4c22-ab09-4542e93de160">
+    <a href="#informatiemodel_imibro_logisch_domein_wegennetwerk_objecttype_strookverbinding_generalisatie_wegverkeerruimteverbinding">
+      <title>⁨«Generalisatie»⁩ (⁨Strookverbinding⁩ → ⁨Wegverkeerruimteverbinding⁩)</title>
+      <path d="M484.75 1766L 484.75,1746Q 484.75,1741 489.75,1741L 1221.75,1741Q 1226.75,1741 1226.75,1736L1226.75 1082" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-a2940f5a-55f1-35d3-8e76-0ae85b9eea9d-triangle-hollow)"/>
+      <path d="M484.75 1766L 484.75,1746Q 484.75,1741 489.75,1741L 1221.75,1741Q 1226.75,1741 1226.75,1736L1226.75 1082" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="c85c9da0-6c06-4d47-9142-a9fbde83a072">
+    <a href="#informatiemodel_imibro_logisch_domein_wegennetwerk_objecttype_baanverbinding_generalisatie_wegverkeerruimteverbinding">
+      <title>⁨«Generalisatie»⁩ (⁨Baanverbinding⁩ → ⁨Wegverkeerruimteverbinding⁩)</title>
+      <path d="M738.75 1520L 738.75,1500Q 738.75,1495 743.75,1495L 1127.75,1495Q 1132.75,1495 1132.75,1490L1132.75 1082" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-a2940f5a-55f1-35d3-8e76-0ae85b9eea9d-triangle-hollow)"/>
+      <path d="M738.75 1520L 738.75,1500Q 738.75,1495 743.75,1495L 1127.75,1495Q 1132.75,1495 1132.75,1490L1132.75 1082" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="feba1bf4-23e1-45f5-8b46-f6cdec1c1fe7">
+    <a href="#informatiemodel_imibro_logisch_domein_wegennetwerk_objecttype_wegverbinding_relatiesoort_heeft_openbare_ruimte">
+      <title>⁨«Relatiesoort» heeftOpenbareRuimte⁩ (⁨Wegverbinding⁩ → ⁨OpenbareRuimte⁩)</title>
+      <desc>⁨Wegverbinding⁩: ⁨0..*⁩; ⁨OpenbareRuimte⁩: ⁨0..*⁩</desc>
+      <path d="M860.75 1235L 860.75,1213Q 860.75,1208 865.75,1208L 879.75,1208Q 884.75,1208 884.75,1203L884.75 839" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-a2940f5a-55f1-35d3-8e76-0ae85b9eea9d-triangle-filled)"/>
+      <path d="M860.75 1235L 860.75,1213Q 860.75,1208 865.75,1208L 879.75,1208Q 884.75,1208 884.75,1203L884.75 839" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="956d1d18-9894-47f1-ac37-3aad3da54771">
+    <a href="#informatiemodel_imibro_logisch_domein_wegennetwerk_objecttype_strookknoop_relatiesoort_inkomende_verbinding">
+      <title>⁨«Relatiesoort» /inkomendeVerbinding⁩ (⁨Strookknoop⁩ → ⁨Strookverbinding⁩)</title>
+      <desc>⁨Strookknoop⁩: ⁨0..1⁩; ⁨Strookverbinding⁩: ⁨0..*⁩</desc>
+      <path d="M138.75 1596L 138.75,1645Q 138.75,1650 133.75,1650L 84.75,1650Q 79.75,1650 79.75,1655L 79.75,1721Q 79.75,1726 84.75,1726L 220.75,1726Q 225.75,1726 225.75,1731L225.75 1766" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-a2940f5a-55f1-35d3-8e76-0ae85b9eea9d-triangle-filled)"/>
+      <path d="M138.75 1596L 138.75,1645Q 138.75,1650 133.75,1650L 84.75,1650Q 79.75,1650 79.75,1655L 79.75,1721Q 79.75,1726 84.75,1726L 220.75,1726Q 225.75,1726 225.75,1731L225.75 1766" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="47a8af97-0234-4c56-9608-f1fdb5b39f45">
+    <a href="#informatiemodel_imibro_logisch_domein_wegennetwerk_objecttype_strookknoop_relatiesoort_uitgaande_verbinding">
+      <title>⁨«Relatiesoort» /uitgaandeVerbinding⁩ (⁨Strookknoop⁩ → ⁨Strookverbinding⁩)</title>
+      <desc>⁨Strookknoop⁩: ⁨0..1⁩; ⁨Strookverbinding⁩: ⁨0..*⁩</desc>
+      <path d="M215.75 1596L 215.75,1711Q 215.75,1716 220.75,1716L 273.75,1716Q 278.75,1716 278.75,1721L278.75 1766" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-a2940f5a-55f1-35d3-8e76-0ae85b9eea9d-triangle-filled)"/>
+      <path d="M215.75 1596L 215.75,1711Q 215.75,1716 220.75,1716L 273.75,1716Q 278.75,1716 278.75,1721L278.75 1766" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="a286b4ef-d033-4973-a328-e4c53b473342">
+    <a href="#informatiemodel_imibro_logisch_domein_wegennetwerk_objecttype_strookverbinding_relatiesoort_startknoop">
+      <title>⁨«Relatiesoort» startknoop⁩ (⁨Strookverbinding⁩ → ⁨Strookknoop⁩)</title>
+      <desc>⁨Strookverbinding⁩: ⁨0..*⁩; ⁨Strookknoop⁩: ⁨0..1⁩</desc>
+      <path d="M330.75 1766L 330.75,1655Q 330.75,1650 325.75,1650L 297.75,1650Q 292.75,1650 292.75,1645L292.75 1596" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-a2940f5a-55f1-35d3-8e76-0ae85b9eea9d-triangle-filled)"/>
+      <path d="M330.75 1766L 330.75,1655Q 330.75,1650 325.75,1650L 297.75,1650Q 292.75,1650 292.75,1645L292.75 1596" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="0a5c3389-a83b-4169-ba3b-5b213b468638">
+    <a href="#informatiemodel_imibro_logisch_domein_wegennetwerk_objecttype_strookverbinding_relatiesoort_eindknoop">
+      <title>⁨«Relatiesoort» eindknoop⁩ (⁨Strookverbinding⁩ → ⁨Strookknoop⁩)</title>
+      <desc>⁨Strookverbinding⁩: ⁨0..*⁩; ⁨Strookknoop⁩: ⁨0..1⁩</desc>
+      <path d="M382.75 1766L 382.75,1726Q 382.75,1721 387.75,1721L 422.75,1721Q 427.75,1721 427.75,1716L 427.75,1655Q 427.75,1650 422.75,1650L 374.75,1650Q 369.75,1650 369.75,1645L369.75 1596" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-a2940f5a-55f1-35d3-8e76-0ae85b9eea9d-triangle-filled)"/>
+      <path d="M382.75 1766L 382.75,1726Q 382.75,1721 387.75,1721L 422.75,1721Q 427.75,1721 427.75,1716L 427.75,1655Q 427.75,1650 422.75,1650L 374.75,1650Q 369.75,1650 369.75,1645L369.75 1596" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="23d3f991-1ae3-4232-8065-7ef3e222b7fc">
+    <a href="#informatiemodel_imibro_logisch_domein_wegennetwerk_objecttype_strookverbinding_relatiesoort_is_onderdeel_van">
+      <title>⁨«Relatiesoort» isOnderdeelVan⁩ (⁨Strookverbinding⁩ → ⁨Baanverbinding⁩)</title>
+      <desc>⁨Strookverbinding⁩: ⁨1..*⁩; ⁨Baanverbinding⁩: ⁨1 «Relatierol doel»⁩</desc>
+      <path d="M434.75 1766L 434.75,1736Q 434.75,1731 439.75,1731L 604.75,1731Q 609.75,1731 609.75,1726L609.75 1622" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-a2940f5a-55f1-35d3-8e76-0ae85b9eea9d-triangle-filled)"/>
+      <path d="M434.75 1766L 434.75,1736Q 434.75,1731 439.75,1731L 604.75,1731Q 609.75,1731 609.75,1726L609.75 1622" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="88b6b3e5-41f8-4677-9d97-b7c59a7a74d5">
+    <a href="#informatiemodel_imibro_logisch_domein_wegennetwerk_objecttype_baanknoop_relatiesoort_inkomende_verbinding">
+      <title>⁨«Relatiesoort» /inkomendeVerbinding⁩ (⁨Baanknoop⁩ → ⁨Baanverbinding⁩)</title>
+      <desc>⁨Baanknoop⁩: ⁨0..1⁩; ⁨Baanverbinding⁩: ⁨0..*⁩</desc>
+      <path d="M333.75 1330L 333.75,1475Q 333.75,1480 338.75,1480L 475.75,1480Q 480.75,1480 480.75,1485L480.75 1520" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-a2940f5a-55f1-35d3-8e76-0ae85b9eea9d-triangle-filled)"/>
+      <path d="M333.75 1330L 333.75,1475Q 333.75,1480 338.75,1480L 475.75,1480Q 480.75,1480 480.75,1485L480.75 1520" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="091af92b-6087-42a7-98b1-e1d87afd1f14">
+    <a href="#informatiemodel_imibro_logisch_domein_wegennetwerk_objecttype_baanknoop_relatiesoort_uitgaande_verbinding">
+      <title>⁨«Relatiesoort» /uitgaandeVerbinding⁩ (⁨Baanknoop⁩ → ⁨Baanverbinding⁩)</title>
+      <desc>⁨Baanknoop⁩: ⁨0..1⁩; ⁨Baanverbinding⁩: ⁨0..*⁩</desc>
+      <path d="M410.75 1330L 410.75,1399Q 410.75,1404 415.75,1404L 464.75,1404Q 469.75,1404 469.75,1409L 469.75,1465Q 469.75,1470 474.75,1470L 527.75,1470Q 532.75,1470 532.75,1475L532.75 1520" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-a2940f5a-55f1-35d3-8e76-0ae85b9eea9d-triangle-filled)"/>
+      <path d="M410.75 1330L 410.75,1399Q 410.75,1404 415.75,1404L 464.75,1404Q 469.75,1404 469.75,1409L 469.75,1465Q 469.75,1470 474.75,1470L 527.75,1470Q 532.75,1470 532.75,1475L532.75 1520" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="14f460e8-ebdd-434f-b85e-34befe7cba16">
+    <a href="#informatiemodel_imibro_logisch_domein_wegennetwerk_objecttype_baanverbinding_relatiesoort_eindknoop">
+      <title>⁨«Relatiesoort» eindknoop⁩ (⁨Baanverbinding⁩ → ⁨Baanknoop⁩)</title>
+      <desc>⁨Baanverbinding⁩: ⁨0..*⁩; ⁨Baanknoop⁩: ⁨0..1⁩</desc>
+      <path d="M584.75 1520L 584.75,1409Q 584.75,1404 579.75,1404L 492.75,1404Q 487.75,1404 487.75,1399L487.75 1330" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-a2940f5a-55f1-35d3-8e76-0ae85b9eea9d-triangle-filled)"/>
+      <path d="M584.75 1520L 584.75,1409Q 584.75,1404 579.75,1404L 492.75,1404Q 487.75,1404 487.75,1399L487.75 1330" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="53418755-9627-48fd-9a37-c6d6fe732421">
+    <a href="#informatiemodel_imibro_logisch_domein_wegennetwerk_objecttype_baanverbinding_relatiesoort_startknoop">
+      <title>⁨«Relatiesoort» startknoop⁩ (⁨Baanverbinding⁩ → ⁨Baanknoop⁩)</title>
+      <desc>⁨Baanverbinding⁩: ⁨0..*⁩; ⁨Baanknoop⁩: ⁨0..1⁩</desc>
+      <path d="M636.75 1520L 636.75,1480Q 636.75,1475 641.75,1475L 676.75,1475Q 681.75,1475 681.75,1470L 681.75,1399Q 681.75,1394 676.75,1394L 570.75,1394Q 565.75,1394 565.75,1389L565.75 1330" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-a2940f5a-55f1-35d3-8e76-0ae85b9eea9d-triangle-filled)"/>
+      <path d="M636.75 1520L 636.75,1480Q 636.75,1475 641.75,1475L 676.75,1475Q 681.75,1475 681.75,1470L 681.75,1399Q 681.75,1394 676.75,1394L 570.75,1394Q 565.75,1394 565.75,1389L565.75 1330" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="610c47ca-830b-4afb-a4b0-b7d2a3a8b9a8">
+    <a href="#informatiemodel_imibro_logisch_domein_wegennetwerk_objecttype_baanverbinding_relatiesoort_is_onderdeel_van">
+      <title>⁨«Relatiesoort» isOnderdeelVan⁩ (⁨Baanverbinding⁩ → ⁨Wegverbinding⁩)</title>
+      <desc>⁨Baanverbinding⁩: ⁨1..*⁩; ⁨Wegverbinding⁩: ⁨1 «Relatierol doel»⁩</desc>
+      <path d="M688.75 1520L 688.75,1490Q 688.75,1485 693.75,1485L 777.75,1485Q 782.75,1485 782.75,1480L782.75 1377" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-a2940f5a-55f1-35d3-8e76-0ae85b9eea9d-triangle-filled)"/>
+      <path d="M688.75 1520L 688.75,1490Q 688.75,1485 693.75,1485L 777.75,1485Q 782.75,1485 782.75,1480L782.75 1377" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="4ea46806-60e7-4938-86e4-b434682a90b2">
+    <a href="#informatiemodel_imibro_logisch_domein_wegennetwerk_objecttype_wegverbinding_relatiesoort_eindknoop">
+      <title>⁨«Relatiesoort» eindknoop⁩ (⁨Wegverbinding⁩ → ⁨Wegknoop⁩)</title>
+      <desc>⁨Wegverbinding⁩: ⁨0..*⁩; ⁨Wegknoop⁩: ⁨0..1⁩</desc>
+      <path d="M652.75 1235L 652.75,1213Q 652.75,1208 647.75,1208L 436.75,1208Q 431.75,1208 431.75,1203L 431.75,1127Q 431.75,1122 436.75,1122L 487.75,1122Q 492.75,1122 492.75,1117L492.75 1082" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-a2940f5a-55f1-35d3-8e76-0ae85b9eea9d-triangle-filled)"/>
+      <path d="M652.75 1235L 652.75,1213Q 652.75,1208 647.75,1208L 436.75,1208Q 431.75,1208 431.75,1203L 431.75,1127Q 431.75,1122 436.75,1122L 487.75,1122Q 492.75,1122 492.75,1117L492.75 1082" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="f895b0d3-f20b-41c0-b2a2-d7ff7d8683a6">
+    <a href="#informatiemodel_imibro_logisch_domein_wegennetwerk_objecttype_wegverbinding_relatiesoort_startknoop">
+      <title>⁨«Relatiesoort» startknoop⁩ (⁨Wegverbinding⁩ → ⁨Wegknoop⁩)</title>
+      <desc>⁨Wegverbinding⁩: ⁨0..*⁩; ⁨Wegknoop⁩: ⁨0..1⁩</desc>
+      <path d="M704.75 1235L 704.75,1203Q 704.75,1198 699.75,1198L 533.75,1198Q 528.75,1198 528.75,1193L 528.75,1127Q 528.75,1122 533.75,1122L 564.75,1122Q 569.75,1122 569.75,1117L569.75 1082" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-a2940f5a-55f1-35d3-8e76-0ae85b9eea9d-triangle-filled)"/>
+      <path d="M704.75 1235L 704.75,1203Q 704.75,1198 699.75,1198L 533.75,1198Q 528.75,1198 528.75,1193L 528.75,1127Q 528.75,1122 533.75,1122L 564.75,1122Q 569.75,1122 569.75,1117L569.75 1082" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="4cf24e41-4330-4bbf-a8a6-f4e2ab666409">
+    <a href="#informatiemodel_imibro_logisch_domein_wegennetwerk_objecttype_wegknoop_relatiesoort_inkomende_verbinding">
+      <title>⁨«Relatiesoort» /inkomendeVerbinding⁩ (⁨Wegknoop⁩ → ⁨Wegverbinding⁩)</title>
+      <desc>⁨Wegknoop⁩: ⁨0..1⁩; ⁨Wegverbinding⁩: ⁨0..*⁩</desc>
+      <path d="M646.75 1082L 646.75,1183Q 646.75,1188 651.75,1188L 751.75,1188Q 756.75,1188 756.75,1193L756.75 1235" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-a2940f5a-55f1-35d3-8e76-0ae85b9eea9d-triangle-filled)"/>
+      <path d="M646.75 1082L 646.75,1183Q 646.75,1188 651.75,1188L 751.75,1188Q 756.75,1188 756.75,1193L756.75 1235" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="6210af03-3195-4344-ac97-17651a9ad010">
+    <a href="#informatiemodel_imibro_logisch_domein_wegennetwerk_objecttype_wegknoop_relatiesoort_uitgaande_verbinding">
+      <title>⁨«Relatiesoort» /uitgaandeVerbinding⁩ (⁨Wegknoop⁩ → ⁨Wegverbinding⁩)</title>
+      <desc>⁨Wegknoop⁩: ⁨0..1⁩; ⁨Wegverbinding⁩: ⁨0..*⁩</desc>
+      <path d="M723.75 1082L 723.75,1117Q 723.75,1122 728.75,1122L 803.75,1122Q 808.75,1122 808.75,1127L808.75 1235" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-a2940f5a-55f1-35d3-8e76-0ae85b9eea9d-triangle-filled)"/>
+      <path d="M723.75 1082L 723.75,1117Q 723.75,1122 728.75,1122L 803.75,1122Q 808.75,1122 808.75,1127L808.75 1235" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="0915de1a-cc9a-48b2-8642-b729a230a138">
+    <a href="#informatiemodel_imibro_logisch_domein_wegennetwerk_objecttype_wegverbinding_generalisatie_wegverkeerruimteverbinding">
+      <title>⁨«Generalisatie»⁩ (⁨Wegverbinding⁩ → ⁨Wegverkeerruimteverbinding⁩)</title>
+      <path d="M911.75 1235L 911.75,1215Q 911.75,1210 916.75,1210L 1034.75,1210Q 1039.75,1210 1039.75,1205L1039.75 1082" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-a2940f5a-55f1-35d3-8e76-0ae85b9eea9d-triangle-hollow)"/>
+      <path d="M911.75 1235L 911.75,1215Q 911.75,1210 916.75,1210L 1034.75,1210Q 1039.75,1210 1039.75,1205L1039.75 1082" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="461ad650-62da-4c9f-979b-13ee766e2d17">
+    <a href="#informatiemodel_imibro_logisch_domein_wegennetwerk_objecttype_wegknoop_generalisatie_transportknoop">
+      <title>⁨«Generalisatie»⁩ (⁨Wegknoop⁩ → ⁨Transportknoop⁩)</title>
+      <path d="M479.75 960L479.75 819" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-a2940f5a-55f1-35d3-8e76-0ae85b9eea9d-triangle-hollow)"/>
+      <path d="M479.75 960L479.75 819" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="5797a9b6-ef7f-4518-a404-11f671eaecc1">
+    <a href="#informatiemodel_imibro_logisch_domein_wegennetwerk_objecttype_wegknoop_relatiesoort_heeft_openbare_ruimte">
+      <title>⁨«Relatiesoort» heeftOpenbareRuimte⁩ (⁨Wegknoop⁩ → ⁨OpenbareRuimte⁩)</title>
+      <desc>⁨Wegknoop⁩: ⁨0..*⁩; ⁨OpenbareRuimte⁩: ⁨0..1 «Relatierol doel»⁩</desc>
+      <path d="M678.75 960L678.75 839" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-a2940f5a-55f1-35d3-8e76-0ae85b9eea9d-triangle-filled)"/>
+      <path d="M678.75 960L678.75 839" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="59d82410-739c-4957-9a44-d7262598814a">
+    <a href="#informatiemodel_imibro_logisch_domein_wegennetwerk_objecttype_wegverkeerruimteverbinding_generalisatie_transportverbinding">
+      <title>⁨«Generalisatie»⁩ (⁨Wegverkeerruimteverbinding⁩ → ⁨Transportverbinding⁩)</title>
+      <path d="M1132.75 960L1132.75 819" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-a2940f5a-55f1-35d3-8e76-0ae85b9eea9d-triangle-hollow)"/>
+      <path d="M1132.75 960L1132.75 819" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="f1a0fac8-fa42-4de6-82ef-885913ff5da6">
+    <a href="#informatiemodel_imibro_logisch_domein_transportnetwerk_objecttype_transportknoop_generalisatie_transportruimte">
+      <title>⁨«Generalisatie»⁩ (⁨Transportknoop⁩ → ⁨Transportruimte⁩)</title>
+      <path d="M347.75 701L 347.75,608Q 347.75,603 352.75,603L 569.75,603Q 574.75,603 574.75,598L574.75 563" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-a2940f5a-55f1-35d3-8e76-0ae85b9eea9d-triangle-hollow)"/>
+      <path d="M347.75 701L 347.75,608Q 347.75,603 352.75,603L 569.75,603Q 574.75,603 574.75,598L574.75 563" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="81ce938e-9549-4952-aad4-07126ded83bd">
+    <a href="#informatiemodel_imibro_logisch_domein_transportnetwerk_objecttype_transportverbinding_generalisatie_transportruimte">
+      <title>⁨«Generalisatie»⁩ (⁨Transportverbinding⁩ → ⁨Transportruimte⁩)</title>
+      <path d="M1132.75 701L 1132.75,608Q 1132.75,603 1127.75,603L 719.75,603Q 714.75,603 714.75,598L714.75 563" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-a2940f5a-55f1-35d3-8e76-0ae85b9eea9d-triangle-hollow)"/>
+      <path d="M1132.75 701L 1132.75,608Q 1132.75,603 1127.75,603L 719.75,603Q 714.75,603 714.75,598L714.75 563" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="e8aae6df-d155-4a89-bd7d-9fff0a4d9e2e">
+    <a href="#informatiemodel_imibro_logisch_domein_transportnetwerk_objecttype_transportruimte_generalisatie_functionele_ruimte">
+      <title>⁨«Generalisatie»⁩ (⁨Transportruimte⁩ → ⁨FunctioneleRuimte⁩)</title>
+      <path d="M644.75 498L644.75 393" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-a2940f5a-55f1-35d3-8e76-0ae85b9eea9d-triangle-hollow)"/>
+      <path d="M644.75 498L644.75 393" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="cca1d2c5-9792-4b42-9c15-338be5a9b6e0">
+    <a href="#informatiemodel_imibro_logisch_domein_wegennetwerk_objecttype_hectometerpunt_generalisatie_netwerkeigenschap">
+      <title>⁨«Generalisatie»⁩ (⁨Hectometerpunt⁩ → ⁨Netwerkeigenschap⁩)</title>
+      <path d="M974.75 506L974.75 367" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-a2940f5a-55f1-35d3-8e76-0ae85b9eea9d-triangle-hollow)"/>
+      <path d="M974.75 506L974.75 367" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="2b348825-8563-4450-a73f-87246573f00b">
+    <a href="#informatiemodel_imibro_logisch_domein_kern_objecttype_functionele_ruimte_generalisatie_object">
+      <title>⁨«Generalisatie»⁩ (⁨FunctioneleRuimte⁩ → ⁨Object⁩)</title>
+      <g>
+        <rect x="615.45" y="206.75" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="617.45" y="219.75" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="7ecccab4-f5d3-4f74-81e2-bdab742dbd07">
+    <a href="#informatiemodel_imibro_logisch_domein_transportnetwerk_objecttype_netwerkeigenschap_generalisatie_object">
+      <title>⁨«Generalisatie»⁩ (⁨Netwerkeigenschap⁩ → ⁨Object⁩)</title>
+      <g>
+        <rect x="829.95" y="220" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="831.95" y="233" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="c974db44-601a-468c-8412-6715d169a4ca">
+    <a href="#informatiemodel_imibro_logisch_domein_wegennetwerk_objecttype_baanknoop_generalisatie_transportknoop">
+      <title>⁨«Generalisatie»⁩ (⁨Baanknoop⁩ → ⁨Transportknoop⁩)</title>
+      <g>
+        <rect x="305.95" y="1006" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="307.95" y="1019" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="efa7d693-4f2e-44e2-878c-5da15cdd8057">
+    <a href="#informatiemodel_imibro_logisch_domein_wegennetwerk_objecttype_strookknoop_generalisatie_transportknoop">
+      <title>⁨«Generalisatie»⁩ (⁨Strookknoop⁩ → ⁨Transportknoop⁩)</title>
+      <g>
+        <rect x="212.63" y="1140" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="214.63" y="1153" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="1d2b503f-9bf2-4c22-ab09-4542e93de160">
+    <a href="#informatiemodel_imibro_logisch_domein_wegennetwerk_objecttype_strookverbinding_generalisatie_wegverkeerruimteverbinding">
+      <title>⁨«Generalisatie»⁩ (⁨Strookverbinding⁩ → ⁨Wegverkeerruimteverbinding⁩)</title>
+      <g>
+        <rect x="1184.88" y="1422.5" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="1186.88" y="1435.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="c85c9da0-6c06-4d47-9142-a9fbde83a072">
+    <a href="#informatiemodel_imibro_logisch_domein_wegennetwerk_objecttype_baanverbinding_generalisatie_wegverkeerruimteverbinding">
+      <title>⁨«Generalisatie»⁩ (⁨Baanverbinding⁩ → ⁨Wegverkeerruimteverbinding⁩)</title>
+      <g>
+        <rect x="1091.53" y="1291" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="1093.53" y="1304" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="feba1bf4-23e1-45f5-8b46-f6cdec1c1fe7">
+    <a href="#informatiemodel_imibro_logisch_domein_wegennetwerk_objecttype_wegverbinding_relatiesoort_heeft_openbare_ruimte">
+      <title>⁨«Relatiesoort» heeftOpenbareRuimte⁩ (⁨Wegverbinding⁩ → ⁨OpenbareRuimte⁩)</title>
+      <g>
+        <rect x="827.03" y="998" width="115.77" height="36.38" fill="#ffffff"/>
+        <text x="848.31" y="1011" font-size="10.8" fill="#000000" textLength="73.2" lengthAdjust="spacingAndGlyphs">«Relatiesoort»</text>
+        <text x="829.03" y="1027.19" font-size="10.8" fill="#000000" textLength="111.77" lengthAdjust="spacingAndGlyphs">heeftOpenbareRuimte</text>
+      </g>
+      <g>
+        <text x="870.38" y="1229" font-size="10.8" fill="#000000" textLength="18.17" lengthAdjust="spacingAndGlyphs">0..*</text>
+      </g>
+      <g>
+        <text x="857.03" y="851" font-size="10.8" fill="#000000" textLength="18.17" lengthAdjust="spacingAndGlyphs">0..*</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="956d1d18-9894-47f1-ac37-3aad3da54771">
+    <a href="#informatiemodel_imibro_logisch_domein_wegennetwerk_objecttype_strookknoop_relatiesoort_inkomende_verbinding">
+      <title>⁨«Relatiesoort» /inkomendeVerbinding⁩ (⁨Strookknoop⁩ → ⁨Strookverbinding⁩)</title>
+      <g>
+        <rect x="20" y="1660" width="118.8" height="36.38" fill="#ffffff"/>
+        <text x="42.8" y="1673" font-size="10.8" fill="#000000" textLength="73.2" lengthAdjust="spacingAndGlyphs">«Relatiesoort»</text>
+        <text x="22" y="1689.19" font-size="10.8" fill="#000000" textLength="114.8" lengthAdjust="spacingAndGlyphs">/inkomendeVerbinding</text>
+      </g>
+      <g>
+        <text x="112.25" y="1608" font-size="10.8" fill="#000000" textLength="16.22" lengthAdjust="spacingAndGlyphs">0..1</text>
+      </g>
+      <g>
+        <text x="236.16" y="1760" font-size="10.8" fill="#000000" textLength="18.17" lengthAdjust="spacingAndGlyphs">0..*</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="47a8af97-0234-4c56-9608-f1fdb5b39f45">
+    <a href="#informatiemodel_imibro_logisch_domein_wegennetwerk_objecttype_strookknoop_relatiesoort_uitgaande_verbinding">
+      <title>⁨«Relatiesoort» /uitgaandeVerbinding⁩ (⁨Strookknoop⁩ → ⁨Strookverbinding⁩)</title>
+      <g>
+        <rect x="159" y="1660" width="113.06" height="36.38" fill="#ffffff"/>
+        <text x="178.92" y="1673" font-size="10.8" fill="#000000" textLength="73.2" lengthAdjust="spacingAndGlyphs">«Relatiesoort»</text>
+        <text x="161" y="1689.19" font-size="10.8" fill="#000000" textLength="109.06" lengthAdjust="spacingAndGlyphs">/uitgaandeVerbinding</text>
+      </g>
+      <g>
+        <text x="189.5" y="1608" font-size="10.8" fill="#000000" textLength="16.22" lengthAdjust="spacingAndGlyphs">0..1</text>
+      </g>
+      <g>
+        <text x="288.33" y="1760" font-size="10.8" fill="#000000" textLength="18.17" lengthAdjust="spacingAndGlyphs">0..*</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="a286b4ef-d033-4973-a328-e4c53b473342">
+    <a href="#informatiemodel_imibro_logisch_domein_wegennetwerk_objecttype_strookverbinding_relatiesoort_startknoop">
+      <title>⁨«Relatiesoort» startknoop⁩ (⁨Strookverbinding⁩ → ⁨Strookknoop⁩)</title>
+      <g>
+        <rect x="292" y="1660" width="77.2" height="36.38" fill="#ffffff"/>
+        <text x="294" y="1673" font-size="10.8" fill="#000000" textLength="73.2" lengthAdjust="spacingAndGlyphs">«Relatiesoort»</text>
+        <text x="303.11" y="1689.19" font-size="10.8" fill="#000000" textLength="54.98" lengthAdjust="spacingAndGlyphs">startknoop</text>
+      </g>
+      <g>
+        <text x="340.5" y="1760" font-size="10.8" fill="#000000" textLength="18.17" lengthAdjust="spacingAndGlyphs">0..*</text>
+      </g>
+      <g>
+        <text x="266.75" y="1608" font-size="10.8" fill="#000000" textLength="16.22" lengthAdjust="spacingAndGlyphs">0..1</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="0a5c3389-a83b-4169-ba3b-5b213b468638">
+    <a href="#informatiemodel_imibro_logisch_domein_wegennetwerk_objecttype_strookverbinding_relatiesoort_eindknoop">
+      <title>⁨«Relatiesoort» eindknoop⁩ (⁨Strookverbinding⁩ → ⁨Strookknoop⁩)</title>
+      <g>
+        <rect x="389" y="1660" width="77.2" height="36.38" fill="#ffffff"/>
+        <text x="391" y="1673" font-size="10.8" fill="#000000" textLength="73.2" lengthAdjust="spacingAndGlyphs">«Relatiesoort»</text>
+        <text x="400.72" y="1689.19" font-size="10.8" fill="#000000" textLength="53.77" lengthAdjust="spacingAndGlyphs">eindknoop</text>
+      </g>
+      <g>
+        <text x="392.66" y="1760" font-size="10.8" fill="#000000" textLength="18.17" lengthAdjust="spacingAndGlyphs">0..*</text>
+      </g>
+      <g>
+        <text x="344" y="1608" font-size="10.8" fill="#000000" textLength="16.22" lengthAdjust="spacingAndGlyphs">0..1</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="23d3f991-1ae3-4232-8065-7ef3e222b7fc">
+    <a href="#informatiemodel_imibro_logisch_domein_wegennetwerk_objecttype_strookverbinding_relatiesoort_is_onderdeel_van">
+      <title>⁨«Relatiesoort» isOnderdeelVan⁩ (⁨Strookverbinding⁩ → ⁨Baanverbinding⁩)</title>
+      <g>
+        <rect x="567.2" y="1660" width="84.91" height="36.38" fill="#ffffff"/>
+        <text x="573.05" y="1673" font-size="10.8" fill="#000000" textLength="73.2" lengthAdjust="spacingAndGlyphs">«Relatiesoort»</text>
+        <text x="569.2" y="1689.19" font-size="10.8" fill="#000000" textLength="80.91" lengthAdjust="spacingAndGlyphs">isOnderdeelVan</text>
+      </g>
+      <g>
+        <text x="619.7" y="1634.5" font-size="10.8" fill="#000000" textLength="84.8" lengthAdjust="spacingAndGlyphs">«Relatierol doel»</text>
+      </g>
+      <g>
+        <text x="444.83" y="1760" font-size="10.8" fill="#000000" textLength="16.03" lengthAdjust="spacingAndGlyphs">1..*</text>
+      </g>
+      <g>
+        <text x="595.7" y="1634.5" font-size="10.8" fill="#000000" textLength="4.41" lengthAdjust="spacingAndGlyphs">1</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="88b6b3e5-41f8-4677-9d97-b7c59a7a74d5">
+    <a href="#informatiemodel_imibro_logisch_domein_wegennetwerk_objecttype_baanknoop_relatiesoort_inkomende_verbinding">
+      <title>⁨«Relatiesoort» /inkomendeVerbinding⁩ (⁨Baanknoop⁩ → ⁨Baanverbinding⁩)</title>
+      <g>
+        <rect x="274.13" y="1414.5" width="118.8" height="36.38" fill="#ffffff"/>
+        <text x="296.92" y="1427.5" font-size="10.8" fill="#000000" textLength="73.2" lengthAdjust="spacingAndGlyphs">«Relatiesoort»</text>
+        <text x="276.13" y="1443.69" font-size="10.8" fill="#000000" textLength="114.8" lengthAdjust="spacingAndGlyphs">/inkomendeVerbinding</text>
+      </g>
+      <g>
+        <text x="307.63" y="1342.5" font-size="10.8" fill="#000000" textLength="16.22" lengthAdjust="spacingAndGlyphs">0..1</text>
+      </g>
+      <g>
+        <text x="490.28" y="1514.5" font-size="10.8" fill="#000000" textLength="18.17" lengthAdjust="spacingAndGlyphs">0..*</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="091af92b-6087-42a7-98b1-e1d87afd1f14">
+    <a href="#informatiemodel_imibro_logisch_domein_wegennetwerk_objecttype_baanknoop_relatiesoort_uitgaande_verbinding">
+      <title>⁨«Relatiesoort» /uitgaandeVerbinding⁩ (⁨Baanknoop⁩ → ⁨Baanverbinding⁩)</title>
+      <g>
+        <rect x="413.13" y="1414.5" width="113.06" height="36.38" fill="#ffffff"/>
+        <text x="433.05" y="1427.5" font-size="10.8" fill="#000000" textLength="73.2" lengthAdjust="spacingAndGlyphs">«Relatiesoort»</text>
+        <text x="415.13" y="1443.69" font-size="10.8" fill="#000000" textLength="109.06" lengthAdjust="spacingAndGlyphs">/uitgaandeVerbinding</text>
+      </g>
+      <g>
+        <text x="384.88" y="1342.5" font-size="10.8" fill="#000000" textLength="16.22" lengthAdjust="spacingAndGlyphs">0..1</text>
+      </g>
+      <g>
+        <text x="542.45" y="1514.5" font-size="10.8" fill="#000000" textLength="18.17" lengthAdjust="spacingAndGlyphs">0..*</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="14f460e8-ebdd-434f-b85e-34befe7cba16">
+    <a href="#informatiemodel_imibro_logisch_domein_wegennetwerk_objecttype_baanverbinding_relatiesoort_eindknoop">
+      <title>⁨«Relatiesoort» eindknoop⁩ (⁨Baanverbinding⁩ → ⁨Baanknoop⁩)</title>
+      <g>
+        <rect x="546.13" y="1414.5" width="77.2" height="36.38" fill="#ffffff"/>
+        <text x="548.13" y="1427.5" font-size="10.8" fill="#000000" textLength="73.2" lengthAdjust="spacingAndGlyphs">«Relatiesoort»</text>
+        <text x="557.84" y="1443.69" font-size="10.8" fill="#000000" textLength="53.77" lengthAdjust="spacingAndGlyphs">eindknoop</text>
+      </g>
+      <g>
+        <text x="594.63" y="1514.5" font-size="10.8" fill="#000000" textLength="18.17" lengthAdjust="spacingAndGlyphs">0..*</text>
+      </g>
+      <g>
+        <text x="462.13" y="1342.5" font-size="10.8" fill="#000000" textLength="16.22" lengthAdjust="spacingAndGlyphs">0..1</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="53418755-9627-48fd-9a37-c6d6fe732421">
+    <a href="#informatiemodel_imibro_logisch_domein_wegennetwerk_objecttype_baanverbinding_relatiesoort_startknoop">
+      <title>⁨«Relatiesoort» startknoop⁩ (⁨Baanverbinding⁩ → ⁨Baanknoop⁩)</title>
+      <g>
+        <rect x="643.13" y="1414.5" width="77.2" height="36.38" fill="#ffffff"/>
+        <text x="645.13" y="1427.5" font-size="10.8" fill="#000000" textLength="73.2" lengthAdjust="spacingAndGlyphs">«Relatiesoort»</text>
+        <text x="654.23" y="1443.69" font-size="10.8" fill="#000000" textLength="54.98" lengthAdjust="spacingAndGlyphs">startknoop</text>
+      </g>
+      <g>
+        <text x="646.78" y="1514.5" font-size="10.8" fill="#000000" textLength="18.17" lengthAdjust="spacingAndGlyphs">0..*</text>
+      </g>
+      <g>
+        <text x="539.38" y="1342.5" font-size="10.8" fill="#000000" textLength="16.22" lengthAdjust="spacingAndGlyphs">0..1</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="610c47ca-830b-4afb-a4b0-b7d2a3a8b9a8">
+    <a href="#informatiemodel_imibro_logisch_domein_wegennetwerk_objecttype_baanverbinding_relatiesoort_is_onderdeel_van">
+      <title>⁨«Relatiesoort» isOnderdeelVan⁩ (⁨Baanverbinding⁩ → ⁨Wegverbinding⁩)</title>
+      <g>
+        <rect x="740.13" y="1414.5" width="84.91" height="36.38" fill="#ffffff"/>
+        <text x="745.97" y="1427.5" font-size="10.8" fill="#000000" textLength="73.2" lengthAdjust="spacingAndGlyphs">«Relatiesoort»</text>
+        <text x="742.13" y="1443.69" font-size="10.8" fill="#000000" textLength="80.91" lengthAdjust="spacingAndGlyphs">isOnderdeelVan</text>
+      </g>
+      <g>
+        <text x="792.63" y="1389" font-size="10.8" fill="#000000" textLength="84.8" lengthAdjust="spacingAndGlyphs">«Relatierol doel»</text>
+      </g>
+      <g>
+        <text x="698.95" y="1514.5" font-size="10.8" fill="#000000" textLength="16.03" lengthAdjust="spacingAndGlyphs">1..*</text>
+      </g>
+      <g>
+        <text x="768.63" y="1389" font-size="10.8" fill="#000000" textLength="4.41" lengthAdjust="spacingAndGlyphs">1</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="4ea46806-60e7-4938-86e4-b434682a90b2">
+    <a href="#informatiemodel_imibro_logisch_domein_wegennetwerk_objecttype_wegverbinding_relatiesoort_eindknoop">
+      <title>⁨«Relatiesoort» eindknoop⁩ (⁨Wegverbinding⁩ → ⁨Wegknoop⁩)</title>
+      <g>
+        <rect x="393.41" y="1132" width="77.2" height="36.38" fill="#ffffff"/>
+        <text x="395.41" y="1145" font-size="10.8" fill="#000000" textLength="73.2" lengthAdjust="spacingAndGlyphs">«Relatiesoort»</text>
+        <text x="405.13" y="1161.19" font-size="10.8" fill="#000000" textLength="53.77" lengthAdjust="spacingAndGlyphs">eindknoop</text>
+      </g>
+      <g>
+        <text x="663.03" y="1229" font-size="10.8" fill="#000000" textLength="18.17" lengthAdjust="spacingAndGlyphs">0..*</text>
+      </g>
+      <g>
+        <text x="466.41" y="1094" font-size="10.8" fill="#000000" textLength="16.22" lengthAdjust="spacingAndGlyphs">0..1</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="f895b0d3-f20b-41c0-b2a2-d7ff7d8683a6">
+    <a href="#informatiemodel_imibro_logisch_domein_wegennetwerk_objecttype_wegverbinding_relatiesoort_startknoop">
+      <title>⁨«Relatiesoort» startknoop⁩ (⁨Wegverbinding⁩ → ⁨Wegknoop⁩)</title>
+      <g>
+        <rect x="490.41" y="1132" width="77.2" height="36.38" fill="#ffffff"/>
+        <text x="492.41" y="1145" font-size="10.8" fill="#000000" textLength="73.2" lengthAdjust="spacingAndGlyphs">«Relatiesoort»</text>
+        <text x="501.52" y="1161.19" font-size="10.8" fill="#000000" textLength="54.98" lengthAdjust="spacingAndGlyphs">startknoop</text>
+      </g>
+      <g>
+        <text x="714.88" y="1229" font-size="10.8" fill="#000000" textLength="18.17" lengthAdjust="spacingAndGlyphs">0..*</text>
+      </g>
+      <g>
+        <text x="543.66" y="1094" font-size="10.8" fill="#000000" textLength="16.22" lengthAdjust="spacingAndGlyphs">0..1</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="4cf24e41-4330-4bbf-a8a6-f4e2ab666409">
+    <a href="#informatiemodel_imibro_logisch_domein_wegennetwerk_objecttype_wegknoop_relatiesoort_inkomende_verbinding">
+      <title>⁨«Relatiesoort» /inkomendeVerbinding⁩ (⁨Wegknoop⁩ → ⁨Wegverbinding⁩)</title>
+      <g>
+        <rect x="587.41" y="1132" width="118.8" height="36.38" fill="#ffffff"/>
+        <text x="610.2" y="1145" font-size="10.8" fill="#000000" textLength="73.2" lengthAdjust="spacingAndGlyphs">«Relatiesoort»</text>
+        <text x="589.41" y="1161.19" font-size="10.8" fill="#000000" textLength="114.8" lengthAdjust="spacingAndGlyphs">/inkomendeVerbinding</text>
+      </g>
+      <g>
+        <text x="620.91" y="1094" font-size="10.8" fill="#000000" textLength="16.22" lengthAdjust="spacingAndGlyphs">0..1</text>
+      </g>
+      <g>
+        <text x="766.7" y="1229" font-size="10.8" fill="#000000" textLength="18.17" lengthAdjust="spacingAndGlyphs">0..*</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="6210af03-3195-4344-ac97-17651a9ad010">
+    <a href="#informatiemodel_imibro_logisch_domein_wegennetwerk_objecttype_wegknoop_relatiesoort_uitgaande_verbinding">
+      <title>⁨«Relatiesoort» /uitgaandeVerbinding⁩ (⁨Wegknoop⁩ → ⁨Wegverbinding⁩)</title>
+      <g>
+        <rect x="752.03" y="1132" width="113.06" height="36.38" fill="#ffffff"/>
+        <text x="771.95" y="1145" font-size="10.8" fill="#000000" textLength="73.2" lengthAdjust="spacingAndGlyphs">«Relatiesoort»</text>
+        <text x="754.03" y="1161.19" font-size="10.8" fill="#000000" textLength="109.06" lengthAdjust="spacingAndGlyphs">/uitgaandeVerbinding</text>
+      </g>
+      <g>
+        <text x="698.16" y="1094" font-size="10.8" fill="#000000" textLength="16.22" lengthAdjust="spacingAndGlyphs">0..1</text>
+      </g>
+      <g>
+        <text x="818.53" y="1229" font-size="10.8" fill="#000000" textLength="18.17" lengthAdjust="spacingAndGlyphs">0..*</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="0915de1a-cc9a-48b2-8642-b729a230a138">
+    <a href="#informatiemodel_imibro_logisch_domein_wegennetwerk_objecttype_wegverbinding_generalisatie_wegverkeerruimteverbinding">
+      <title>⁨«Generalisatie»⁩ (⁨Wegverbinding⁩ → ⁨Wegverkeerruimteverbinding⁩)</title>
+      <g>
+        <rect x="998.2" y="1140" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="1000.2" y="1153" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="461ad650-62da-4c9f-979b-13ee766e2d17">
+    <a href="#informatiemodel_imibro_logisch_domein_wegennetwerk_objecttype_wegknoop_generalisatie_transportknoop">
+      <title>⁨«Generalisatie»⁩ (⁨Wegknoop⁩ → ⁨Transportknoop⁩)</title>
+      <g>
+        <rect x="437.95" y="879.5" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="439.95" y="892.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="5797a9b6-ef7f-4518-a404-11f671eaecc1">
+    <a href="#informatiemodel_imibro_logisch_domein_wegennetwerk_objecttype_wegknoop_relatiesoort_heeft_openbare_ruimte">
+      <title>⁨«Relatiesoort» heeftOpenbareRuimte⁩ (⁨Wegknoop⁩ → ⁨OpenbareRuimte⁩)</title>
+      <g>
+        <rect x="621.03" y="876.5" width="115.77" height="36.38" fill="#ffffff"/>
+        <text x="642.31" y="889.5" font-size="10.8" fill="#000000" textLength="73.2" lengthAdjust="spacingAndGlyphs">«Relatiesoort»</text>
+        <text x="623.03" y="905.69" font-size="10.8" fill="#000000" textLength="111.77" lengthAdjust="spacingAndGlyphs">heeftOpenbareRuimte</text>
+      </g>
+      <g>
+        <text x="689.03" y="851" font-size="10.8" fill="#000000" textLength="84.8" lengthAdjust="spacingAndGlyphs">«Relatierol doel»</text>
+      </g>
+      <g>
+        <text x="689.03" y="954" font-size="10.8" fill="#000000" textLength="18.17" lengthAdjust="spacingAndGlyphs">0..*</text>
+      </g>
+      <g>
+        <text x="653.03" y="851" font-size="10.8" fill="#000000" textLength="16.22" lengthAdjust="spacingAndGlyphs">0..1</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="59d82410-739c-4957-9a44-d7262598814a">
+    <a href="#informatiemodel_imibro_logisch_domein_wegennetwerk_objecttype_wegverkeerruimteverbinding_generalisatie_transportverbinding">
+      <title>⁨«Generalisatie»⁩ (⁨Wegverkeerruimteverbinding⁩ → ⁨Transportverbinding⁩)</title>
+      <g>
+        <rect x="1091.53" y="884.5" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="1093.53" y="897.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="f1a0fac8-fa42-4de6-82ef-885913ff5da6">
+    <a href="#informatiemodel_imibro_logisch_domein_transportnetwerk_objecttype_transportknoop_generalisatie_transportruimte">
+      <title>⁨«Generalisatie»⁩ (⁨Transportknoop⁩ → ⁨Transportruimte⁩)</title>
+      <g>
+        <rect x="305.95" y="613.5" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="307.95" y="626.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="81ce938e-9549-4952-aad4-07126ded83bd">
+    <a href="#informatiemodel_imibro_logisch_domein_transportnetwerk_objecttype_transportverbinding_generalisatie_transportruimte">
+      <title>⁨«Generalisatie»⁩ (⁨Transportverbinding⁩ → ⁨Transportruimte⁩)</title>
+      <g>
+        <rect x="1091.53" y="613.5" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="1093.53" y="626.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="e8aae6df-d155-4a89-bd7d-9fff0a4d9e2e">
+    <a href="#informatiemodel_imibro_logisch_domein_transportnetwerk_objecttype_transportruimte_generalisatie_functionele_ruimte">
+      <title>⁨«Generalisatie»⁩ (⁨Transportruimte⁩ → ⁨FunctioneleRuimte⁩)</title>
+      <g>
+        <rect x="602.95" y="431" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="604.95" y="444" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="cca1d2c5-9792-4b42-9c15-338be5a9b6e0">
+    <a href="#informatiemodel_imibro_logisch_domein_wegennetwerk_objecttype_hectometerpunt_generalisatie_netwerkeigenschap">
+      <title>⁨«Generalisatie»⁩ (⁨Hectometerpunt⁩ → ⁨Netwerkeigenschap⁩)</title>
+      <g>
+        <rect x="932.95" y="431" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="934.95" y="444" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="970f5b00-912c-4824-a53d-6d5825990d41">
+    <a href="#informatiemodel_imibro_logisch_domein_transportnetwerk_objecttype_transportverbinding">
+      <title>Transportverbinding</title>
+      <rect x="993.03" y="701" width="280" height="118" rx="2" fill="#f5f7fd"/>
+      <rect x="993.53" y="701.5" width="279" height="117" rx="1.5" fill="none" stroke="#66718b" stroke-width="1"/>
+      <rect x="994.03" y="702" width="278" height="63.5" fill="#66718b"/>
+      <line x1="994.03" y1="765" x2="1272.03" y2="765" stroke="#66718b" stroke-width="1"/>
+      <text x="1096.08" y="718" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="1044.98" y="739" font-size="18" font-weight="500" font-style="italic" fill="#ffffff" textLength="176.08" lengthAdjust="spacingAndGlyphs">Transportverbinding</text>
+      <text x="1064.92" y="756.5" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="136.22" lengthAdjust="spacingAndGlyphs">(from Transportnetwerk)</text>
+      <text x="1002.03" y="785.5" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+    </a>
+    <g data-md-element="85bafaa2-6753-468a-8aad-8c26f39cbb45">
+      <a href="#informatiemodel_imibro_logisch_domein_transportnetwerk_objecttype_transportverbinding_attribuutsoort_krommegeometrie">
+        <title>krommegeometrie</title>
+        <text x="1002.03" y="804.5" font-size="14" font-weight="600" fill="#000000" textLength="124.22" lengthAdjust="spacingAndGlyphs">krommegeometrie</text>
+        <text x="1126.25" y="804.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="1134.72" y="804.5" font-size="14" fill="#000000" textLength="68.69" lengthAdjust="spacingAndGlyphs">GM_Curve</text>
+      </a>
+    </g>
+  </g>
+  <g data-md-element="8028c4a8-4d64-497b-9c90-4b51dae579bc">
+    <a href="#informatiemodel_imibro_logisch_domein_transportnetwerk_objecttype_netwerkeigenschap">
+      <title>Netwerkeigenschap</title>
+      <rect x="834.45" y="302" width="280" height="65" rx="2" fill="#f5f7fd"/>
+      <rect x="834.95" y="302.5" width="279" height="64" rx="1.5" fill="none" stroke="#66718b" stroke-width="1"/>
+      <rect x="835.45" y="303" width="278" height="62.5" fill="#66718b"/>
+      <text x="937.5" y="319" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="888.13" y="340" font-size="18" font-weight="500" fill="#ffffff" textLength="172.64" lengthAdjust="spacingAndGlyphs">Netwerkeigenschap</text>
+      <text x="906.34" y="357.5" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="136.22" lengthAdjust="spacingAndGlyphs">(from Transportnetwerk)</text>
+    </a>
+  </g>
+  <g data-md-element="9690c259-daa2-4bb4-ae7d-c344a09aac90">
+    <a href="#informatiemodel_imibro_logisch_domein_kern_objecttype_object">
+      <title>Object</title>
+      <rect x="599.45" y="20" width="280" height="138" rx="2" fill="#f5f7fd"/>
+      <rect x="599.95" y="20.5" width="279" height="137" rx="1.5" fill="none" stroke="#66718b" stroke-width="1"/>
+      <rect x="600.45" y="21" width="278" height="63.5" fill="#66718b"/>
+      <line x1="600.45" y1="84" x2="878.45" y2="84" stroke="#66718b" stroke-width="1"/>
+      <text x="702.5" y="37" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="711.17" y="58" font-size="18" font-weight="500" font-style="italic" fill="#ffffff" textLength="56.56" lengthAdjust="spacingAndGlyphs">Object</text>
+      <text x="707.8" y="75.5" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="63.31" lengthAdjust="spacingAndGlyphs">(from Kern)</text>
+      <text x="608.45" y="104.5" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+    </a>
+    <g data-md-element="639c91eb-eb30-4ced-81fe-91f174def78a">
+      <a href="#informatiemodel_imibro_logisch_domein_kern_objecttype_object_attribuutsoort_identificatie">
+        <title>identificatie</title>
+        <text x="608.45" y="123.5" font-size="14" font-weight="600" fill="#000000" textLength="80.27" lengthAdjust="spacingAndGlyphs">identificatie</text>
+        <text x="688.72" y="123.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="697.19" y="123.5" font-size="14" fill="#000000" textLength="104.59" lengthAdjust="spacingAndGlyphs">CharacterString</text>
+        <text x="805.78" y="123.5" font-size="14" fill="#000000" textLength="23.91" lengthAdjust="spacingAndGlyphs">{id}</text>
+      </a>
+    </g>
+    <g data-md-element="7b71faa2-b4c5-4d6d-856b-ef89e452d77e">
+      <a href="#informatiemodel_imibro_logisch_domein_kern_objecttype_object_attribuutsoort_domein">
+        <title>domein</title>
+        <text x="608.45" y="143.5" font-size="14" font-weight="600" fill="#000000" textLength="50.38" lengthAdjust="spacingAndGlyphs">domein</text>
+        <text x="658.83" y="143.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="667.3" y="143.5" font-size="14" fill="#000000" textLength="104.59" lengthAdjust="spacingAndGlyphs">CharacterString</text>
+        <text x="775.89" y="143.5" font-size="14" fill="#000000" textLength="23.91" lengthAdjust="spacingAndGlyphs">{id}</text>
+      </a>
+    </g>
+  </g>
+  <g data-md-element="c64c90f1-8b20-4372-a43f-7b879e532026">
+    <a href="#informatiemodel_imibro_logisch_domein_kern_objecttype_functionele_ruimte">
+      <title>FunctioneleRuimte</title>
+      <rect x="504.45" y="275.5" width="280" height="118" rx="2" fill="#f5f7fd"/>
+      <rect x="504.95" y="276" width="279" height="117" rx="1.5" fill="none" stroke="#66718b" stroke-width="1"/>
+      <rect x="505.45" y="276.5" width="278" height="63.5" fill="#66718b"/>
+      <line x1="505.45" y1="339.5" x2="783.45" y2="339.5" stroke="#66718b" stroke-width="1"/>
+      <text x="607.5" y="292.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="564.63" y="313.5" font-size="18" font-weight="500" font-style="italic" fill="#ffffff" textLength="159.64" lengthAdjust="spacingAndGlyphs">FunctioneleRuimte</text>
+      <text x="612.8" y="331" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="63.31" lengthAdjust="spacingAndGlyphs">(from Kern)</text>
+      <text x="513.45" y="360" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+    </a>
+    <g data-md-element="997f863a-84fb-459a-881d-2bfa00a1940f">
+      <a href="#informatiemodel_imibro_logisch_domein_kern_objecttype_functionele_ruimte_attribuutsoort_status">
+        <title>status</title>
+        <text x="513.45" y="379" font-size="14" font-weight="600" fill="#000000" textLength="41.95" lengthAdjust="spacingAndGlyphs">status</text>
+        <text x="555.41" y="379" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="563.88" y="379" font-size="14" fill="#000000" textLength="163.98" lengthAdjust="spacingAndGlyphs">StatusFunctioneleRuimte</text>
+      </a>
+    </g>
+  </g>
+  <g data-md-element="8583975f-3cee-4ac6-8a43-0fe5e1afe360">
+    <a href="#informatiemodel_imibro_logisch_domein_transportnetwerk_objecttype_transportruimte">
+      <title>Transportruimte</title>
+      <rect x="504.45" y="498.5" width="280" height="65" rx="2" fill="#f5f7fd"/>
+      <rect x="504.95" y="499" width="279" height="64" rx="1.5" fill="none" stroke="#66718b" stroke-width="1"/>
+      <rect x="505.45" y="499.5" width="278" height="62.5" fill="#66718b"/>
+      <text x="607.5" y="515.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="575.16" y="536.5" font-size="18" font-weight="500" font-style="italic" fill="#ffffff" textLength="138.59" lengthAdjust="spacingAndGlyphs">Transportruimte</text>
+      <text x="576.34" y="554" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="136.22" lengthAdjust="spacingAndGlyphs">(from Transportnetwerk)</text>
+    </a>
+  </g>
+  <g data-md-element="bbba132f-8038-4e08-baaf-d04954f4cf74">
+    <a href="#informatiemodel_imibro_logisch_domein_transportnetwerk_objecttype_transportknoop">
+      <title>Transportknoop</title>
+      <rect x="207.45" y="701" width="280" height="118" rx="2" fill="#f5f7fd"/>
+      <rect x="207.95" y="701.5" width="279" height="117" rx="1.5" fill="none" stroke="#66718b" stroke-width="1"/>
+      <rect x="208.45" y="702" width="278" height="63.5" fill="#66718b"/>
+      <line x1="208.45" y1="765" x2="486.45" y2="765" stroke="#66718b" stroke-width="1"/>
+      <text x="310.5" y="718" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="278.69" y="739" font-size="18" font-weight="500" font-style="italic" fill="#ffffff" textLength="137.53" lengthAdjust="spacingAndGlyphs">Transportknoop</text>
+      <text x="279.34" y="756.5" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="136.22" lengthAdjust="spacingAndGlyphs">(from Transportnetwerk)</text>
+      <text x="216.45" y="785.5" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+    </a>
+    <g data-md-element="95a48bc8-ba78-464e-847e-fb65f2059c13">
+      <a href="#informatiemodel_imibro_logisch_domein_transportnetwerk_objecttype_transportknoop_attribuutsoort_puntgeometrie">
+        <title>puntgeometrie</title>
+        <text x="216.45" y="804.5" font-size="14" font-weight="600" fill="#000000" textLength="99.66" lengthAdjust="spacingAndGlyphs">puntgeometrie</text>
+        <text x="316.11" y="804.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="324.58" y="804.5" font-size="14" fill="#000000" textLength="63.45" lengthAdjust="spacingAndGlyphs">GM_Point</text>
+      </a>
+    </g>
+  </g>
+  <g data-md-element="07a6b922-0ba6-462d-a81c-9cfadad19e20">
+    <a href="#informatiemodel_imibro_logisch_domein_registratieve_ruimten_objecttype_openbare_ruimte">
+      <title>OpenbareRuimte</title>
+      <rect x="639.03" y="681" width="286" height="158" rx="2" fill="#f5f7fd"/>
+      <rect x="639.53" y="681.5" width="285" height="157" rx="1.5" fill="none" stroke="#66718b" stroke-width="1"/>
+      <rect x="640.03" y="682" width="284" height="63.5" fill="#66718b"/>
+      <line x1="640.03" y1="745" x2="924.03" y2="745" stroke="#66718b" stroke-width="1"/>
+      <text x="745.08" y="698" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="709.73" y="719" font-size="18" font-weight="500" fill="#ffffff" textLength="144.58" lengthAdjust="spacingAndGlyphs">OpenbareRuimte</text>
+      <text x="704.67" y="736.5" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="154.7" lengthAdjust="spacingAndGlyphs">(from Registratieve ruimten)</text>
+      <text x="648.03" y="765.5" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+    </a>
+    <g data-md-element="6e220d0e-4040-4532-b282-f2833a27b493">
+      <a href="#informatiemodel_imibro_logisch_domein_registratieve_ruimten_objecttype_openbare_ruimte_attribuutsoort_geometrie">
+        <title>geometrie</title>
+        <text x="648.03" y="784.5" font-size="14" font-weight="600" fill="#000000" textLength="68.98" lengthAdjust="spacingAndGlyphs">geometrie</text>
+        <text x="717.02" y="784.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="725.48" y="784.5" font-size="14" fill="#000000" textLength="81.22" lengthAdjust="spacingAndGlyphs">GM_Surface</text>
+        <text x="810.7" y="784.5" font-size="14" fill="#000000" textLength="31.25" lengthAdjust="spacingAndGlyphs">[0..1]</text>
+      </a>
+    </g>
+    <g data-md-element="95333c03-3bf2-47e1-bf01-2310cbc4b8ff">
+      <a href="#informatiemodel_imibro_logisch_domein_registratieve_ruimten_objecttype_openbare_ruimte_attribuutsoort_formele_naam">
+        <title>formeleNaam</title>
+        <text x="648.03" y="804.5" font-size="14" font-weight="600" fill="#000000" textLength="91.47" lengthAdjust="spacingAndGlyphs">formeleNaam</text>
+        <text x="739.5" y="804.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="747.97" y="804.5" font-size="14" fill="#000000" textLength="104.59" lengthAdjust="spacingAndGlyphs">CharacterString</text>
+      </a>
+    </g>
+    <g data-md-element="b8fd5cc6-5a45-465e-89f2-0cc0f6b0b556">
+      <a href="#informatiemodel_imibro_logisch_domein_registratieve_ruimten_objecttype_openbare_ruimte_attribuutsoort_alternatieve_naam">
+        <title>alternatieveNaam</title>
+        <text x="648.03" y="824.5" font-size="14" font-weight="600" fill="#000000" textLength="119.48" lengthAdjust="spacingAndGlyphs">alternatieveNaam</text>
+        <text x="767.52" y="824.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="775.98" y="824.5" font-size="14" fill="#000000" textLength="104.59" lengthAdjust="spacingAndGlyphs">CharacterString</text>
+        <text x="884.58" y="824.5" font-size="14" fill="#000000" textLength="31.25" lengthAdjust="spacingAndGlyphs">[0..1]</text>
+      </a>
+    </g>
+  </g>
+  <g data-md-element="43d9218b-328b-43c7-bf9e-b30a2935cc55">
+    <a href="#informatiemodel_imibro_logisch_domein_wegennetwerk_objecttype_wegverbinding">
+      <title>Wegverbinding</title>
+      <rect x="642.63" y="1235" width="280" height="142" rx="2" fill="#f5f7fd"/>
+      <rect x="643.13" y="1235.5" width="279" height="141" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="643.63" y="1236" width="278" height="47.5" fill="#4f73cc"/>
+      <line x1="643.63" y1="1283" x2="921.63" y2="1283" stroke="#4f73cc" stroke-width="1"/>
+      <text x="745.67" y="1252" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="717.2" y="1273" font-size="18" font-weight="500" fill="#ffffff" textLength="130.83" lengthAdjust="spacingAndGlyphs">Wegverbinding</text>
+      <text x="651.63" y="1303.5" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+    </a>
+    <g data-md-element="05ed6350-ccdd-4672-9385-c8371441f621">
+      <a href="#informatiemodel_imibro_logisch_domein_wegennetwerk_objecttype_wegverbinding_attribuutsoort_type">
+        <title>type</title>
+        <text x="651.63" y="1322.5" font-size="14" font-weight="600" fill="#000000" textLength="30.5" lengthAdjust="spacingAndGlyphs">type</text>
+        <text x="682.13" y="1322.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="690.59" y="1322.5" font-size="14" fill="#000000" textLength="132.19" lengthAdjust="spacingAndGlyphs">TypeWegverbinding</text>
+      </a>
+    </g>
+    <g data-md-element="712d24e7-2f94-4af9-9171-7f5bfaf3c504">
+      <a href="#informatiemodel_imibro_logisch_domein_wegennetwerk_objecttype_wegverbinding_attribuutsoort_routenummer">
+        <title>routenummer</title>
+        <text x="651.63" y="1342.5" font-size="14" font-weight="600" fill="#000000" textLength="91.63" lengthAdjust="spacingAndGlyphs">routenummer</text>
+        <text x="743.25" y="1342.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="751.72" y="1342.5" font-size="14" fill="#000000" textLength="104.59" lengthAdjust="spacingAndGlyphs">CharacterString</text>
+        <text x="860.31" y="1342.5" font-size="14" fill="#000000" textLength="31" lengthAdjust="spacingAndGlyphs">[1..*]</text>
+      </a>
+    </g>
+    <g data-md-element="4c2438ba-b7f4-4fab-8166-24cf59644c67">
+      <a href="#informatiemodel_imibro_logisch_domein_wegennetwerk_objecttype_wegverbinding_attribuutsoort_indicatie_openbare_weg">
+        <title>indicatieOpenbareWeg</title>
+        <text x="651.63" y="1362.5" font-size="14" font-weight="600" fill="#000000" textLength="154.55" lengthAdjust="spacingAndGlyphs">indicatieOpenbareWeg</text>
+        <text x="806.17" y="1362.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="814.64" y="1362.5" font-size="14" fill="#000000" textLength="53.78" lengthAdjust="spacingAndGlyphs">Boolean</text>
+      </a>
+    </g>
+  </g>
+  <g data-md-element="4bbc8e97-1409-42ad-a779-b47529860c45">
+    <a href="#informatiemodel_imibro_logisch_domein_wegennetwerk_objecttype_strookverbinding">
+      <title>Strookverbinding</title>
+      <rect x="215.58" y="1766" width="280" height="102" rx="2" fill="#f5f7fd"/>
+      <rect x="216.08" y="1766.5" width="279" height="101" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="216.58" y="1767" width="278" height="47.5" fill="#4f73cc"/>
+      <line x1="216.58" y1="1814" x2="494.58" y2="1814" stroke="#4f73cc" stroke-width="1"/>
+      <text x="318.63" y="1783" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="281.48" y="1804" font-size="18" font-weight="500" fill="#ffffff" textLength="148.19" lengthAdjust="spacingAndGlyphs">Strookverbinding</text>
+      <text x="224.58" y="1834.5" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+    </a>
+    <g data-md-element="5ea9f7ea-fbd2-4164-9e5d-6fe252aa8cf5">
+      <a href="#informatiemodel_imibro_logisch_domein_wegennetwerk_objecttype_strookverbinding_attribuutsoort_type">
+        <title>type</title>
+        <text x="224.58" y="1853.5" font-size="14" font-weight="600" fill="#000000" textLength="30.5" lengthAdjust="spacingAndGlyphs">type</text>
+        <text x="255.08" y="1853.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="263.55" y="1853.5" font-size="14" fill="#000000" textLength="146.14" lengthAdjust="spacingAndGlyphs">TypeStrookverbinding</text>
+        <text x="413.69" y="1853.5" font-size="14" fill="#000000" textLength="31.25" lengthAdjust="spacingAndGlyphs">[0..1]</text>
+      </a>
+    </g>
+  </g>
+  <g data-md-element="38d26ff3-64ba-4b5a-a178-1887648db9d9">
+    <a href="#informatiemodel_imibro_logisch_domein_wegennetwerk_objecttype_baanverbinding">
+      <title>Baanverbinding</title>
+      <rect x="469.7" y="1520.5" width="280" height="102" rx="2" fill="#f5f7fd"/>
+      <rect x="470.2" y="1521" width="279" height="101" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="470.7" y="1521.5" width="278" height="47.5" fill="#4f73cc"/>
+      <line x1="470.7" y1="1568.5" x2="748.7" y2="1568.5" stroke="#4f73cc" stroke-width="1"/>
+      <text x="572.75" y="1537.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="542.31" y="1558.5" font-size="18" font-weight="500" fill="#ffffff" textLength="134.77" lengthAdjust="spacingAndGlyphs">Baanverbinding</text>
+      <text x="478.7" y="1589" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+    </a>
+    <g data-md-element="c99dfb41-2e85-4ea2-96fd-587084204b07">
+      <a href="#informatiemodel_imibro_logisch_domein_wegennetwerk_objecttype_baanverbinding_attribuutsoort_type">
+        <title>type</title>
+        <text x="478.7" y="1608" font-size="14" font-weight="600" fill="#000000" textLength="30.5" lengthAdjust="spacingAndGlyphs">type</text>
+        <text x="509.2" y="1608" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="517.67" y="1608" font-size="14" fill="#000000" textLength="136.02" lengthAdjust="spacingAndGlyphs">TypeBaanverbinding</text>
+      </a>
+    </g>
+  </g>
+  <g data-md-element="2ac7a223-1f72-493c-a9f4-5b9ad1fb8ec9">
+    <a href="#informatiemodel_imibro_logisch_domein_wegennetwerk_objecttype_wegverkeerruimteverbinding">
+      <title>Wegverkeerruimteverbinding</title>
+      <rect x="993.03" y="960" width="280" height="122" rx="2" fill="#f5f7fd"/>
+      <rect x="993.53" y="960.5" width="279" height="121" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="994.03" y="961" width="278" height="47.5" fill="#4f73cc"/>
+      <line x1="994.03" y1="1008" x2="1272.03" y2="1008" stroke="#4f73cc" stroke-width="1"/>
+      <text x="1096.08" y="977" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="1007.45" y="998" font-size="18" font-weight="500" font-style="italic" fill="#ffffff" textLength="251.14" lengthAdjust="spacingAndGlyphs">Wegverkeerruimteverbinding</text>
+      <text x="1002.03" y="1028.5" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+    </a>
+    <g data-md-element="fb86e48a-a715-4930-8b82-cd7dc0a49c75">
+      <a href="#informatiemodel_imibro_logisch_domein_wegennetwerk_objecttype_wegverkeerruimteverbinding_attribuutsoort_rijrichting">
+        <title>rijrichting</title>
+        <text x="1002.03" y="1047.5" font-size="14" font-weight="600" fill="#000000" textLength="64.95" lengthAdjust="spacingAndGlyphs">rijrichting</text>
+        <text x="1066.98" y="1047.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="1075.45" y="1047.5" font-size="14" fill="#000000" textLength="65.7" lengthAdjust="spacingAndGlyphs">Rijrichting</text>
+      </a>
+    </g>
+    <g data-md-element="d15dba82-4458-4de9-8447-4ce78b06e373">
+      <a href="#informatiemodel_imibro_logisch_domein_wegennetwerk_objecttype_wegverkeerruimteverbinding_attribuutsoort_vlakgeometrie">
+        <title>vlakgeometrie</title>
+        <text x="1002.03" y="1067.5" font-size="14" font-weight="600" fill="#000000" textLength="96.59" lengthAdjust="spacingAndGlyphs">vlakgeometrie</text>
+        <text x="1098.63" y="1067.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="1107.09" y="1067.5" font-size="14" fill="#000000" textLength="81.22" lengthAdjust="spacingAndGlyphs">GM_Surface</text>
+      </a>
+    </g>
+  </g>
+  <g data-md-element="865f0092-a449-412b-928c-64fbfc908a99">
+    <a href="#informatiemodel_imibro_logisch_domein_wegennetwerk_objecttype_wegknoop">
+      <title>Wegknoop</title>
+      <rect x="468.28" y="960" width="280" height="122" rx="2" fill="#f5f7fd"/>
+      <rect x="468.78" y="960.5" width="279" height="121" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="469.28" y="961" width="278" height="47.5" fill="#4f73cc"/>
+      <line x1="469.28" y1="1008" x2="747.28" y2="1008" stroke="#4f73cc" stroke-width="1"/>
+      <text x="571.33" y="977" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="561.95" y="998" font-size="18" font-weight="500" fill="#ffffff" textLength="92.64" lengthAdjust="spacingAndGlyphs">Wegknoop</text>
+      <text x="477.28" y="1028.5" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+    </a>
+    <g data-md-element="e4f5603b-f46b-4232-b141-e8669d8f0c54">
+      <a href="#informatiemodel_imibro_logisch_domein_wegennetwerk_objecttype_wegknoop_attribuutsoort_vlakgeometrie">
+        <title>vlakgeometrie</title>
+        <text x="477.28" y="1047.5" font-size="14" font-weight="600" fill="#000000" textLength="96.59" lengthAdjust="spacingAndGlyphs">vlakgeometrie</text>
+        <text x="573.88" y="1047.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="582.34" y="1047.5" font-size="14" fill="#000000" textLength="81.22" lengthAdjust="spacingAndGlyphs">GM_Surface</text>
+        <text x="667.56" y="1047.5" font-size="14" fill="#000000" textLength="31.25" lengthAdjust="spacingAndGlyphs">[0..1]</text>
+      </a>
+    </g>
+    <g data-md-element="c866993d-396a-4ae3-9381-034013b880ed">
+      <a href="#informatiemodel_imibro_logisch_domein_wegennetwerk_objecttype_wegknoop_attribuutsoort_type">
+        <title>type</title>
+        <text x="477.28" y="1067.5" font-size="14" font-weight="600" fill="#000000" textLength="30.5" lengthAdjust="spacingAndGlyphs">type</text>
+        <text x="507.78" y="1067.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="516.25" y="1067.5" font-size="14" fill="#000000" textLength="103.2" lengthAdjust="spacingAndGlyphs">TypeWegknoop</text>
+      </a>
+    </g>
+  </g>
+  <g data-md-element="a412dfa9-8da3-427f-a43e-3282ab65724f">
+    <a href="#informatiemodel_imibro_logisch_domein_wegennetwerk_objecttype_strookknoop">
+      <title>Strookknoop</title>
+      <rect x="114.13" y="1547" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="114.63" y="1547.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="115.13" y="1548" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="217.17" y="1564" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="199.14" y="1585" font-size="18" font-weight="500" fill="#ffffff" textLength="109.95" lengthAdjust="spacingAndGlyphs">Strookknoop</text>
+    </a>
+  </g>
+  <g data-md-element="3f5589fa-dbf8-4ebf-ae26-08eafa8ccbec">
+    <a href="#informatiemodel_imibro_logisch_domein_wegennetwerk_objecttype_hectometerpunt">
+      <title>Hectometerpunt</title>
+      <rect x="834.45" y="506.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="834.95" y="507" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="835.45" y="507.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="937.5" y="523.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="904.27" y="544.5" font-size="18" font-weight="500" fill="#ffffff" textLength="140.38" lengthAdjust="spacingAndGlyphs">Hectometerpunt</text>
+    </a>
+  </g>
+  <g data-md-element="874ceb89-816e-4f9e-86dc-ead4e09e7ced">
+    <a href="#informatiemodel_imibro_logisch_domein_wegennetwerk_objecttype_baanknoop">
+      <title>Baanknoop</title>
+      <rect x="309.5" y="1281.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="310" y="1282" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="310.5" y="1282.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="412.55" y="1298.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="401.06" y="1319.5" font-size="18" font-weight="500" fill="#ffffff" textLength="96.86" lengthAdjust="spacingAndGlyphs">Baanknoop</text>
+    </a>
+  </g>
+  <g data-md-element="d0a3c9c0-f361-4fe5-bcc0-09840ebadc3f">
+    <a href="#informatiemodel_imibro_logisch_domein_wegennetwerk_codelijst_type_baanverbinding">
+      <title>TypeBaanverbinding</title>
+      <rect x="1423.03" y="20" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="1423.53" y="20.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="1424.03" y="21" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="1532.5" y="37" font-size="12" font-weight="300" fill="#ffffff" textLength="61.06" lengthAdjust="spacingAndGlyphs">«Codelijst»</text>
+      <text x="1474.3" y="58" font-size="18" font-weight="500" fill="#ffffff" textLength="177.45" lengthAdjust="spacingAndGlyphs">TypeBaanverbinding</text>
+    </a>
+  </g>
+  <g data-md-element="a98b02a9-e273-432a-86a5-b564e245fbb0">
+    <a href="#informatiemodel_imibro_logisch_domein_wegennetwerk_codelijst_type_strookverbinding">
+      <title>TypeStrookverbinding</title>
+      <rect x="1423.03" y="109" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="1423.53" y="109.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="1424.03" y="110" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="1532.5" y="126" font-size="12" font-weight="300" fill="#ffffff" textLength="61.06" lengthAdjust="spacingAndGlyphs">«Codelijst»</text>
+      <text x="1467.59" y="147" font-size="18" font-weight="500" fill="#ffffff" textLength="190.86" lengthAdjust="spacingAndGlyphs">TypeStrookverbinding</text>
+    </a>
+  </g>
+  <g data-md-element="d71e2bbd-d3b3-4881-a6b5-d6695f2826aa">
+    <a href="#informatiemodel_imibro_logisch_domein_wegennetwerk_codelijst_type_wegverbinding">
+      <title>TypeWegverbinding</title>
+      <rect x="1423.03" y="198" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="1423.53" y="198.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="1424.03" y="199" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="1532.5" y="215" font-size="12" font-weight="300" fill="#ffffff" textLength="61.06" lengthAdjust="spacingAndGlyphs">«Codelijst»</text>
+      <text x="1476.72" y="236" font-size="18" font-weight="500" fill="#ffffff" textLength="172.61" lengthAdjust="spacingAndGlyphs">TypeWegverbinding</text>
+    </a>
+  </g>
+  <g data-md-element="20672170-23d7-4592-b5de-146dc0a1f8df">
+    <a href="#informatiemodel_imibro_logisch_domein_wegennetwerk_codelijst_type_wegknoop">
+      <title>TypeWegknoop</title>
+      <rect x="1423.03" y="287" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="1423.53" y="287.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="1424.03" y="288" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="1532.5" y="304" font-size="12" font-weight="300" fill="#ffffff" textLength="61.06" lengthAdjust="spacingAndGlyphs">«Codelijst»</text>
+      <text x="1495.83" y="325" font-size="18" font-weight="500" fill="#ffffff" textLength="134.41" lengthAdjust="spacingAndGlyphs">TypeWegknoop</text>
+    </a>
+  </g>
+  <g data-md-element="8e5a2b86-241c-446c-b783-334cb347e9a0">
+    <a href="#informatiemodel_imibro_logisch_domein_wegennetwerk_enumeratie_rijrichting">
+      <title>Rijrichting</title>
+      <rect x="1423.03" y="376" width="280" height="126" rx="2" fill="#f5f7fd"/>
+      <rect x="1423.53" y="376.5" width="279" height="125" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="1424.03" y="377" width="278" height="47.5" fill="#4f73cc"/>
+      <line x1="1424.03" y1="424" x2="1702.03" y2="424" stroke="#4f73cc" stroke-width="1"/>
+      <text x="1525.14" y="393" font-size="12" font-weight="300" fill="#ffffff" textLength="75.78" lengthAdjust="spacingAndGlyphs">«Enumeratie»</text>
+      <text x="1519.91" y="414" font-size="18" font-weight="500" fill="#ffffff" textLength="86.23" lengthAdjust="spacingAndGlyphs">Rijrichting</text>
+    </a>
+    <g data-md-element="d8704a85-6796-4b08-8336-b7a958ae50e0">
+      <a href="#informatiemodel_imibro_logisch_domein_wegennetwerk_enumeratie_rijrichting_enumeratiewaarde_beide">
+        <title>Beide</title>
+        <text x="1432.03" y="447.5" font-size="14" font-weight="600" fill="#000000" textLength="38.19" lengthAdjust="spacingAndGlyphs">Beide</text>
+      </a>
+    </g>
+    <g data-md-element="3eb7d072-9865-4c28-b80f-a32e943b302f">
+      <a href="#informatiemodel_imibro_logisch_domein_wegennetwerk_enumeratie_rijrichting_enumeratiewaarde_eenrichting">
+        <title>Eenrichting</title>
+        <text x="1432.03" y="467.5" font-size="14" font-weight="600" fill="#000000" textLength="77.3" lengthAdjust="spacingAndGlyphs">Eenrichting</text>
+      </a>
+    </g>
+    <g data-md-element="3bf8bd59-742c-4e8c-9e49-1a13e6682acb">
+      <a href="#informatiemodel_imibro_logisch_domein_wegennetwerk_enumeratie_rijrichting_enumeratiewaarde_tegenovergesteld_eenrichting">
+        <title>Tegenovergesteld eenrichting</title>
+        <text x="1432.03" y="487.5" font-size="14" font-weight="600" fill="#000000" textLength="202.61" lengthAdjust="spacingAndGlyphs">Tegenovergesteld eenrichting</text>
+      </a>
+    </g>
+  </g>
+</svg>

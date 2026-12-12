@@ -1,0 +1,536 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1958 1312" width="1958" height="1312" role="group" aria-label="Package View (Transportnetwerk)" font-family="Inter, ui-sans-serif, system-ui, -apple-system, &apos;Segoe UI&apos;, Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="md-34640663-785d-3081-a174-0c040f2791cd-triangle-filled" markerWidth="20" markerHeight="20" refX="20" refY="10" orient="auto" markerUnits="strokeWidth">
+      <line x1="16" y1="10" x2="20" y2="10" fill="none" stroke="white" stroke-width="2"/>
+      <path d="M 6 4 L 19 10 L 6 16 L 10 10 Z" fill="#4b5563" stroke="#4b5563" stroke-width="1"/>
+    </marker>
+    <marker id="md-34640663-785d-3081-a174-0c040f2791cd-triangle-hollow" markerWidth="24" markerHeight="24" refX="24" refY="12" orient="auto" markerUnits="strokeWidth">
+      <line x1="20" y1="12" x2="24" y2="12" fill="none" stroke="white" stroke-width="2"/>
+      <path d="M 6 2 L 22 12 L 6 22 Z" fill="white" stroke="#4b5563" stroke-width="2"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1958" height="1312" fill="#ffffff"/>
+  <g data-md-element="e4de79d7-882c-4bdd-969d-fd86ba1e9273">
+    <a href="#informatiemodel_imibro_logisch_domein_transportnetwerk_primitief_datatype_lengte_generalisatie_decimal">
+      <title>⁨«Generalisatie»⁩ (⁨Lengte⁩ → ⁨Decimal⁩)</title>
+      <path d="M160 1196.5L160 997.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-34640663-785d-3081-a174-0c040f2791cd-triangle-hollow)"/>
+      <path d="M160 1196.5L160 997.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="59900758-7489-463a-9469-38bd9281b253">
+    <a href="#informatiemodel_imibro_logisch_domein_kern_objecttype_reeel_object_generalisatie_object">
+      <title>⁨«Generalisatie»⁩ (⁨ReeelObject⁩ → ⁨Object⁩)</title>
+      <path d="M939 285.5L 939,213.5Q 939,208.5 934,208.5L 684,208.5Q 679,208.5 679,203.5L679 158.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-34640663-785d-3081-a174-0c040f2791cd-triangle-hollow)"/>
+      <path d="M939 285.5L 939,213.5Q 939,208.5 934,208.5L 684,208.5Q 679,208.5 679,203.5L679 158.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="577f7dbc-6e49-4a9b-b7cd-4d6f4c444608">
+    <a href="#informatiemodel_imibro_logisch_domein_transportnetwerk_objecttype_verbindingsverwijzing_generalisatie_object">
+      <title>⁨«Generalisatie»⁩ (⁨Verbindingsverwijzing⁩ → ⁨Object⁩)</title>
+      <path d="M1116 914.5L 1116,894.5Q 1116,889.5 1121,889.5L 1145,889.5Q 1150,889.5 1150,884.5L 1150,203.5Q 1150,198.5 1145,198.5L 754,198.5Q 749,198.5 749,193.5L749 158.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-34640663-785d-3081-a174-0c040f2791cd-triangle-hollow)"/>
+      <path d="M1116 914.5L 1116,894.5Q 1116,889.5 1121,889.5L 1145,889.5Q 1150,889.5 1150,884.5L 1150,203.5Q 1150,198.5 1145,198.5L 754,198.5Q 749,198.5 749,193.5L749 158.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="7ecccab4-f5d3-4f74-81e2-bdab742dbd07">
+    <a href="#informatiemodel_imibro_logisch_domein_transportnetwerk_objecttype_netwerkeigenschap_generalisatie_object">
+      <title>⁨«Generalisatie»⁩ (⁨Netwerkeigenschap⁩ → ⁨Object⁩)</title>
+      <path d="M419 1196.5L 419,213.5Q 419,208.5 424,208.5L 534,208.5Q 539,208.5 539,203.5L539 158.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-34640663-785d-3081-a174-0c040f2791cd-triangle-hollow)"/>
+      <path d="M419 1196.5L 419,213.5Q 419,208.5 424,208.5L 534,208.5Q 539,208.5 539,203.5L539 158.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="7e97d080-8cc6-431c-b7e5-2af9531eb50f">
+    <a href="#informatiemodel_imibro_logisch_domein_transportnetwerk_objecttype_netwerkeigenschap_relatiesoort_netwerkverwijzing">
+      <title>⁨«Relatiesoort» netwerkverwijzing⁩ (⁨Netwerkeigenschap⁩ → ⁨Verbindingsverwijzing⁩)</title>
+      <desc>⁨Netwerkeigenschap⁩: ⁨0..1⁩; ⁨Verbindingsverwijzing⁩: ⁨1..*⁩</desc>
+      <path d="M561 1196.5L 561,1061.5Q 561,1056.5 566,1056.5L 939,1056.5Q 944,1056.5 944,1051.5L944 1016.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-34640663-785d-3081-a174-0c040f2791cd-triangle-filled)"/>
+      <path d="M561 1196.5L 561,1061.5Q 561,1056.5 566,1056.5L 939,1056.5Q 944,1056.5 944,1051.5L944 1016.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="375ff1f0-1e27-4007-bdb5-fc004883411a">
+    <a href="#informatiemodel_imibro_logisch_domein_transportnetwerk_objecttype_simpele_lineaire_verwijzing_generalisatie_verbindingsverwijzing">
+      <title>⁨«Generalisatie»⁩ (⁨SimpeleLineaireVerwijzing⁩ → ⁨Verbindingsverwijzing⁩)</title>
+      <path d="M1038 1149.5L1038 1016.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-34640663-785d-3081-a174-0c040f2791cd-triangle-hollow)"/>
+      <path d="M1038 1149.5L1038 1016.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="c6142c9e-b4af-4299-bd15-01144893494f">
+    <a href="#informatiemodel_imibro_logisch_domein_transportnetwerk_objecttype_simpele_puntverwijzing_generalisatie_verbindingsverwijzing">
+      <title>⁨«Generalisatie»⁩ (⁨SimpelePuntverwijzing⁩ → ⁨Verbindingsverwijzing⁩)</title>
+      <path d="M1368 1159.5L 1368,1069.5Q 1368,1064.5 1363,1064.5L 1137,1064.5Q 1132,1064.5 1132,1059.5L1132 1016.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-34640663-785d-3081-a174-0c040f2791cd-triangle-hollow)"/>
+      <path d="M1368 1159.5L 1368,1069.5Q 1368,1064.5 1363,1064.5L 1137,1064.5Q 1132,1064.5 1132,1059.5L1132 1016.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="e366d17c-b7be-40bb-b9e8-c277dab55d6e">
+    <a href="#informatiemodel_imibro_logisch_domein_transportnetwerk_objecttype_verbindingsverwijzing_relatiesoort_netwerkelement">
+      <title>⁨«Relatiesoort» netwerkelement⁩ (⁨Verbindingsverwijzing⁩ → ⁨Transportverbinding⁩)</title>
+      <desc>⁨Verbindingsverwijzing⁩: ⁨0..*⁩; ⁨Transportverbinding⁩: ⁨1⁩</desc>
+      <path d="M960 914.5L960 793.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-34640663-785d-3081-a174-0c040f2791cd-triangle-filled)"/>
+      <path d="M960 914.5L960 793.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="f1a0fac8-fa42-4de6-82ef-885913ff5da6">
+    <a href="#informatiemodel_imibro_logisch_domein_transportnetwerk_objecttype_transportknoop_generalisatie_transportruimte">
+      <title>⁨«Generalisatie»⁩ (⁨Transportknoop⁩ → ⁨Transportruimte⁩)</title>
+      <path d="M630 691.5L630 573.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-34640663-785d-3081-a174-0c040f2791cd-triangle-hollow)"/>
+      <path d="M630 691.5L630 573.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="81ce938e-9549-4952-aad4-07126ded83bd">
+    <a href="#informatiemodel_imibro_logisch_domein_transportnetwerk_objecttype_transportverbinding_generalisatie_transportruimte">
+      <title>⁨«Generalisatie»⁩ (⁨Transportverbinding⁩ → ⁨Transportruimte⁩)</title>
+      <path d="M833 691.5L833 573.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-34640663-785d-3081-a174-0c040f2791cd-triangle-hollow)"/>
+      <path d="M833 691.5L833 573.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="e8aae6df-d155-4a89-bd7d-9fff0a4d9e2e">
+    <a href="#informatiemodel_imibro_logisch_domein_transportnetwerk_objecttype_transportruimte_generalisatie_functionele_ruimte">
+      <title>⁨«Generalisatie»⁩ (⁨Transportruimte⁩ → ⁨FunctioneleRuimte⁩)</title>
+      <path d="M569 524.5L569 403.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-34640663-785d-3081-a174-0c040f2791cd-triangle-hollow)"/>
+      <path d="M569 524.5L569 403.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="c7853050-c2c7-475d-afe4-71eba09d4970">
+    <a href="#informatiemodel_imibro_logisch_domein_transportnetwerk_objecttype_transportruimte_relatiesoort_hyperverbinding">
+      <title>⁨«Relatiesoort» hyperverbinding⁩ (⁨Transportruimte⁩ → ⁨FunctioneleRuimte⁩)</title>
+      <desc>⁨Transportruimte⁩: ⁨0..*⁩; ⁨FunctioneleRuimte⁩: ⁨0..*⁩</desc>
+      <path d="M687 524.5L687 403.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-34640663-785d-3081-a174-0c040f2791cd-triangle-filled)"/>
+      <path d="M687 524.5L687 403.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="adefc65d-b685-4891-b36f-575ac3f1d077">
+    <a href="#informatiemodel_imibro_logisch_domein_transportnetwerk_objecttype_transportruimte_relatiesoort_ligt_op">
+      <title>⁨«Relatiesoort» ligtOp⁩ (⁨Transportruimte⁩ → ⁨ReeelObject⁩)</title>
+      <desc>⁨Transportruimte⁩: ⁨0..*⁩; ⁨ReeelObject⁩: ⁨1..*⁩</desc>
+      <path d="M833 524.5L833 403.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-34640663-785d-3081-a174-0c040f2791cd-triangle-filled)"/>
+      <path d="M833 524.5L833 403.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="2b348825-8563-4450-a73f-87246573f00b">
+    <a href="#informatiemodel_imibro_logisch_domein_kern_objecttype_functionele_ruimte_generalisatie_object">
+      <title>⁨«Generalisatie»⁩ (⁨FunctioneleRuimte⁩ → ⁨Object⁩)</title>
+      <path d="M609 285.5L609 158.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-34640663-785d-3081-a174-0c040f2791cd-triangle-hollow)"/>
+      <path d="M609 285.5L609 158.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="e4de79d7-882c-4bdd-969d-fd86ba1e9273">
+    <a href="#informatiemodel_imibro_logisch_domein_transportnetwerk_primitief_datatype_lengte_generalisatie_decimal">
+      <title>⁨«Generalisatie»⁩ (⁨Lengte⁩ → ⁨Decimal⁩)</title>
+      <g>
+        <rect x="118.5" y="1074" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="120.5" y="1087" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="59900758-7489-463a-9469-38bd9281b253">
+    <a href="#informatiemodel_imibro_logisch_domein_kern_objecttype_reeel_object_generalisatie_object">
+      <title>⁨«Generalisatie»⁩ (⁨ReeelObject⁩ → ⁨Object⁩)</title>
+      <g>
+        <rect x="897.75" y="218" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="899.75" y="231" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="577f7dbc-6e49-4a9b-b7cd-4d6f4c444608">
+    <a href="#informatiemodel_imibro_logisch_domein_transportnetwerk_objecttype_verbindingsverwijzing_generalisatie_object">
+      <title>⁨«Generalisatie»⁩ (⁨Verbindingsverwijzing⁩ → ⁨Object⁩)</title>
+      <g>
+        <rect x="1108.75" y="534" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="1110.75" y="547" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="7ecccab4-f5d3-4f74-81e2-bdab742dbd07">
+    <a href="#informatiemodel_imibro_logisch_domein_transportnetwerk_objecttype_netwerkeigenschap_generalisatie_object">
+      <title>⁨«Generalisatie»⁩ (⁨Netwerkeigenschap⁩ → ⁨Object⁩)</title>
+      <g>
+        <rect x="377.75" y="623.5" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="379.75" y="636.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="7e97d080-8cc6-431c-b7e5-2af9531eb50f">
+    <a href="#informatiemodel_imibro_logisch_domein_transportnetwerk_objecttype_netwerkeigenschap_relatiesoort_netwerkverwijzing">
+      <title>⁨«Relatiesoort» netwerkverwijzing⁩ (⁨Netwerkeigenschap⁩ → ⁨Verbindingsverwijzing⁩)</title>
+      <g>
+        <rect x="512.25" y="1066" width="97.42" height="36.38" fill="#ffffff"/>
+        <text x="524.36" y="1079" font-size="10.8" fill="#000000" textLength="73.2" lengthAdjust="spacingAndGlyphs">«Relatiesoort»</text>
+        <text x="514.25" y="1095.19" font-size="10.8" fill="#000000" textLength="93.42" lengthAdjust="spacingAndGlyphs">netwerkverwijzing</text>
+      </g>
+      <g>
+        <text x="570.75" y="1190" font-size="10.8" fill="#000000" textLength="16.22" lengthAdjust="spacingAndGlyphs">0..1</text>
+      </g>
+      <g>
+        <text x="917.66" y="1028" font-size="10.8" fill="#000000" textLength="16.03" lengthAdjust="spacingAndGlyphs">1..*</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="375ff1f0-1e27-4007-bdb5-fc004883411a">
+    <a href="#informatiemodel_imibro_logisch_domein_transportnetwerk_objecttype_simpele_lineaire_verwijzing_generalisatie_verbindingsverwijzing">
+      <title>⁨«Generalisatie»⁩ (⁨SimpeleLineaireVerwijzing⁩ → ⁨Verbindingsverwijzing⁩)</title>
+      <g>
+        <rect x="996.5" y="1074" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="998.5" y="1087" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="c6142c9e-b4af-4299-bd15-01144893494f">
+    <a href="#informatiemodel_imibro_logisch_domein_transportnetwerk_objecttype_simpele_puntverwijzing_generalisatie_verbindingsverwijzing">
+      <title>⁨«Generalisatie»⁩ (⁨SimpelePuntverwijzing⁩ → ⁨Verbindingsverwijzing⁩)</title>
+      <g>
+        <rect x="1326.5" y="1074" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="1328.5" y="1087" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="e366d17c-b7be-40bb-b9e8-c277dab55d6e">
+    <a href="#informatiemodel_imibro_logisch_domein_transportnetwerk_objecttype_verbindingsverwijzing_relatiesoort_netwerkelement">
+      <title>⁨«Relatiesoort» netwerkelement⁩ (⁨Verbindingsverwijzing⁩ → ⁨Transportverbinding⁩)</title>
+      <g>
+        <rect x="917.25" y="830.5" width="86.09" height="36.38" fill="#ffffff"/>
+        <text x="923.69" y="843.5" font-size="10.8" fill="#000000" textLength="73.2" lengthAdjust="spacingAndGlyphs">«Relatiesoort»</text>
+        <text x="919.25" y="859.69" font-size="10.8" fill="#000000" textLength="82.09" lengthAdjust="spacingAndGlyphs">netwerkelement</text>
+      </g>
+      <g>
+        <text x="970.25" y="908" font-size="10.8" fill="#000000" textLength="18.17" lengthAdjust="spacingAndGlyphs">0..*</text>
+      </g>
+      <g>
+        <text x="946.25" y="805" font-size="10.8" fill="#000000" textLength="4.41" lengthAdjust="spacingAndGlyphs">1</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="f1a0fac8-fa42-4de6-82ef-885913ff5da6">
+    <a href="#informatiemodel_imibro_logisch_domein_transportnetwerk_objecttype_transportknoop_generalisatie_transportruimte">
+      <title>⁨«Generalisatie»⁩ (⁨Transportknoop⁩ → ⁨Transportruimte⁩)</title>
+      <g>
+        <rect x="588.75" y="623.5" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="590.75" y="636.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="81ce938e-9549-4952-aad4-07126ded83bd">
+    <a href="#informatiemodel_imibro_logisch_domein_transportnetwerk_objecttype_transportverbinding_generalisatie_transportruimte">
+      <title>⁨«Generalisatie»⁩ (⁨Transportverbinding⁩ → ⁨Transportruimte⁩)</title>
+      <g>
+        <rect x="791.5" y="622.25" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="793.5" y="635.25" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="e8aae6df-d155-4a89-bd7d-9fff0a4d9e2e">
+    <a href="#informatiemodel_imibro_logisch_domein_transportnetwerk_objecttype_transportruimte_generalisatie_functionele_ruimte">
+      <title>⁨«Generalisatie»⁩ (⁨Transportruimte⁩ → ⁨FunctioneleRuimte⁩)</title>
+      <g>
+        <rect x="527.5" y="454" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="529.5" y="467" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="c7853050-c2c7-475d-afe4-71eba09d4970">
+    <a href="#informatiemodel_imibro_logisch_domein_transportnetwerk_objecttype_transportruimte_relatiesoort_hyperverbinding">
+      <title>⁨«Relatiesoort» hyperverbinding⁩ (⁨Transportruimte⁩ → ⁨FunctioneleRuimte⁩)</title>
+      <g>
+        <rect x="643" y="446" width="87.66" height="36.38" fill="#ffffff"/>
+        <text x="650.22" y="459" font-size="10.8" fill="#000000" textLength="73.2" lengthAdjust="spacingAndGlyphs">«Relatiesoort»</text>
+        <text x="645" y="475.19" font-size="10.8" fill="#000000" textLength="83.66" lengthAdjust="spacingAndGlyphs">hyperverbinding</text>
+      </g>
+      <g>
+        <text x="697" y="518.5" font-size="10.8" fill="#000000" textLength="18.17" lengthAdjust="spacingAndGlyphs">0..*</text>
+      </g>
+      <g>
+        <text x="659" y="415.5" font-size="10.8" fill="#000000" textLength="18.17" lengthAdjust="spacingAndGlyphs">0..*</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="adefc65d-b685-4891-b36f-575ac3f1d077">
+    <a href="#informatiemodel_imibro_logisch_domein_transportnetwerk_objecttype_transportruimte_relatiesoort_ligt_op">
+      <title>⁨«Relatiesoort» ligtOp⁩ (⁨Transportruimte⁩ → ⁨ReeelObject⁩)</title>
+      <g>
+        <rect x="794.5" y="446" width="77.2" height="36.38" fill="#ffffff"/>
+        <text x="796.5" y="459" font-size="10.8" fill="#000000" textLength="73.2" lengthAdjust="spacingAndGlyphs">«Relatiesoort»</text>
+        <text x="817.97" y="475.19" font-size="10.8" fill="#000000" textLength="30.27" lengthAdjust="spacingAndGlyphs">ligtOp</text>
+      </g>
+      <g>
+        <text x="843" y="518.5" font-size="10.8" fill="#000000" textLength="18.17" lengthAdjust="spacingAndGlyphs">0..*</text>
+      </g>
+      <g>
+        <text x="807" y="415.5" font-size="10.8" fill="#000000" textLength="16.03" lengthAdjust="spacingAndGlyphs">1..*</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="2b348825-8563-4450-a73f-87246573f00b">
+    <a href="#informatiemodel_imibro_logisch_domein_kern_objecttype_functionele_ruimte_generalisatie_object">
+      <title>⁨«Generalisatie»⁩ (⁨FunctioneleRuimte⁩ → ⁨Object⁩)</title>
+      <g>
+        <rect x="567.75" y="218" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="569.75" y="231" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="8028c4a8-4d64-497b-9c90-4b51dae579bc">
+    <a href="#informatiemodel_imibro_logisch_domein_transportnetwerk_objecttype_netwerkeigenschap">
+      <title>Netwerkeigenschap</title>
+      <rect x="350" y="1196" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="350.5" y="1196.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="351" y="1197" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="453.05" y="1213" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="403.67" y="1234" font-size="18" font-weight="500" fill="#ffffff" textLength="172.64" lengthAdjust="spacingAndGlyphs">Netwerkeigenschap</text>
+    </a>
+  </g>
+  <g data-md-element="043c736f-3e1f-47ce-9628-b73f0329b494">
+    <a href="#informatiemodel_imibro_logisch_domein_transportnetwerk_objecttype_simpele_lineaire_verwijzing">
+      <title>SimpeleLineaireVerwijzing</title>
+      <rect x="898" y="1149.5" width="280" height="142" rx="2" fill="#f5f7fd"/>
+      <rect x="898.5" y="1150" width="279" height="141" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="899" y="1150.5" width="278" height="47.5" fill="#4f73cc"/>
+      <line x1="899" y1="1197.5" x2="1177" y2="1197.5" stroke="#4f73cc" stroke-width="1"/>
+      <text x="1001.05" y="1166.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="924.86" y="1187.5" font-size="18" font-weight="500" fill="#ffffff" textLength="226.27" lengthAdjust="spacingAndGlyphs">SimpeleLineaireVerwijzing</text>
+      <text x="907" y="1218" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+    </a>
+    <g data-md-element="9198ba98-6575-419b-8f6b-8c8040914455">
+      <a href="#informatiemodel_imibro_logisch_domein_transportnetwerk_objecttype_simpele_lineaire_verwijzing_attribuutsoort_vanaf_positie">
+        <title>vanafPositie</title>
+        <text x="907" y="1237" font-size="14" font-weight="600" fill="#000000" textLength="83.89" lengthAdjust="spacingAndGlyphs">vanafPositie</text>
+        <text x="990.89" y="1237" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="999.36" y="1237" font-size="14" fill="#000000" textLength="45.55" lengthAdjust="spacingAndGlyphs">Lengte</text>
+      </a>
+    </g>
+    <g data-md-element="8a550891-e85a-4354-80b6-49372f7a400f">
+      <a href="#informatiemodel_imibro_logisch_domein_transportnetwerk_objecttype_simpele_lineaire_verwijzing_attribuutsoort_tot_positie">
+        <title>totPositie</title>
+        <text x="907" y="1257" font-size="14" font-weight="600" fill="#000000" textLength="64" lengthAdjust="spacingAndGlyphs">totPositie</text>
+        <text x="971" y="1257" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="979.47" y="1257" font-size="14" fill="#000000" textLength="45.55" lengthAdjust="spacingAndGlyphs">Lengte</text>
+      </a>
+    </g>
+    <g data-md-element="55450cbe-4912-41ac-accd-8bf745f3d9b6">
+      <a href="#informatiemodel_imibro_logisch_domein_transportnetwerk_objecttype_simpele_lineaire_verwijzing_attribuutsoort_offset">
+        <title>offset</title>
+        <text x="907" y="1277" font-size="14" font-weight="600" fill="#000000" textLength="39.48" lengthAdjust="spacingAndGlyphs">offset</text>
+        <text x="946.48" y="1277" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="954.95" y="1277" font-size="14" fill="#000000" textLength="45.55" lengthAdjust="spacingAndGlyphs">Lengte</text>
+        <text x="1004.5" y="1277" font-size="14" fill="#000000" textLength="31.25" lengthAdjust="spacingAndGlyphs">[0..1]</text>
+      </a>
+    </g>
+  </g>
+  <g data-md-element="8583975f-3cee-4ac6-8a43-0fe5e1afe360">
+    <a href="#informatiemodel_imibro_logisch_domein_transportnetwerk_objecttype_transportruimte">
+      <title>Transportruimte</title>
+      <rect x="561" y="524.5" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="561.5" y="525" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="562" y="525.5" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="664.05" y="541.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="631.7" y="562.5" font-size="18" font-weight="500" font-style="italic" fill="#ffffff" textLength="138.59" lengthAdjust="spacingAndGlyphs">Transportruimte</text>
+    </a>
+  </g>
+  <g data-md-element="970f5b00-912c-4824-a53d-6d5825990d41">
+    <a href="#informatiemodel_imibro_logisch_domein_transportnetwerk_objecttype_transportverbinding">
+      <title>Transportverbinding</title>
+      <rect x="820.25" y="691" width="280" height="102" rx="2" fill="#f5f7fd"/>
+      <rect x="820.75" y="691.5" width="279" height="101" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="821.25" y="692" width="278" height="47.5" fill="#4f73cc"/>
+      <line x1="821.25" y1="739" x2="1099.25" y2="739" stroke="#4f73cc" stroke-width="1"/>
+      <text x="923.3" y="708" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="872.2" y="729" font-size="18" font-weight="500" font-style="italic" fill="#ffffff" textLength="176.08" lengthAdjust="spacingAndGlyphs">Transportverbinding</text>
+      <text x="829.25" y="759.5" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+    </a>
+    <g data-md-element="85bafaa2-6753-468a-8aad-8c26f39cbb45">
+      <a href="#informatiemodel_imibro_logisch_domein_transportnetwerk_objecttype_transportverbinding_attribuutsoort_krommegeometrie">
+        <title>krommegeometrie</title>
+        <text x="829.25" y="778.5" font-size="14" font-weight="600" fill="#000000" textLength="124.22" lengthAdjust="spacingAndGlyphs">krommegeometrie</text>
+        <text x="953.47" y="778.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="961.94" y="778.5" font-size="14" fill="#000000" textLength="68.69" lengthAdjust="spacingAndGlyphs">GM_Curve</text>
+      </a>
+    </g>
+  </g>
+  <g data-md-element="bbba132f-8038-4e08-baaf-d04954f4cf74">
+    <a href="#informatiemodel_imibro_logisch_domein_transportnetwerk_objecttype_transportknoop">
+      <title>Transportknoop</title>
+      <rect x="490.25" y="691" width="280" height="102" rx="2" fill="#f5f7fd"/>
+      <rect x="490.75" y="691.5" width="279" height="101" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="491.25" y="692" width="278" height="47.5" fill="#4f73cc"/>
+      <line x1="491.25" y1="739" x2="769.25" y2="739" stroke="#4f73cc" stroke-width="1"/>
+      <text x="593.3" y="708" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="561.48" y="729" font-size="18" font-weight="500" font-style="italic" fill="#ffffff" textLength="137.53" lengthAdjust="spacingAndGlyphs">Transportknoop</text>
+      <text x="499.25" y="759.5" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+    </a>
+    <g data-md-element="95a48bc8-ba78-464e-847e-fb65f2059c13">
+      <a href="#informatiemodel_imibro_logisch_domein_transportnetwerk_objecttype_transportknoop_attribuutsoort_puntgeometrie">
+        <title>puntgeometrie</title>
+        <text x="499.25" y="778.5" font-size="14" font-weight="600" fill="#000000" textLength="99.66" lengthAdjust="spacingAndGlyphs">puntgeometrie</text>
+        <text x="598.91" y="778.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="607.38" y="778.5" font-size="14" fill="#000000" textLength="63.45" lengthAdjust="spacingAndGlyphs">GM_Point</text>
+      </a>
+    </g>
+  </g>
+  <g data-md-element="2a65ab89-2e03-41bd-8f40-085749986cea">
+    <a href="#informatiemodel_imibro_logisch_domein_transportnetwerk_objecttype_verbindingsverwijzing">
+      <title>Verbindingsverwijzing</title>
+      <rect x="898" y="914" width="280" height="102" rx="2" fill="#f5f7fd"/>
+      <rect x="898.5" y="914.5" width="279" height="101" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="899" y="915" width="278" height="47.5" fill="#4f73cc"/>
+      <line x1="899" y1="962" x2="1177" y2="962" stroke="#4f73cc" stroke-width="1"/>
+      <text x="1001.05" y="931" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="942.14" y="952" font-size="18" font-weight="500" font-style="italic" fill="#ffffff" textLength="191.7" lengthAdjust="spacingAndGlyphs">Verbindingsverwijzing</text>
+      <text x="907" y="982.5" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+    </a>
+    <g data-md-element="c5515046-68fc-44c3-8804-f2d2f9eea52e">
+      <a href="#informatiemodel_imibro_logisch_domein_transportnetwerk_objecttype_verbindingsverwijzing_attribuutsoort_betreft_richting">
+        <title>betreftRichting</title>
+        <text x="907" y="1001.5" font-size="14" font-weight="600" fill="#000000" textLength="100.83" lengthAdjust="spacingAndGlyphs">betreftRichting</text>
+        <text x="1007.83" y="1001.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="1016.3" y="1001.5" font-size="14" fill="#000000" textLength="128.95" lengthAdjust="spacingAndGlyphs">Verbindingsrichting</text>
+      </a>
+    </g>
+  </g>
+  <g data-md-element="032d8967-294d-413e-8273-497f0e4c1adc">
+    <a href="#informatiemodel_imibro_logisch_domein_kern_objecttype_reeel_object">
+      <title>ReeelObject</title>
+      <rect x="799.25" y="285.5" width="280" height="118" rx="2" fill="#f5f7fd"/>
+      <rect x="799.75" y="286" width="279" height="117" rx="1.5" fill="none" stroke="#66718b" stroke-width="1"/>
+      <rect x="800.25" y="286.5" width="278" height="63.5" fill="#66718b"/>
+      <line x1="800.25" y1="349.5" x2="1078.25" y2="349.5" stroke="#66718b" stroke-width="1"/>
+      <text x="902.3" y="302.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="887.13" y="323.5" font-size="18" font-weight="500" font-style="italic" fill="#ffffff" textLength="104.23" lengthAdjust="spacingAndGlyphs">ReeelObject</text>
+      <text x="907.59" y="341" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="63.31" lengthAdjust="spacingAndGlyphs">(from Kern)</text>
+      <text x="808.25" y="370" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+    </a>
+    <g data-md-element="be3cda88-295a-4a30-91a4-2e12607d631b">
+      <a href="#informatiemodel_imibro_logisch_domein_kern_objecttype_reeel_object_attribuutsoort_status">
+        <title>status</title>
+        <text x="808.25" y="389" font-size="14" font-weight="600" fill="#000000" textLength="41.95" lengthAdjust="spacingAndGlyphs">status</text>
+        <text x="850.2" y="389" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="858.67" y="389" font-size="14" fill="#000000" textLength="121.84" lengthAdjust="spacingAndGlyphs">StatusReeelObject</text>
+      </a>
+    </g>
+  </g>
+  <g data-md-element="c64c90f1-8b20-4372-a43f-7b879e532026">
+    <a href="#informatiemodel_imibro_logisch_domein_kern_objecttype_functionele_ruimte">
+      <title>FunctioneleRuimte</title>
+      <rect x="469.25" y="285.5" width="280" height="118" rx="2" fill="#f5f7fd"/>
+      <rect x="469.75" y="286" width="279" height="117" rx="1.5" fill="none" stroke="#66718b" stroke-width="1"/>
+      <rect x="470.25" y="286.5" width="278" height="63.5" fill="#66718b"/>
+      <line x1="470.25" y1="349.5" x2="748.25" y2="349.5" stroke="#66718b" stroke-width="1"/>
+      <text x="572.3" y="302.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="529.42" y="323.5" font-size="18" font-weight="500" font-style="italic" fill="#ffffff" textLength="159.64" lengthAdjust="spacingAndGlyphs">FunctioneleRuimte</text>
+      <text x="577.59" y="341" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="63.31" lengthAdjust="spacingAndGlyphs">(from Kern)</text>
+      <text x="478.25" y="370" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+    </a>
+    <g data-md-element="997f863a-84fb-459a-881d-2bfa00a1940f">
+      <a href="#informatiemodel_imibro_logisch_domein_kern_objecttype_functionele_ruimte_attribuutsoort_status">
+        <title>status</title>
+        <text x="478.25" y="389" font-size="14" font-weight="600" fill="#000000" textLength="41.95" lengthAdjust="spacingAndGlyphs">status</text>
+        <text x="520.2" y="389" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="528.67" y="389" font-size="14" fill="#000000" textLength="163.98" lengthAdjust="spacingAndGlyphs">StatusFunctioneleRuimte</text>
+      </a>
+    </g>
+  </g>
+  <g data-md-element="9690c259-daa2-4bb4-ae7d-c344a09aac90">
+    <a href="#informatiemodel_imibro_logisch_domein_kern_objecttype_object">
+      <title>Object</title>
+      <rect x="504.25" y="20" width="280" height="138" rx="2" fill="#f5f7fd"/>
+      <rect x="504.75" y="20.5" width="279" height="137" rx="1.5" fill="none" stroke="#66718b" stroke-width="1"/>
+      <rect x="505.25" y="21" width="278" height="63.5" fill="#66718b"/>
+      <line x1="505.25" y1="84" x2="783.25" y2="84" stroke="#66718b" stroke-width="1"/>
+      <text x="607.3" y="37" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="615.97" y="58" font-size="18" font-weight="500" font-style="italic" fill="#ffffff" textLength="56.56" lengthAdjust="spacingAndGlyphs">Object</text>
+      <text x="612.59" y="75.5" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="63.31" lengthAdjust="spacingAndGlyphs">(from Kern)</text>
+      <text x="513.25" y="104.5" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+    </a>
+    <g data-md-element="639c91eb-eb30-4ced-81fe-91f174def78a">
+      <a href="#informatiemodel_imibro_logisch_domein_kern_objecttype_object_attribuutsoort_identificatie">
+        <title>identificatie</title>
+        <text x="513.25" y="123.5" font-size="14" font-weight="600" fill="#000000" textLength="80.27" lengthAdjust="spacingAndGlyphs">identificatie</text>
+        <text x="593.52" y="123.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="601.98" y="123.5" font-size="14" fill="#000000" textLength="104.59" lengthAdjust="spacingAndGlyphs">CharacterString</text>
+        <text x="710.58" y="123.5" font-size="14" fill="#000000" textLength="23.91" lengthAdjust="spacingAndGlyphs">{id}</text>
+      </a>
+    </g>
+    <g data-md-element="7b71faa2-b4c5-4d6d-856b-ef89e452d77e">
+      <a href="#informatiemodel_imibro_logisch_domein_kern_objecttype_object_attribuutsoort_domein">
+        <title>domein</title>
+        <text x="513.25" y="143.5" font-size="14" font-weight="600" fill="#000000" textLength="50.38" lengthAdjust="spacingAndGlyphs">domein</text>
+        <text x="563.63" y="143.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="572.09" y="143.5" font-size="14" fill="#000000" textLength="104.59" lengthAdjust="spacingAndGlyphs">CharacterString</text>
+        <text x="680.69" y="143.5" font-size="14" fill="#000000" textLength="23.91" lengthAdjust="spacingAndGlyphs">{id}</text>
+      </a>
+    </g>
+  </g>
+  <g data-md-element="be058b50-95f9-476b-b9ab-0908ef9fd5b7">
+    <title>Decimal</title>
+    <rect x="20" y="932.5" width="280" height="65" rx="2" fill="#f5f7fd"/>
+    <rect x="20.5" y="933" width="279" height="64" rx="1.5" fill="none" stroke="#66718b" stroke-width="1"/>
+    <rect x="21" y="933.5" width="278" height="62.5" fill="#66718b"/>
+    <text x="104.78" y="949.5" font-size="12" font-weight="300" fill="#ffffff" textLength="110.44" lengthAdjust="spacingAndGlyphs">«Primitief datatype»</text>
+    <text x="125.38" y="970.5" font-size="18" font-weight="500" fill="#ffffff" textLength="69.23" lengthAdjust="spacingAndGlyphs">Decimal</text>
+    <text x="84.38" y="988" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="151.25" lengthAdjust="spacingAndGlyphs">(from Primitieve datatypen)</text>
+  </g>
+  <g data-md-element="fb3c9c34-b342-4710-b405-7f271764df57">
+    <a href="#informatiemodel_imibro_logisch_domein_transportnetwerk_primitief_datatype_lengte">
+      <title>Lengte</title>
+      <rect x="20" y="1196" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="20.5" y="1196.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="21" y="1197" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="104.78" y="1213" font-size="12" font-weight="300" fill="#ffffff" textLength="110.44" lengthAdjust="spacingAndGlyphs">«Primitief datatype»</text>
+      <text x="130.36" y="1234" font-size="18" font-weight="500" fill="#ffffff" textLength="59.27" lengthAdjust="spacingAndGlyphs">Lengte</text>
+    </a>
+  </g>
+  <g data-md-element="3b1e9d55-eda2-4896-bec0-b88198e2dbc7">
+    <a href="#informatiemodel_imibro_logisch_domein_transportnetwerk_objecttype_simpele_puntverwijzing">
+      <title>SimpelePuntverwijzing</title>
+      <rect x="1228" y="1159.5" width="280" height="122" rx="2" fill="#f5f7fd"/>
+      <rect x="1228.5" y="1160" width="279" height="121" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="1229" y="1160.5" width="278" height="47.5" fill="#4f73cc"/>
+      <line x1="1229" y1="1207.5" x2="1507" y2="1207.5" stroke="#4f73cc" stroke-width="1"/>
+      <text x="1331.05" y="1176.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="1269.53" y="1197.5" font-size="18" font-weight="500" fill="#ffffff" textLength="196.92" lengthAdjust="spacingAndGlyphs">SimpelePuntverwijzing</text>
+      <text x="1237" y="1228" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+    </a>
+    <g data-md-element="92e5666a-8bac-4bc7-9839-cbbdd8c0d3d7">
+      <a href="#informatiemodel_imibro_logisch_domein_transportnetwerk_objecttype_simpele_puntverwijzing_attribuutsoort_op_positie">
+        <title>opPositie</title>
+        <text x="1237" y="1247" font-size="14" font-weight="600" fill="#000000" textLength="62.95" lengthAdjust="spacingAndGlyphs">opPositie</text>
+        <text x="1299.95" y="1247" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="1308.42" y="1247" font-size="14" fill="#000000" textLength="45.55" lengthAdjust="spacingAndGlyphs">Lengte</text>
+      </a>
+    </g>
+    <g data-md-element="d490382e-2e00-461c-bf81-d5c34e7cdfa2">
+      <a href="#informatiemodel_imibro_logisch_domein_transportnetwerk_objecttype_simpele_puntverwijzing_attribuutsoort_offset">
+        <title>offset</title>
+        <text x="1237" y="1267" font-size="14" font-weight="600" fill="#000000" textLength="39.48" lengthAdjust="spacingAndGlyphs">offset</text>
+        <text x="1276.48" y="1267" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="1284.95" y="1267" font-size="14" fill="#000000" textLength="45.55" lengthAdjust="spacingAndGlyphs">Lengte</text>
+        <text x="1334.5" y="1267" font-size="14" fill="#000000" textLength="31.25" lengthAdjust="spacingAndGlyphs">[0..1]</text>
+      </a>
+    </g>
+  </g>
+  <g data-md-element="a7ee37d5-aaeb-44ce-b738-ed905d741555">
+    <a href="#informatiemodel_imibro_logisch_domein_transportnetwerk_enumeratie_verbindingsrichting">
+      <title>Verbindingsrichting</title>
+      <rect x="1658" y="20" width="280" height="126" rx="2" fill="#f5f7fd"/>
+      <rect x="1658.5" y="20.5" width="279" height="125" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="1659" y="21" width="278" height="47.5" fill="#4f73cc"/>
+      <line x1="1659" y1="68" x2="1937" y2="68" stroke="#4f73cc" stroke-width="1"/>
+      <text x="1760.11" y="37" font-size="12" font-weight="300" fill="#ffffff" textLength="75.78" lengthAdjust="spacingAndGlyphs">«Enumeratie»</text>
+      <text x="1713.53" y="58" font-size="18" font-weight="500" fill="#ffffff" textLength="168.94" lengthAdjust="spacingAndGlyphs">Verbindingsrichting</text>
+    </a>
+    <g data-md-element="01a22e4b-e3e4-4b1b-a9de-20bc38702cf9">
+      <a href="#informatiemodel_imibro_logisch_domein_transportnetwerk_enumeratie_verbindingsrichting_enumeratiewaarde_beide_richtingen">
+        <title>BeideRichtingen</title>
+        <text x="1667" y="91.5" font-size="14" font-weight="600" fill="#000000" textLength="110.48" lengthAdjust="spacingAndGlyphs">BeideRichtingen</text>
+      </a>
+    </g>
+    <g data-md-element="adb453c1-78b9-4c3e-b6a7-d32d6b1fc2f9">
+      <a href="#informatiemodel_imibro_logisch_domein_transportnetwerk_enumeratie_verbindingsrichting_enumeratiewaarde_in_richting">
+        <title>InRichting</title>
+        <text x="1667" y="111.5" font-size="14" font-weight="600" fill="#000000" textLength="67.91" lengthAdjust="spacingAndGlyphs">InRichting</text>
+      </a>
+    </g>
+    <g data-md-element="1fa76313-c1dd-4713-b2e6-4a3e99917551">
+      <a href="#informatiemodel_imibro_logisch_domein_transportnetwerk_enumeratie_verbindingsrichting_enumeratiewaarde_in_tegenovergestelde_richting">
+        <title>InTegenovergesteldeRichting</title>
+        <text x="1667" y="131.5" font-size="14" font-weight="600" fill="#000000" textLength="197.19" lengthAdjust="spacingAndGlyphs">InTegenovergesteldeRichting</text>
+      </a>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,1004 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1983 2247" width="1983" height="2247" role="group" aria-label="Package View (Gebouwen)" font-family="Inter, ui-sans-serif, system-ui, -apple-system, &apos;Segoe UI&apos;, Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="md-3d42c68e-22b0-3dfb-8583-2cd228194e08-triangle-filled" markerWidth="20" markerHeight="20" refX="20" refY="10" orient="auto" markerUnits="strokeWidth">
+      <line x1="16" y1="10" x2="20" y2="10" fill="none" stroke="white" stroke-width="2"/>
+      <path d="M 6 4 L 19 10 L 6 16 L 10 10 Z" fill="#4b5563" stroke="#4b5563" stroke-width="1"/>
+    </marker>
+    <marker id="md-3d42c68e-22b0-3dfb-8583-2cd228194e08-triangle-hollow" markerWidth="24" markerHeight="24" refX="24" refY="12" orient="auto" markerUnits="strokeWidth">
+      <line x1="20" y1="12" x2="24" y2="12" fill="none" stroke="white" stroke-width="2"/>
+      <path d="M 6 2 L 22 12 L 6 22 Z" fill="white" stroke="#4b5563" stroke-width="2"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1983" height="2247" fill="#ffffff"/>
+  <g data-md-element="0a95d022-da08-4a1f-b02a-5c9a80fd7ef0">
+    <a href="#informatiemodel_imibro_logisch_domein_kern_objecttype_constructie_generalisatie_reeel_object">
+      <title>⁨«Generalisatie»⁩ (⁨Constructie⁩ → ⁨ReeelObject⁩)</title>
+      <path d="M1073 499L1073 394" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-3d42c68e-22b0-3dfb-8583-2cd228194e08-triangle-hollow)"/>
+      <path d="M1073 499L1073 394" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="59900758-7489-463a-9469-38bd9281b253">
+    <a href="#informatiemodel_imibro_logisch_domein_kern_objecttype_reeel_object_generalisatie_object">
+      <title>⁨«Generalisatie»⁩ (⁨ReeelObject⁩ → ⁨Object⁩)</title>
+      <path d="M1073 276L 1073,203Q 1073,198 1068,198L 595,198Q 590,198 590,193L590 158" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-3d42c68e-22b0-3dfb-8583-2cd228194e08-triangle-hollow)"/>
+      <path d="M1073 276L 1073,203Q 1073,198 1068,198L 595,198Q 590,198 590,193L590 158" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="b06f6e7b-50b5-43a9-8f69-55804a27cd4d">
+    <a href="#informatiemodel_imibro_logisch_domein_gebouwen_objecttype_bouwlaag_generalisatie_constructie">
+      <title>⁨«Generalisatie»⁩ (⁨Bouwlaag⁩ → ⁨Constructie⁩)</title>
+      <path d="M800 1140L 800,702Q 800,697 805,697L 974,697Q 979,697 979,692L979 657" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-3d42c68e-22b0-3dfb-8583-2cd228194e08-triangle-hollow)"/>
+      <path d="M800 1140L 800,702Q 800,697 805,697L 974,697Q 979,697 979,692L979 657" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="af169a15-e754-42b7-b555-8127f9cbcc26">
+    <a href="#informatiemodel_imibro_logisch_domein_gebouwen_objecttype_panddeel_generalisatie_constructie">
+      <title>⁨«Generalisatie»⁩ (⁨Panddeel⁩ → ⁨Constructie⁩)</title>
+      <path d="M1381 1130L 1381,702Q 1381,697 1376,697L 1171,697Q 1166,697 1166,692L1166 657" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-3d42c68e-22b0-3dfb-8583-2cd228194e08-triangle-hollow)"/>
+      <path d="M1381 1130L 1381,702Q 1381,697 1376,697L 1171,697Q 1166,697 1166,692L1166 657" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="c98e70d9-4f36-42c0-a357-a9dc2f1a150d">
+    <a href="#informatiemodel_imibro_logisch_domein_gebouwen_objecttype_toegangspunt_generalisatie_functionele_ruimte">
+      <title>⁨«Generalisatie»⁩ (⁨Toegangspunt⁩ → ⁨FunctioneleRuimte⁩)</title>
+      <path d="M505 2085L 505,2065Q 505,2060 500,2060L 355,2060Q 350,2060 350,2055L 350,1325Q 350,1320 355,1320L 398,1320Q 403,1320 403,1315L403 1260" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-3d42c68e-22b0-3dfb-8583-2cd228194e08-triangle-hollow)"/>
+      <path d="M505 2085L 505,2065Q 505,2060 500,2060L 355,2060Q 350,2060 350,2055L 350,1325Q 350,1320 355,1320L 398,1320Q 403,1320 403,1315L403 1260" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <path d="M723 1915L 723,1895Q 723,1890 728,1890L 1108,1890Q 1113,1890 1113,1885L1113 996" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-3d42c68e-22b0-3dfb-8583-2cd228194e08-triangle-filled)"/>
+  <g data-md-element="2b348825-8563-4450-a73f-87246573f00b">
+    <a href="#informatiemodel_imibro_logisch_domein_kern_objecttype_functionele_ruimte_generalisatie_object">
+      <title>⁨«Generalisatie»⁩ (⁨FunctioneleRuimte⁩ → ⁨Object⁩)</title>
+      <path d="M497 1142L497 158" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-3d42c68e-22b0-3dfb-8583-2cd228194e08-triangle-hollow)"/>
+      <path d="M497 1142L497 158" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="7786489a-b2c3-433e-95e7-e57c8c489a8d">
+    <a href="#informatiemodel_imibro_logisch_domein_kern_objecttype_registratieve_ruimte_generalisatie_object">
+      <title>⁨«Generalisatie»⁩ (⁨RegistratieveRuimte⁩ → ⁨Object⁩)</title>
+      <path d="M160 1142L 160,218Q 160,213 165,213L 398,213Q 403,213 403,208L403 158" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-3d42c68e-22b0-3dfb-8583-2cd228194e08-triangle-hollow)"/>
+      <path d="M160 1142L 160,218Q 160,213 165,213L 398,213Q 403,213 403,208L403 158" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="953847e6-140f-4328-b48a-3ea201cd0849">
+    <a href="#informatiemodel_imibro_logisch_domein_gebouwen_objecttype_toegangspunt_relatiesoort_hoort_bij">
+      <title>⁨«Relatiesoort» hoortBij⁩ (⁨Toegangspunt⁩ → ⁨PandOfVerblijfsobject⁩)</title>
+      <desc>⁨Toegangspunt⁩: ⁨0..*⁩; ⁨PandOfVerblijfsobject⁩: ⁨1 «Relatierol doel»⁩</desc>
+      <path d="M652 2085L652 1964" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-3d42c68e-22b0-3dfb-8583-2cd228194e08-triangle-filled)"/>
+      <path d="M652 2085L652 1964" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <path d="M582 1915L582 1810" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-3d42c68e-22b0-3dfb-8583-2cd228194e08-triangle-filled)"/>
+  <g data-md-element="28bcf00f-4728-4b58-8948-cb997831d28e">
+    <a href="#informatiemodel_imibro_logisch_domein_gebouwen_objecttype_verblijfsobject_generalisatie_adresseerbaar_object">
+      <title>⁨«Generalisatie»⁩ (⁨Verblijfsobject⁩ → ⁨AdresseerbaarObject⁩)</title>
+      <path d="M483 1688L 483,1668Q 483,1663 478,1663L 473,1663Q 468,1663 468,1658L 468,1608Q 468,1603 463,1603L 165,1603Q 160,1603 160,1598L160 1519" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-3d42c68e-22b0-3dfb-8583-2cd228194e08-triangle-hollow)"/>
+      <path d="M483 1688L 483,1668Q 483,1663 478,1663L 473,1663Q 468,1663 468,1658L 468,1608Q 468,1603 463,1603L 165,1603Q 160,1603 160,1598L160 1519" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="46c950cb-668b-4ddf-b340-055f054d32c7">
+    <a href="#informatiemodel_imibro_logisch_domein_gebouwen_objecttype_verblijfsobject_relatiesoort_overlapt_met">
+      <title>⁨«Relatiesoort» /overlaptMet⁩ (⁨Verblijfsobject⁩ → ⁨Functiezone⁩)</title>
+      <desc>⁨Verblijfsobject⁩: ⁨0..*⁩; ⁨Functiezone⁩: ⁨1..* «Relatierol doel»⁩</desc>
+      <path d="M568 1688L568 1557" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-3d42c68e-22b0-3dfb-8583-2cd228194e08-triangle-filled)"/>
+      <path d="M568 1688L568 1557" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="50b06144-b752-4354-a2bb-8a41189a7982">
+    <a href="#informatiemodel_imibro_logisch_domein_gebouwen_objecttype_verblijfsobject_relatiesoort_omvat">
+      <title>⁨«Relatiesoort» /omvat⁩ (⁨Verblijfsobject⁩ → ⁨Gebruikzone⁩)</title>
+      <desc>⁨Verblijfsobject⁩: ⁨0..1⁩; ⁨Gebruikzone⁩: ⁨1..* «Relatierol doel»⁩</desc>
+      <path d="M681 1688L 681,1666Q 681,1661 686,1661L 893,1661Q 898,1661 898,1656L898 1567" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-3d42c68e-22b0-3dfb-8583-2cd228194e08-triangle-filled)"/>
+      <path d="M681 1688L 681,1666Q 681,1661 686,1661L 893,1661Q 898,1661 898,1656L898 1567" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="76806bc6-a152-4d64-ab42-9ede4d6d91cd">
+    <a href="#informatiemodel_imibro_logisch_domein_registratieve_ruimten_objecttype_adresseerbaar_object_generalisatie_registratieve_ruimte">
+      <title>⁨«Generalisatie»⁩ (⁨AdresseerbaarObject⁩ → ⁨RegistratieveRuimte⁩)</title>
+      <path d="M160 1454L160 1260" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-3d42c68e-22b0-3dfb-8583-2cd228194e08-triangle-hollow)"/>
+      <path d="M160 1454L160 1260" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="e4d34883-5b8f-462c-90f2-f824c69ff25b">
+    <a href="#informatiemodel_imibro_logisch_domein_gebouwen_objecttype_functiezone_generalisatie_functionele_ruimte">
+      <title>⁨«Generalisatie»⁩ (⁨Functiezone⁩ → ⁨FunctioneleRuimte⁩)</title>
+      <path d="M497 1415L497 1260" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-3d42c68e-22b0-3dfb-8583-2cd228194e08-triangle-hollow)"/>
+      <path d="M497 1415L497 1260" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="c33768fa-6847-4baa-8541-0bfcae95e7e6">
+    <a href="#informatiemodel_imibro_logisch_domein_gebouwen_objecttype_functiezone_relatiesoort_ligt_in">
+      <title>⁨«Relatiesoort» ligtIn⁩ (⁨Functiezone⁩ → ⁨Bouwlaag⁩)</title>
+      <desc>⁨Functiezone⁩: ⁨1..*⁩; ⁨Bouwlaag⁩: ⁨1 «Relatierol doel»⁩</desc>
+      <path d="M638 1415L 638,1307Q 638,1302 643,1302L 767,1302Q 772,1302 772,1297L772 1262" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-3d42c68e-22b0-3dfb-8583-2cd228194e08-triangle-filled)"/>
+      <path d="M638 1415L 638,1307Q 638,1302 643,1302L 767,1302Q 772,1302 772,1297L772 1262" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="f20d286d-8e77-4b01-a190-d2077c23b74b">
+    <a href="#informatiemodel_imibro_logisch_domein_gebouwen_objecttype_gebruikzone_generalisatie_functionele_ruimte">
+      <title>⁨«Generalisatie»⁩ (⁨Gebruikzone⁩ → ⁨FunctioneleRuimte⁩)</title>
+      <path d="M827 1405L 827,1317Q 827,1312 822,1312L 595,1312Q 590,1312 590,1307L590 1260" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-3d42c68e-22b0-3dfb-8583-2cd228194e08-triangle-hollow)"/>
+      <path d="M827 1405L 827,1317Q 827,1312 822,1312L 595,1312Q 590,1312 590,1307L590 1260" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="ba63241e-3de9-4f00-bc6e-9f67e2c86c93">
+    <a href="#informatiemodel_imibro_logisch_domein_gebouwen_objecttype_gebruikzone_relatiesoort_ligt_in">
+      <title>⁨«Relatiesoort» ligtIn⁩ (⁨Gebruikzone⁩ → ⁨Bouwlaag⁩)</title>
+      <desc>⁨Gebruikzone⁩: ⁨1..*⁩; ⁨Bouwlaag⁩: ⁨1 «Relatierol doel»⁩</desc>
+      <path d="M968 1405L968 1262" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-3d42c68e-22b0-3dfb-8583-2cd228194e08-triangle-filled)"/>
+      <path d="M968 1405L968 1262" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="ddfd442e-43ee-4b52-8ede-d5b71e38d6de">
+    <a href="#informatiemodel_imibro_logisch_domein_gebouwen_objecttype_bouwlaag_relatiesoort_ligt_in">
+      <title>⁨«Relatiesoort» ligtIn⁩ (⁨Bouwlaag⁩ → ⁨Pand⁩)</title>
+      <desc>⁨Bouwlaag⁩: ⁨1..*⁩; ⁨Pand⁩: ⁨1 «Relatierol doel»⁩</desc>
+      <path d="M951 1140L951 996" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-3d42c68e-22b0-3dfb-8583-2cd228194e08-triangle-filled)"/>
+      <path d="M951 1140L951 996" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="8cb8271c-47ff-4800-828a-68fd9335981b">
+    <a href="#informatiemodel_imibro_logisch_domein_gebouwen_objecttype_panddeel_relatiesoort_is_onderdeel_van">
+      <title>⁨«Relatiesoort» isOnderdeelVan⁩ (⁨Panddeel⁩ → ⁨Pand⁩)</title>
+      <desc>⁨Panddeel⁩: ⁨1..*⁩; ⁨Pand⁩: ⁨1 «Relatierol doel»⁩</desc>
+      <path d="M1205 1130L1205 996" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-3d42c68e-22b0-3dfb-8583-2cd228194e08-triangle-filled)"/>
+      <path d="M1205 1130L1205 996" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="138b9d80-cc30-4727-b752-c37549b7d7f1">
+    <a href="#informatiemodel_imibro_logisch_domein_gebouwen_objecttype_pand_generalisatie_constructie">
+      <title>⁨«Generalisatie»⁩ (⁨Pand⁩ → ⁨Constructie⁩)</title>
+      <path d="M1073 774L1073 657" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-3d42c68e-22b0-3dfb-8583-2cd228194e08-triangle-hollow)"/>
+      <path d="M1073 774L1073 657" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="0a95d022-da08-4a1f-b02a-5c9a80fd7ef0">
+    <a href="#informatiemodel_imibro_logisch_domein_kern_objecttype_constructie_generalisatie_reeel_object">
+      <title>⁨«Generalisatie»⁩ (⁨Constructie⁩ → ⁨ReeelObject⁩)</title>
+      <g>
+        <rect x="1031.25" y="431" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="1033.25" y="444" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="59900758-7489-463a-9469-38bd9281b253">
+    <a href="#informatiemodel_imibro_logisch_domein_kern_objecttype_reeel_object_generalisatie_object">
+      <title>⁨«Generalisatie»⁩ (⁨ReeelObject⁩ → ⁨Object⁩)</title>
+      <g>
+        <rect x="1031.25" y="208" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="1033.25" y="221" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="b06f6e7b-50b5-43a9-8f69-55804a27cd4d">
+    <a href="#informatiemodel_imibro_logisch_domein_gebouwen_objecttype_bouwlaag_generalisatie_constructie">
+      <title>⁨«Generalisatie»⁩ (⁨Bouwlaag⁩ → ⁨Constructie⁩)</title>
+      <g>
+        <rect x="758" y="870" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="760" y="883" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="af169a15-e754-42b7-b555-8127f9cbcc26">
+    <a href="#informatiemodel_imibro_logisch_domein_gebouwen_objecttype_panddeel_generalisatie_constructie">
+      <title>⁨«Generalisatie»⁩ (⁨Panddeel⁩ → ⁨Constructie⁩)</title>
+      <g>
+        <rect x="1339" y="870" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="1341" y="883" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="c98e70d9-4f36-42c0-a357-a9dc2f1a150d">
+    <a href="#informatiemodel_imibro_logisch_domein_gebouwen_objecttype_toegangspunt_generalisatie_functionele_ruimte">
+      <title>⁨«Generalisatie»⁩ (⁨Toegangspunt⁩ → ⁨FunctioneleRuimte⁩)</title>
+      <g>
+        <rect x="308.5" y="1734" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="310.5" y="1747" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g>
+    <rect x="1089.25" y="1471" width="48.19" height="20.19" fill="#ffffff"/>
+    <text x="1091.25" y="1484" font-size="10.8" fill="#000000" textLength="44.19" lengthAdjust="spacingAndGlyphs">«Keuze»</text>
+  </g>
+  <g data-md-element="2b348825-8563-4450-a73f-87246573f00b">
+    <a href="#informatiemodel_imibro_logisch_domein_kern_objecttype_functionele_ruimte_generalisatie_object">
+      <title>⁨«Generalisatie»⁩ (⁨FunctioneleRuimte⁩ → ⁨Object⁩)</title>
+      <g>
+        <rect x="455.25" y="562.5" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="457.25" y="575.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="7786489a-b2c3-433e-95e7-e57c8c489a8d">
+    <a href="#informatiemodel_imibro_logisch_domein_kern_objecttype_registratieve_ruimte_generalisatie_object">
+      <title>⁨«Generalisatie»⁩ (⁨RegistratieveRuimte⁩ → ⁨Object⁩)</title>
+      <g>
+        <rect x="118.5" y="562.5" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="120.5" y="575.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="953847e6-140f-4328-b48a-3ea201cd0849">
+    <a href="#informatiemodel_imibro_logisch_domein_gebouwen_objecttype_toegangspunt_relatiesoort_hoort_bij">
+      <title>⁨«Relatiesoort» hoortBij⁩ (⁨Toegangspunt⁩ → ⁨PandOfVerblijfsobject⁩)</title>
+      <g>
+        <rect x="613.75" y="2001.5" width="77.2" height="36.38" fill="#ffffff"/>
+        <text x="615.75" y="2014.5" font-size="10.8" fill="#000000" textLength="73.2" lengthAdjust="spacingAndGlyphs">«Relatiesoort»</text>
+        <text x="632.64" y="2030.69" font-size="10.8" fill="#000000" textLength="39.41" lengthAdjust="spacingAndGlyphs">hoortBij</text>
+      </g>
+      <g>
+        <text x="662.25" y="1976" font-size="10.8" fill="#000000" textLength="84.8" lengthAdjust="spacingAndGlyphs">«Relatierol doel»</text>
+      </g>
+      <g>
+        <text x="662.25" y="2079" font-size="10.8" fill="#000000" textLength="18.17" lengthAdjust="spacingAndGlyphs">0..*</text>
+      </g>
+      <g>
+        <text x="638.25" y="1976" font-size="10.8" fill="#000000" textLength="4.41" lengthAdjust="spacingAndGlyphs">1</text>
+      </g>
+    </a>
+  </g>
+  <g>
+    <rect x="557.5" y="1847.5" width="48.19" height="20.19" fill="#ffffff"/>
+    <text x="559.5" y="1860.5" font-size="10.8" fill="#000000" textLength="44.19" lengthAdjust="spacingAndGlyphs">«Keuze»</text>
+  </g>
+  <g data-md-element="28bcf00f-4728-4b58-8948-cb997831d28e">
+    <a href="#informatiemodel_imibro_logisch_domein_gebouwen_objecttype_verblijfsobject_generalisatie_adresseerbaar_object">
+      <title>⁨«Generalisatie»⁩ (⁨Verblijfsobject⁩ → ⁨AdresseerbaarObject⁩)</title>
+      <g>
+        <rect x="426" y="1612.5" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="428" y="1625.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="46c950cb-668b-4ddf-b340-055f054d32c7">
+    <a href="#informatiemodel_imibro_logisch_domein_gebouwen_objecttype_verblijfsobject_relatiesoort_overlapt_met">
+      <title>⁨«Relatiesoort» /overlaptMet⁩ (⁨Verblijfsobject⁩ → ⁨Functiezone⁩)</title>
+      <g>
+        <rect x="529" y="1604.5" width="77.2" height="36.38" fill="#ffffff"/>
+        <text x="531" y="1617.5" font-size="10.8" fill="#000000" textLength="73.2" lengthAdjust="spacingAndGlyphs">«Relatiesoort»</text>
+        <text x="535.13" y="1633.69" font-size="10.8" fill="#000000" textLength="64.95" lengthAdjust="spacingAndGlyphs">/overlaptMet</text>
+      </g>
+      <g>
+        <text x="577.5" y="1569" font-size="10.8" fill="#000000" textLength="84.8" lengthAdjust="spacingAndGlyphs">«Relatierol doel»</text>
+      </g>
+      <g>
+        <text x="577.5" y="1682" font-size="10.8" fill="#000000" textLength="18.17" lengthAdjust="spacingAndGlyphs">0..*</text>
+      </g>
+      <g>
+        <text x="541.5" y="1569" font-size="10.8" fill="#000000" textLength="16.03" lengthAdjust="spacingAndGlyphs">1..*</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="50b06144-b752-4354-a2bb-8a41189a7982">
+    <a href="#informatiemodel_imibro_logisch_domein_gebouwen_objecttype_verblijfsobject_relatiesoort_omvat">
+      <title>⁨«Relatiesoort» /omvat⁩ (⁨Verblijfsobject⁩ → ⁨Gebruikzone⁩)</title>
+      <g>
+        <rect x="859" y="1604.5" width="77.2" height="36.38" fill="#ffffff"/>
+        <text x="861" y="1617.5" font-size="10.8" fill="#000000" textLength="73.2" lengthAdjust="spacingAndGlyphs">«Relatiesoort»</text>
+        <text x="879.95" y="1633.69" font-size="10.8" fill="#000000" textLength="35.28" lengthAdjust="spacingAndGlyphs">/omvat</text>
+      </g>
+      <g>
+        <text x="907.5" y="1579" font-size="10.8" fill="#000000" textLength="84.8" lengthAdjust="spacingAndGlyphs">«Relatierol doel»</text>
+      </g>
+      <g>
+        <text x="690.5" y="1682" font-size="10.8" fill="#000000" textLength="16.22" lengthAdjust="spacingAndGlyphs">0..1</text>
+      </g>
+      <g>
+        <text x="871.5" y="1579" font-size="10.8" fill="#000000" textLength="16.03" lengthAdjust="spacingAndGlyphs">1..*</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="76806bc6-a152-4d64-ab42-9ede4d6d91cd">
+    <a href="#informatiemodel_imibro_logisch_domein_registratieve_ruimten_objecttype_adresseerbaar_object_generalisatie_registratieve_ruimte">
+      <title>⁨«Generalisatie»⁩ (⁨AdresseerbaarObject⁩ → ⁨RegistratieveRuimte⁩)</title>
+      <g>
+        <rect x="118.5" y="1329.5" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="120.5" y="1342.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="e4d34883-5b8f-462c-90f2-f824c69ff25b">
+    <a href="#informatiemodel_imibro_logisch_domein_gebouwen_objecttype_functiezone_generalisatie_functionele_ruimte">
+      <title>⁨«Generalisatie»⁩ (⁨Functiezone⁩ → ⁨FunctioneleRuimte⁩)</title>
+      <g>
+        <rect x="455.25" y="1329.5" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="457.25" y="1342.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="c33768fa-6847-4baa-8541-0bfcae95e7e6">
+    <a href="#informatiemodel_imibro_logisch_domein_gebouwen_objecttype_functiezone_relatiesoort_ligt_in">
+      <title>⁨«Relatiesoort» ligtIn⁩ (⁨Functiezone⁩ → ⁨Bouwlaag⁩)</title>
+      <g>
+        <rect x="599.75" y="1321.5" width="77.2" height="36.38" fill="#ffffff"/>
+        <text x="601.75" y="1334.5" font-size="10.8" fill="#000000" textLength="73.2" lengthAdjust="spacingAndGlyphs">«Relatiesoort»</text>
+        <text x="626.02" y="1350.69" font-size="10.8" fill="#000000" textLength="24.67" lengthAdjust="spacingAndGlyphs">ligtIn</text>
+      </g>
+      <g>
+        <text x="782.25" y="1273.5" font-size="10.8" fill="#000000" textLength="84.8" lengthAdjust="spacingAndGlyphs">«Relatierol doel»</text>
+      </g>
+      <g>
+        <text x="648.25" y="1409" font-size="10.8" fill="#000000" textLength="16.03" lengthAdjust="spacingAndGlyphs">1..*</text>
+      </g>
+      <g>
+        <text x="758.25" y="1273.5" font-size="10.8" fill="#000000" textLength="4.41" lengthAdjust="spacingAndGlyphs">1</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="f20d286d-8e77-4b01-a190-d2077c23b74b">
+    <a href="#informatiemodel_imibro_logisch_domein_gebouwen_objecttype_gebruikzone_generalisatie_functionele_ruimte">
+      <title>⁨«Generalisatie»⁩ (⁨Gebruikzone⁩ → ⁨FunctioneleRuimte⁩)</title>
+      <g>
+        <rect x="785.25" y="1329.5" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="787.25" y="1342.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="ba63241e-3de9-4f00-bc6e-9f67e2c86c93">
+    <a href="#informatiemodel_imibro_logisch_domein_gebouwen_objecttype_gebruikzone_relatiesoort_ligt_in">
+      <title>⁨«Relatiesoort» ligtIn⁩ (⁨Gebruikzone⁩ → ⁨Bouwlaag⁩)</title>
+      <g>
+        <rect x="929.75" y="1321.5" width="77.2" height="36.38" fill="#ffffff"/>
+        <text x="931.75" y="1334.5" font-size="10.8" fill="#000000" textLength="73.2" lengthAdjust="spacingAndGlyphs">«Relatiesoort»</text>
+        <text x="956.02" y="1350.69" font-size="10.8" fill="#000000" textLength="24.67" lengthAdjust="spacingAndGlyphs">ligtIn</text>
+      </g>
+      <g>
+        <text x="978.25" y="1273.5" font-size="10.8" fill="#000000" textLength="84.8" lengthAdjust="spacingAndGlyphs">«Relatierol doel»</text>
+      </g>
+      <g>
+        <text x="978.25" y="1399" font-size="10.8" fill="#000000" textLength="16.03" lengthAdjust="spacingAndGlyphs">1..*</text>
+      </g>
+      <g>
+        <text x="954.25" y="1273.5" font-size="10.8" fill="#000000" textLength="4.41" lengthAdjust="spacingAndGlyphs">1</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="ddfd442e-43ee-4b52-8ede-d5b71e38d6de">
+    <a href="#informatiemodel_imibro_logisch_domein_gebouwen_objecttype_bouwlaag_relatiesoort_ligt_in">
+      <title>⁨«Relatiesoort» ligtIn⁩ (⁨Bouwlaag⁩ → ⁨Pand⁩)</title>
+      <g>
+        <rect x="912.13" y="1049.75" width="77.2" height="36.38" fill="#ffffff"/>
+        <text x="914.13" y="1062.75" font-size="10.8" fill="#000000" textLength="73.2" lengthAdjust="spacingAndGlyphs">«Relatiesoort»</text>
+        <text x="938.39" y="1078.94" font-size="10.8" fill="#000000" textLength="24.67" lengthAdjust="spacingAndGlyphs">ligtIn</text>
+      </g>
+      <g>
+        <text x="960.63" y="1008" font-size="10.8" fill="#000000" textLength="84.8" lengthAdjust="spacingAndGlyphs">«Relatierol doel»</text>
+      </g>
+      <g>
+        <text x="960.63" y="1133.5" font-size="10.8" fill="#000000" textLength="16.03" lengthAdjust="spacingAndGlyphs">1..*</text>
+      </g>
+      <g>
+        <text x="936.63" y="1008" font-size="10.8" fill="#000000" textLength="4.41" lengthAdjust="spacingAndGlyphs">1</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="8cb8271c-47ff-4800-828a-68fd9335981b">
+    <a href="#informatiemodel_imibro_logisch_domein_gebouwen_objecttype_panddeel_relatiesoort_is_onderdeel_van">
+      <title>⁨«Relatiesoort» isOnderdeelVan⁩ (⁨Panddeel⁩ → ⁨Pand⁩)</title>
+      <g>
+        <rect x="1162.25" y="1044.75" width="84.91" height="36.38" fill="#ffffff"/>
+        <text x="1168.09" y="1057.75" font-size="10.8" fill="#000000" textLength="73.2" lengthAdjust="spacingAndGlyphs">«Relatiesoort»</text>
+        <text x="1164.25" y="1073.94" font-size="10.8" fill="#000000" textLength="80.91" lengthAdjust="spacingAndGlyphs">isOnderdeelVan</text>
+      </g>
+      <g>
+        <text x="1214.75" y="1008" font-size="10.8" fill="#000000" textLength="84.8" lengthAdjust="spacingAndGlyphs">«Relatierol doel»</text>
+      </g>
+      <g>
+        <text x="1214.75" y="1123.5" font-size="10.8" fill="#000000" textLength="16.03" lengthAdjust="spacingAndGlyphs">1..*</text>
+      </g>
+      <g>
+        <text x="1190.75" y="1008" font-size="10.8" fill="#000000" textLength="4.41" lengthAdjust="spacingAndGlyphs">1</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="138b9d80-cc30-4727-b752-c37549b7d7f1">
+    <a href="#informatiemodel_imibro_logisch_domein_gebouwen_objecttype_pand_generalisatie_constructie">
+      <title>⁨«Generalisatie»⁩ (⁨Pand⁩ → ⁨Constructie⁩)</title>
+      <g>
+        <rect x="1031.25" y="706.5" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="1033.25" y="719.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="36387c8c-dd3a-4306-b907-f17e1336dc82">
+    <a href="#informatiemodel_imibro_logisch_domein_kern_objecttype_registratieve_ruimte">
+      <title>RegistratieveRuimte</title>
+      <rect x="20" y="1141.5" width="280" height="118" rx="2" fill="#f5f7fd"/>
+      <rect x="20.5" y="1142" width="279" height="117" rx="1.5" fill="none" stroke="#66718b" stroke-width="1"/>
+      <rect x="21" y="1142.5" width="278" height="63.5" fill="#66718b"/>
+      <line x1="21" y1="1205.5" x2="299" y2="1205.5" stroke="#66718b" stroke-width="1"/>
+      <text x="123.05" y="1158.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="74.19" y="1179.5" font-size="18" font-weight="500" font-style="italic" fill="#ffffff" textLength="171.61" lengthAdjust="spacingAndGlyphs">RegistratieveRuimte</text>
+      <text x="128.34" y="1197" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="63.31" lengthAdjust="spacingAndGlyphs">(from Kern)</text>
+      <text x="29" y="1226" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+    </a>
+    <g data-md-element="2ffa7596-63c7-45c8-a1a7-6c854db3fc96">
+      <a href="#informatiemodel_imibro_logisch_domein_kern_objecttype_registratieve_ruimte_attribuutsoort_status">
+        <title>status</title>
+        <text x="29" y="1245" font-size="14" font-weight="600" fill="#000000" textLength="41.95" lengthAdjust="spacingAndGlyphs">status</text>
+        <text x="70.95" y="1245" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="79.42" y="1245" font-size="14" fill="#000000" textLength="172.95" lengthAdjust="spacingAndGlyphs">StatusRegistratieveRuimte</text>
+      </a>
+    </g>
+  </g>
+  <g data-md-element="0915d8a2-bf95-42af-9647-f24eb72e3b06">
+    <a href="#informatiemodel_imibro_logisch_domein_registratieve_ruimten_objecttype_adresseerbaar_object">
+      <title>AdresseerbaarObject</title>
+      <rect x="20" y="1453.5" width="280" height="65" rx="2" fill="#f5f7fd"/>
+      <rect x="20.5" y="1454" width="279" height="64" rx="1.5" fill="none" stroke="#66718b" stroke-width="1"/>
+      <rect x="21" y="1454.5" width="278" height="62.5" fill="#66718b"/>
+      <text x="123.05" y="1470.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="68" y="1491.5" font-size="18" font-weight="500" font-style="italic" fill="#ffffff" textLength="183.98" lengthAdjust="spacingAndGlyphs">AdresseerbaarObject</text>
+      <text x="82.64" y="1509" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="154.7" lengthAdjust="spacingAndGlyphs">(from Registratieve ruimten)</text>
+    </a>
+  </g>
+  <g data-md-element="c64c90f1-8b20-4372-a43f-7b879e532026">
+    <a href="#informatiemodel_imibro_logisch_domein_kern_objecttype_functionele_ruimte">
+      <title>FunctioneleRuimte</title>
+      <rect x="356.75" y="1141.5" width="280" height="118" rx="2" fill="#f5f7fd"/>
+      <rect x="357.25" y="1142" width="279" height="117" rx="1.5" fill="none" stroke="#66718b" stroke-width="1"/>
+      <rect x="357.75" y="1142.5" width="278" height="63.5" fill="#66718b"/>
+      <line x1="357.75" y1="1205.5" x2="635.75" y2="1205.5" stroke="#66718b" stroke-width="1"/>
+      <text x="459.8" y="1158.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="416.92" y="1179.5" font-size="18" font-weight="500" font-style="italic" fill="#ffffff" textLength="159.64" lengthAdjust="spacingAndGlyphs">FunctioneleRuimte</text>
+      <text x="465.09" y="1197" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="63.31" lengthAdjust="spacingAndGlyphs">(from Kern)</text>
+      <text x="365.75" y="1226" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+    </a>
+    <g data-md-element="997f863a-84fb-459a-881d-2bfa00a1940f">
+      <a href="#informatiemodel_imibro_logisch_domein_kern_objecttype_functionele_ruimte_attribuutsoort_status">
+        <title>status</title>
+        <text x="365.75" y="1245" font-size="14" font-weight="600" fill="#000000" textLength="41.95" lengthAdjust="spacingAndGlyphs">status</text>
+        <text x="407.7" y="1245" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="416.17" y="1245" font-size="14" fill="#000000" textLength="163.98" lengthAdjust="spacingAndGlyphs">StatusFunctioneleRuimte</text>
+      </a>
+    </g>
+  </g>
+  <g data-md-element="9690c259-daa2-4bb4-ae7d-c344a09aac90">
+    <a href="#informatiemodel_imibro_logisch_domein_kern_objecttype_object">
+      <title>Object</title>
+      <rect x="356.75" y="20" width="280" height="138" rx="2" fill="#f5f7fd"/>
+      <rect x="357.25" y="20.5" width="279" height="137" rx="1.5" fill="none" stroke="#66718b" stroke-width="1"/>
+      <rect x="357.75" y="21" width="278" height="63.5" fill="#66718b"/>
+      <line x1="357.75" y1="84" x2="635.75" y2="84" stroke="#66718b" stroke-width="1"/>
+      <text x="459.8" y="37" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="468.47" y="58" font-size="18" font-weight="500" font-style="italic" fill="#ffffff" textLength="56.56" lengthAdjust="spacingAndGlyphs">Object</text>
+      <text x="465.09" y="75.5" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="63.31" lengthAdjust="spacingAndGlyphs">(from Kern)</text>
+      <text x="365.75" y="104.5" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+    </a>
+    <g data-md-element="639c91eb-eb30-4ced-81fe-91f174def78a">
+      <a href="#informatiemodel_imibro_logisch_domein_kern_objecttype_object_attribuutsoort_identificatie">
+        <title>identificatie</title>
+        <text x="365.75" y="123.5" font-size="14" font-weight="600" fill="#000000" textLength="80.27" lengthAdjust="spacingAndGlyphs">identificatie</text>
+        <text x="446.02" y="123.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="454.48" y="123.5" font-size="14" fill="#000000" textLength="104.59" lengthAdjust="spacingAndGlyphs">CharacterString</text>
+        <text x="563.08" y="123.5" font-size="14" fill="#000000" textLength="23.91" lengthAdjust="spacingAndGlyphs">{id}</text>
+      </a>
+    </g>
+    <g data-md-element="7b71faa2-b4c5-4d6d-856b-ef89e452d77e">
+      <a href="#informatiemodel_imibro_logisch_domein_kern_objecttype_object_attribuutsoort_domein">
+        <title>domein</title>
+        <text x="365.75" y="143.5" font-size="14" font-weight="600" fill="#000000" textLength="50.38" lengthAdjust="spacingAndGlyphs">domein</text>
+        <text x="416.13" y="143.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="424.59" y="143.5" font-size="14" fill="#000000" textLength="104.59" lengthAdjust="spacingAndGlyphs">CharacterString</text>
+        <text x="533.19" y="143.5" font-size="14" fill="#000000" textLength="23.91" lengthAdjust="spacingAndGlyphs">{id}</text>
+      </a>
+    </g>
+  </g>
+  <g data-md-element="032d8967-294d-413e-8273-497f0e4c1adc">
+    <a href="#informatiemodel_imibro_logisch_domein_kern_objecttype_reeel_object">
+      <title>ReeelObject</title>
+      <rect x="932.75" y="275.5" width="280" height="118" rx="2" fill="#f5f7fd"/>
+      <rect x="933.25" y="276" width="279" height="117" rx="1.5" fill="none" stroke="#66718b" stroke-width="1"/>
+      <rect x="933.75" y="276.5" width="278" height="63.5" fill="#66718b"/>
+      <line x1="933.75" y1="339.5" x2="1211.75" y2="339.5" stroke="#66718b" stroke-width="1"/>
+      <text x="1035.8" y="292.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="1020.63" y="313.5" font-size="18" font-weight="500" font-style="italic" fill="#ffffff" textLength="104.23" lengthAdjust="spacingAndGlyphs">ReeelObject</text>
+      <text x="1041.09" y="331" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="63.31" lengthAdjust="spacingAndGlyphs">(from Kern)</text>
+      <text x="941.75" y="360" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+    </a>
+    <g data-md-element="be3cda88-295a-4a30-91a4-2e12607d631b">
+      <a href="#informatiemodel_imibro_logisch_domein_kern_objecttype_reeel_object_attribuutsoort_status">
+        <title>status</title>
+        <text x="941.75" y="379" font-size="14" font-weight="600" fill="#000000" textLength="41.95" lengthAdjust="spacingAndGlyphs">status</text>
+        <text x="983.7" y="379" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="992.17" y="379" font-size="14" fill="#000000" textLength="121.84" lengthAdjust="spacingAndGlyphs">StatusReeelObject</text>
+      </a>
+    </g>
+  </g>
+  <g data-md-element="9df7f79a-5d4a-4913-a895-48c9c2b46a76">
+    <a href="#informatiemodel_imibro_logisch_domein_kern_objecttype_constructie">
+      <title>Constructie</title>
+      <rect x="932.75" y="498.5" width="280" height="158" rx="2" fill="#f5f7fd"/>
+      <rect x="933.25" y="499" width="279" height="157" rx="1.5" fill="none" stroke="#66718b" stroke-width="1"/>
+      <rect x="933.75" y="499.5" width="278" height="63.5" fill="#66718b"/>
+      <line x1="933.75" y1="562.5" x2="1211.75" y2="562.5" stroke="#66718b" stroke-width="1"/>
+      <text x="1035.8" y="515.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="1022.67" y="536.5" font-size="18" font-weight="500" font-style="italic" fill="#ffffff" textLength="100.14" lengthAdjust="spacingAndGlyphs">Constructie</text>
+      <text x="1041.09" y="554" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="63.31" lengthAdjust="spacingAndGlyphs">(from Kern)</text>
+      <text x="941.75" y="583" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+    </a>
+    <g data-md-element="cb14290a-a510-4064-895d-3e130b5be6de">
+      <a href="#informatiemodel_imibro_logisch_domein_kern_objecttype_constructie_attribuutsoort_lod_1solid">
+        <title>lod1Solid</title>
+        <text x="941.75" y="602" font-size="14" font-weight="600" fill="#000000" textLength="60.55" lengthAdjust="spacingAndGlyphs">lod1Solid</text>
+        <text x="1002.3" y="602" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="1010.77" y="602" font-size="14" fill="#000000" textLength="62.22" lengthAdjust="spacingAndGlyphs">GM_Solid</text>
+        <text x="1076.98" y="602" font-size="14" fill="#000000" textLength="31.25" lengthAdjust="spacingAndGlyphs">[0..1]</text>
+      </a>
+    </g>
+    <g data-md-element="fa8802fc-7a4d-472f-8674-cb0ca28b4ed7">
+      <a href="#informatiemodel_imibro_logisch_domein_kern_objecttype_constructie_attribuutsoort_lod_2solid">
+        <title>lod2Solid</title>
+        <text x="941.75" y="622" font-size="14" font-weight="600" fill="#000000" textLength="63.34" lengthAdjust="spacingAndGlyphs">lod2Solid</text>
+        <text x="1005.09" y="622" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="1013.56" y="622" font-size="14" fill="#000000" textLength="62.22" lengthAdjust="spacingAndGlyphs">GM_Solid</text>
+        <text x="1079.78" y="622" font-size="14" fill="#000000" textLength="31.25" lengthAdjust="spacingAndGlyphs">[0..1]</text>
+      </a>
+    </g>
+    <g data-md-element="67220a8b-6f08-46bd-8b4f-20ca29a4c603">
+      <a href="#informatiemodel_imibro_logisch_domein_kern_objecttype_constructie_attribuutsoort_lod_3solid">
+        <title>lod3Solid</title>
+        <text x="941.75" y="642" font-size="14" font-weight="600" fill="#000000" textLength="63.53" lengthAdjust="spacingAndGlyphs">lod3Solid</text>
+        <text x="1005.28" y="642" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="1013.75" y="642" font-size="14" fill="#000000" textLength="62.22" lengthAdjust="spacingAndGlyphs">GM_Solid</text>
+        <text x="1079.97" y="642" font-size="14" fill="#000000" textLength="31.25" lengthAdjust="spacingAndGlyphs">[0..1]</text>
+      </a>
+    </g>
+  </g>
+  <g data-md-element="9b68f496-0632-4fb6-be2b-2b350b6b1e56">
+    <a href="#informatiemodel_imibro_logisch_domein_gebouwen_keuze_relatiedoel__pand_of_verblijfsobject">
+      <title>PandOfVerblijfsobject</title>
+      <rect x="512.25" y="1915" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="512.75" y="1915.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="513.25" y="1916" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="628.53" y="1932" font-size="12" font-weight="300" fill="#ffffff" textLength="47.44" lengthAdjust="spacingAndGlyphs">«Keuze»</text>
+      <text x="558.05" y="1953" font-size="18" font-weight="500" fill="#ffffff" textLength="188.39" lengthAdjust="spacingAndGlyphs">PandOfVerblijfsobject</text>
+    </a>
+  </g>
+  <g data-md-element="07a37f90-bc6f-4d8a-ba4b-c14850fbe1c5">
+    <a href="#informatiemodel_imibro_logisch_domein_gebouwen_objecttype_verblijfsobject">
+      <title>Verblijfsobject</title>
+      <rect x="441.5" y="1688" width="280" height="122" rx="2" fill="#f5f7fd"/>
+      <rect x="442" y="1688.5" width="279" height="121" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="442.5" y="1689" width="278" height="47.5" fill="#4f73cc"/>
+      <line x1="442.5" y1="1736" x2="720.5" y2="1736" stroke="#4f73cc" stroke-width="1"/>
+      <text x="544.55" y="1705" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="519.44" y="1726" font-size="18" font-weight="500" fill="#ffffff" textLength="124.11" lengthAdjust="spacingAndGlyphs">Verblijfsobject</text>
+      <text x="450.5" y="1756.5" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+    </a>
+    <g data-md-element="4506fd1f-908b-4b6e-9bcb-3376df998a54">
+      <a href="#informatiemodel_imibro_logisch_domein_gebouwen_objecttype_verblijfsobject_attribuutsoort_geometrie">
+        <title>/geometrie</title>
+        <text x="450.5" y="1775.5" font-size="14" font-weight="600" fill="#000000" textLength="74.28" lengthAdjust="spacingAndGlyphs">/geometrie</text>
+        <text x="524.78" y="1775.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="533.25" y="1775.5" font-size="14" fill="#000000" textLength="74.56" lengthAdjust="spacingAndGlyphs">PuntOfVlak</text>
+      </a>
+    </g>
+    <g data-md-element="0d91c42c-b81b-42b5-a8db-9d1ba02c2541">
+      <a href="#informatiemodel_imibro_logisch_domein_gebouwen_objecttype_verblijfsobject_attribuutsoort_gebruiksoppervlakte">
+        <title>/gebruiksoppervlakte</title>
+        <text x="450.5" y="1795.5" font-size="14" font-weight="600" fill="#000000" textLength="145.61" lengthAdjust="spacingAndGlyphs">/gebruiksoppervlakte</text>
+        <text x="596.11" y="1795.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="604.58" y="1795.5" font-size="14" fill="#000000" textLength="46.66" lengthAdjust="spacingAndGlyphs">Integer</text>
+      </a>
+    </g>
+  </g>
+  <g data-md-element="aa32f734-d834-4cd5-98a6-3ca99b0fba45">
+    <a href="#informatiemodel_imibro_logisch_domein_gebouwen_objecttype_toegangspunt">
+      <title>Toegangspunt</title>
+      <rect x="432.5" y="2085" width="292" height="142" rx="2" fill="#f5f7fd"/>
+      <rect x="433" y="2085.5" width="291" height="141" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="433.5" y="2086" width="290" height="47.5" fill="#4f73cc"/>
+      <line x1="433.5" y1="2133" x2="723.5" y2="2133" stroke="#4f73cc" stroke-width="1"/>
+      <text x="541.55" y="2102" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="516.63" y="2123" font-size="18" font-weight="500" fill="#ffffff" textLength="123.75" lengthAdjust="spacingAndGlyphs">Toegangspunt</text>
+      <text x="441.5" y="2153.5" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+    </a>
+    <g data-md-element="86dc4150-4339-4269-bb17-07069b272a0a">
+      <a href="#informatiemodel_imibro_logisch_domein_gebouwen_objecttype_toegangspunt_attribuutsoort_geometrie">
+        <title>geometrie</title>
+        <text x="441.5" y="2172.5" font-size="14" font-weight="600" fill="#000000" textLength="68.98" lengthAdjust="spacingAndGlyphs">geometrie</text>
+        <text x="510.48" y="2172.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="518.95" y="2172.5" font-size="14" fill="#000000" textLength="63.45" lengthAdjust="spacingAndGlyphs">GM_Point</text>
+      </a>
+    </g>
+    <g data-md-element="fa97cd73-31fb-4f10-8e17-0106343b2df8">
+      <a href="#informatiemodel_imibro_logisch_domein_gebouwen_objecttype_toegangspunt_attribuutsoort_toegangssoort">
+        <title>toegangssoort</title>
+        <text x="441.5" y="2192.5" font-size="14" font-weight="600" fill="#000000" textLength="98.92" lengthAdjust="spacingAndGlyphs">toegangssoort</text>
+        <text x="540.42" y="2192.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="548.89" y="2192.5" font-size="14" fill="#000000" textLength="99.45" lengthAdjust="spacingAndGlyphs">Toegangssoort</text>
+      </a>
+    </g>
+    <g data-md-element="2de5bbdf-1d0c-4b02-86ec-5383a6075861">
+      <a href="#informatiemodel_imibro_logisch_domein_gebouwen_objecttype_toegangspunt_attribuutsoort_gebruiksaard">
+        <title>gebruiksaard</title>
+        <text x="441.5" y="2212.5" font-size="14" font-weight="600" fill="#000000" textLength="89.3" lengthAdjust="spacingAndGlyphs">gebruiksaard</text>
+        <text x="530.8" y="2212.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="539.27" y="2212.5" font-size="14" fill="#000000" textLength="176.05" lengthAdjust="spacingAndGlyphs">GebruiksaardToegangpunt</text>
+      </a>
+    </g>
+  </g>
+  <g data-md-element="70f4ace4-4af2-4909-9f09-3340f8a320a2">
+    <a href="#informatiemodel_imibro_logisch_domein_gebouwen_objecttype_panddeel">
+      <title>Panddeel</title>
+      <rect x="1163.25" y="1129.5" width="280" height="142" rx="2" fill="#f5f7fd"/>
+      <rect x="1163.75" y="1130" width="279" height="141" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="1164.25" y="1130.5" width="278" height="47.5" fill="#4f73cc"/>
+      <line x1="1164.25" y1="1177.5" x2="1442.25" y2="1177.5" stroke="#4f73cc" stroke-width="1"/>
+      <text x="1266.3" y="1146.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="1263.02" y="1167.5" font-size="18" font-weight="500" fill="#ffffff" textLength="80.47" lengthAdjust="spacingAndGlyphs">Panddeel</text>
+      <text x="1172.25" y="1198" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+    </a>
+    <g data-md-element="78d115c9-d4ed-401f-8d3e-166cce6287c5">
+      <a href="#informatiemodel_imibro_logisch_domein_gebouwen_objecttype_panddeel_attribuutsoort_geometrie">
+        <title>geometrie</title>
+        <text x="1172.25" y="1217" font-size="14" font-weight="600" fill="#000000" textLength="68.98" lengthAdjust="spacingAndGlyphs">geometrie</text>
+        <text x="1241.23" y="1217" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="1249.7" y="1217" font-size="14" fill="#000000" textLength="81.22" lengthAdjust="spacingAndGlyphs">GM_Surface</text>
+      </a>
+    </g>
+    <g data-md-element="c7d58981-1c91-4800-b4c6-a222876a872e">
+      <a href="#informatiemodel_imibro_logisch_domein_gebouwen_objecttype_panddeel_attribuutsoort_type">
+        <title>type</title>
+        <text x="1172.25" y="1237" font-size="14" font-weight="600" fill="#000000" textLength="30.5" lengthAdjust="spacingAndGlyphs">type</text>
+        <text x="1202.75" y="1237" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="1211.22" y="1237" font-size="14" fill="#000000" textLength="94.7" lengthAdjust="spacingAndGlyphs">TypePanddeel</text>
+      </a>
+    </g>
+    <g data-md-element="2410e91d-842d-42e4-9956-f9d559930c2e">
+      <a href="#informatiemodel_imibro_logisch_domein_gebouwen_objecttype_panddeel_attribuutsoort_oorspronkelijk_bouwjaar">
+        <title>oorspronkelijkBouwjaar</title>
+        <text x="1172.25" y="1257" font-size="14" font-weight="600" fill="#000000" textLength="159.66" lengthAdjust="spacingAndGlyphs">oorspronkelijkBouwjaar</text>
+        <text x="1331.91" y="1257" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="1340.38" y="1257" font-size="14" fill="#000000" textLength="29.86" lengthAdjust="spacingAndGlyphs">Year</text>
+      </a>
+    </g>
+  </g>
+  <g data-md-element="841cfabd-cb7e-47ab-aeed-52bdcfbab19f">
+    <a href="#informatiemodel_imibro_logisch_domein_gebouwen_objecttype_pand">
+      <title>Pand</title>
+      <rect x="932.75" y="774" width="280" height="222" rx="2" fill="#f5f7fd"/>
+      <rect x="933.25" y="774.5" width="279" height="221" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="933.75" y="775" width="278" height="47.5" fill="#4f73cc"/>
+      <line x1="933.75" y1="822" x2="1211.75" y2="822" stroke="#4f73cc" stroke-width="1"/>
+      <text x="1035.8" y="791" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="1050.92" y="812" font-size="18" font-weight="500" fill="#ffffff" textLength="43.66" lengthAdjust="spacingAndGlyphs">Pand</text>
+      <text x="941.75" y="842.5" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+    </a>
+    <g data-md-element="7613ded2-3a32-4d82-af48-12722fbcf838">
+      <a href="#informatiemodel_imibro_logisch_domein_gebouwen_objecttype_pand_attribuutsoort_geometrie">
+        <title>geometrie</title>
+        <text x="941.75" y="861.5" font-size="14" font-weight="600" fill="#000000" textLength="68.98" lengthAdjust="spacingAndGlyphs">geometrie</text>
+        <text x="1010.73" y="861.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="1019.2" y="861.5" font-size="14" fill="#000000" textLength="81.22" lengthAdjust="spacingAndGlyphs">GM_Surface</text>
+      </a>
+    </g>
+    <g data-md-element="4b611cc7-6daa-448e-8f17-82a82344dd5b">
+      <a href="#informatiemodel_imibro_logisch_domein_gebouwen_objecttype_pand_attribuutsoort_type">
+        <title>/type</title>
+        <text x="941.75" y="881.5" font-size="14" font-weight="600" fill="#000000" textLength="35.81" lengthAdjust="spacingAndGlyphs">/type</text>
+        <text x="977.56" y="881.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="986.03" y="881.5" font-size="14" fill="#000000" textLength="66.42" lengthAdjust="spacingAndGlyphs">TypePand</text>
+      </a>
+    </g>
+    <g data-md-element="e894bf58-9865-4938-b935-9284f75992d4">
+      <a href="#informatiemodel_imibro_logisch_domein_gebouwen_objecttype_pand_attribuutsoort_subtype">
+        <title>subtype</title>
+        <text x="941.75" y="901.5" font-size="14" font-weight="600" fill="#000000" textLength="55.5" lengthAdjust="spacingAndGlyphs">subtype</text>
+        <text x="997.25" y="901.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="1005.72" y="901.5" font-size="14" fill="#000000" textLength="88.94" lengthAdjust="spacingAndGlyphs">SubtypePand</text>
+      </a>
+    </g>
+    <g data-md-element="d0536da3-d486-4d97-bffd-f87403a83fa2">
+      <a href="#informatiemodel_imibro_logisch_domein_gebouwen_objecttype_pand_attribuutsoort_aard_pand">
+        <title>aardPand</title>
+        <text x="941.75" y="921.5" font-size="14" font-weight="600" fill="#000000" textLength="64.33" lengthAdjust="spacingAndGlyphs">aardPand</text>
+        <text x="1006.08" y="921.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="1014.55" y="921.5" font-size="14" fill="#000000" textLength="64.78" lengthAdjust="spacingAndGlyphs">AardPand</text>
+      </a>
+    </g>
+    <g data-md-element="feb80ff4-6701-4c46-a347-3099fc7ea237">
+      <a href="#informatiemodel_imibro_logisch_domein_gebouwen_objecttype_pand_attribuutsoort_oorspronkelijk_bouwjaar">
+        <title>oorspronkelijkBouwjaar</title>
+        <text x="941.75" y="941.5" font-size="14" font-weight="600" fill="#000000" textLength="159.66" lengthAdjust="spacingAndGlyphs">oorspronkelijkBouwjaar</text>
+        <text x="1101.41" y="941.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="1109.88" y="941.5" font-size="14" fill="#000000" textLength="29.86" lengthAdjust="spacingAndGlyphs">Year</text>
+      </a>
+    </g>
+    <g data-md-element="b2e8cae0-a7b3-4c47-8042-79e3a7e94941">
+      <a href="#informatiemodel_imibro_logisch_domein_gebouwen_objecttype_pand_attribuutsoort_naam">
+        <title>naam</title>
+        <text x="941.75" y="961.5" font-size="14" font-weight="600" fill="#000000" textLength="37.25" lengthAdjust="spacingAndGlyphs">naam</text>
+        <text x="979" y="961.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="987.47" y="961.5" font-size="14" fill="#000000" textLength="104.59" lengthAdjust="spacingAndGlyphs">CharacterString</text>
+        <text x="1096.06" y="961.5" font-size="14" fill="#000000" textLength="31.25" lengthAdjust="spacingAndGlyphs">[0..1]</text>
+      </a>
+    </g>
+    <g data-md-element="2d16af42-cd07-4a1f-bd05-affcc5171f13">
+      <a href="#informatiemodel_imibro_logisch_domein_gebouwen_objecttype_pand_attribuutsoort_indicatie_open_constructie">
+        <title>indicatieOpenConstructie</title>
+        <text x="941.75" y="981.5" font-size="14" font-weight="600" fill="#000000" textLength="173.41" lengthAdjust="spacingAndGlyphs">indicatieOpenConstructie</text>
+        <text x="1115.16" y="981.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="1123.63" y="981.5" font-size="14" fill="#000000" textLength="53.78" lengthAdjust="spacingAndGlyphs">Boolean</text>
+      </a>
+    </g>
+  </g>
+  <g data-md-element="7ae3dcf6-b477-4ea4-bb5f-412fff2d6636">
+    <a href="#informatiemodel_imibro_logisch_domein_gebouwen_objecttype_gebruikzone">
+      <title>Gebruikzone</title>
+      <rect x="757.5" y="1405" width="280" height="162" rx="2" fill="#f5f7fd"/>
+      <rect x="758" y="1405.5" width="279" height="161" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="758.5" y="1406" width="278" height="47.5" fill="#4f73cc"/>
+      <line x1="758.5" y1="1453" x2="1036.5" y2="1453" stroke="#4f73cc" stroke-width="1"/>
+      <text x="860.55" y="1422" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="842.7" y="1443" font-size="18" font-weight="500" fill="#ffffff" textLength="109.59" lengthAdjust="spacingAndGlyphs">Gebruikzone</text>
+      <text x="766.5" y="1473.5" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+    </a>
+    <g data-md-element="9446d257-6bc8-41ed-b693-400e99f74375">
+      <a href="#informatiemodel_imibro_logisch_domein_gebouwen_objecttype_gebruikzone_attribuutsoort_geometrie">
+        <title>geometrie</title>
+        <text x="766.5" y="1492.5" font-size="14" font-weight="600" fill="#000000" textLength="68.98" lengthAdjust="spacingAndGlyphs">geometrie</text>
+        <text x="835.48" y="1492.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="843.95" y="1492.5" font-size="14" fill="#000000" textLength="114.19" lengthAdjust="spacingAndGlyphs">GM_MultiSurface</text>
+      </a>
+    </g>
+    <g data-md-element="3b36b9bc-7fcf-4597-8a7b-ad7a996f61ac">
+      <a href="#informatiemodel_imibro_logisch_domein_gebouwen_objecttype_gebruikzone_attribuutsoort_type">
+        <title>/type</title>
+        <text x="766.5" y="1512.5" font-size="14" font-weight="600" fill="#000000" textLength="35.81" lengthAdjust="spacingAndGlyphs">/type</text>
+        <text x="802.31" y="1512.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="810.78" y="1512.5" font-size="14" fill="#000000" textLength="116.92" lengthAdjust="spacingAndGlyphs">TypeGebruikzone</text>
+      </a>
+    </g>
+    <g data-md-element="ef573808-906d-4699-947d-462affa962e6">
+      <a href="#informatiemodel_imibro_logisch_domein_gebouwen_objecttype_gebruikzone_attribuutsoort_subtype">
+        <title>subtype</title>
+        <text x="766.5" y="1532.5" font-size="14" font-weight="600" fill="#000000" textLength="55.5" lengthAdjust="spacingAndGlyphs">subtype</text>
+        <text x="822" y="1532.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="830.47" y="1532.5" font-size="14" fill="#000000" textLength="139.45" lengthAdjust="spacingAndGlyphs">SubtypeGebruikzone</text>
+      </a>
+    </g>
+    <g data-md-element="25b58c92-fcb5-402b-a456-07e12b1f6cef">
+      <a href="#informatiemodel_imibro_logisch_domein_gebouwen_objecttype_gebruikzone_attribuutsoort_gebruiksoppervlakte">
+        <title>gebruiksoppervlakte</title>
+        <text x="766.5" y="1552.5" font-size="14" font-weight="600" fill="#000000" textLength="140.3" lengthAdjust="spacingAndGlyphs">gebruiksoppervlakte</text>
+        <text x="906.8" y="1552.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="915.27" y="1552.5" font-size="14" fill="#000000" textLength="46.66" lengthAdjust="spacingAndGlyphs">Integer</text>
+      </a>
+    </g>
+  </g>
+  <g data-md-element="8fda3adf-ebc1-44ab-afbf-4cea386c0f91">
+    <a href="#informatiemodel_imibro_logisch_domein_gebouwen_objecttype_functiezone">
+      <title>Functiezone</title>
+      <rect x="427.5" y="1415" width="280" height="142" rx="2" fill="#f5f7fd"/>
+      <rect x="428" y="1415.5" width="279" height="141" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="428.5" y="1416" width="278" height="47.5" fill="#4f73cc"/>
+      <line x1="428.5" y1="1463" x2="706.5" y2="1463" stroke="#4f73cc" stroke-width="1"/>
+      <text x="530.55" y="1432" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="514.98" y="1453" font-size="18" font-weight="500" fill="#ffffff" textLength="105.03" lengthAdjust="spacingAndGlyphs">Functiezone</text>
+      <text x="436.5" y="1483.5" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+    </a>
+    <g data-md-element="0916fe9f-32c8-4da8-9ab7-51802b1ce672">
+      <a href="#informatiemodel_imibro_logisch_domein_gebouwen_objecttype_functiezone_attribuutsoort_geometrie">
+        <title>geometrie</title>
+        <text x="436.5" y="1502.5" font-size="14" font-weight="600" fill="#000000" textLength="68.98" lengthAdjust="spacingAndGlyphs">geometrie</text>
+        <text x="505.48" y="1502.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="513.95" y="1502.5" font-size="14" fill="#000000" textLength="81.22" lengthAdjust="spacingAndGlyphs">GM_Surface</text>
+      </a>
+    </g>
+    <g data-md-element="102a0d62-bd29-4dc4-8c77-cef9d518c4c6">
+      <a href="#informatiemodel_imibro_logisch_domein_gebouwen_objecttype_functiezone_attribuutsoort_type">
+        <title>type</title>
+        <text x="436.5" y="1522.5" font-size="14" font-weight="600" fill="#000000" textLength="30.5" lengthAdjust="spacingAndGlyphs">type</text>
+        <text x="467" y="1522.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="475.47" y="1522.5" font-size="14" fill="#000000" textLength="113.39" lengthAdjust="spacingAndGlyphs">TypeFunctiezone</text>
+      </a>
+    </g>
+    <g data-md-element="9c110aac-fb27-4e5a-ae7e-27df719e576d">
+      <a href="#informatiemodel_imibro_logisch_domein_gebouwen_objecttype_functiezone_attribuutsoort_bruto_vloeroppervlakte">
+        <title>brutoVloeroppervlakte</title>
+        <text x="436.5" y="1542.5" font-size="14" font-weight="600" fill="#000000" textLength="152.38" lengthAdjust="spacingAndGlyphs">brutoVloeroppervlakte</text>
+        <text x="588.88" y="1542.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="597.34" y="1542.5" font-size="14" fill="#000000" textLength="46.66" lengthAdjust="spacingAndGlyphs">Integer</text>
+      </a>
+    </g>
+  </g>
+  <g data-md-element="6f66976c-da39-49f7-baf7-155d776e96f6">
+    <a href="#informatiemodel_imibro_logisch_domein_gebouwen_objecttype_bouwlaag">
+      <title>Bouwlaag</title>
+      <rect x="730.25" y="1139.5" width="280" height="122" rx="2" fill="#f5f7fd"/>
+      <rect x="730.75" y="1140" width="279" height="121" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="731.25" y="1140.5" width="278" height="47.5" fill="#4f73cc"/>
+      <line x1="731.25" y1="1187.5" x2="1009.25" y2="1187.5" stroke="#4f73cc" stroke-width="1"/>
+      <text x="833.3" y="1156.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="827.95" y="1177.5" font-size="18" font-weight="500" fill="#ffffff" textLength="84.58" lengthAdjust="spacingAndGlyphs">Bouwlaag</text>
+      <text x="739.25" y="1208" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+    </a>
+    <g data-md-element="2584a8ea-c286-4dcd-a7ce-db93aae01fd2">
+      <a href="#informatiemodel_imibro_logisch_domein_gebouwen_objecttype_bouwlaag_attribuutsoort_geometrie">
+        <title>geometrie</title>
+        <text x="739.25" y="1227" font-size="14" font-weight="600" fill="#000000" textLength="68.98" lengthAdjust="spacingAndGlyphs">geometrie</text>
+        <text x="808.23" y="1227" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="816.7" y="1227" font-size="14" fill="#000000" textLength="81.22" lengthAdjust="spacingAndGlyphs">GM_Surface</text>
+      </a>
+    </g>
+    <g data-md-element="6deb18f2-6702-4234-a091-721580d970ee">
+      <a href="#informatiemodel_imibro_logisch_domein_gebouwen_objecttype_bouwlaag_attribuutsoort_bouwlaagnummer">
+        <title>bouwlaagnummer</title>
+        <text x="739.25" y="1247" font-size="14" font-weight="600" fill="#000000" textLength="122.28" lengthAdjust="spacingAndGlyphs">bouwlaagnummer</text>
+        <text x="861.53" y="1247" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="870" y="1247" font-size="14" fill="#000000" textLength="46.66" lengthAdjust="spacingAndGlyphs">Integer</text>
+      </a>
+    </g>
+  </g>
+  <g data-md-element="47a4c1f0-4bfc-4046-b73f-eefb49ebe896">
+    <a href="#informatiemodel_imibro_logisch_domein_gebouwen_codelijst_subtype_gebruikzone">
+      <title>SubtypeGebruikzone</title>
+      <rect x="1593.25" y="20" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="1593.75" y="20.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="1594.25" y="21" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="1702.72" y="37" font-size="12" font-weight="300" fill="#ffffff" textLength="61.06" lengthAdjust="spacingAndGlyphs">«Codelijst»</text>
+      <text x="1642.39" y="58" font-size="18" font-weight="500" fill="#ffffff" textLength="181.72" lengthAdjust="spacingAndGlyphs">SubtypeGebruikzone</text>
+    </a>
+  </g>
+  <g data-md-element="f0509797-843f-40e8-8373-345f27178377">
+    <a href="#informatiemodel_imibro_logisch_domein_gebouwen_codelijst_subtype_pand">
+      <title>SubtypePand</title>
+      <rect x="1593.25" y="109" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="1593.75" y="109.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="1594.25" y="110" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="1702.72" y="126" font-size="12" font-weight="300" fill="#ffffff" textLength="61.06" lengthAdjust="spacingAndGlyphs">«Codelijst»</text>
+      <text x="1675.36" y="147" font-size="18" font-weight="500" fill="#ffffff" textLength="115.78" lengthAdjust="spacingAndGlyphs">SubtypePand</text>
+    </a>
+  </g>
+  <g data-md-element="c84bb066-2ab4-4dad-ae3a-0c1e39333a94">
+    <a href="#informatiemodel_imibro_logisch_domein_gebouwen_codelijst_type_functiezone">
+      <title>TypeFunctiezone</title>
+      <rect x="1593.25" y="198" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="1593.75" y="198.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="1594.25" y="199" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="1702.72" y="215" font-size="12" font-weight="300" fill="#ffffff" textLength="61.06" lengthAdjust="spacingAndGlyphs">«Codelijst»</text>
+      <text x="1659.39" y="236" font-size="18" font-weight="500" fill="#ffffff" textLength="147.72" lengthAdjust="spacingAndGlyphs">TypeFunctiezone</text>
+    </a>
+  </g>
+  <g data-md-element="27cd3e8d-e635-40ab-b528-dcc2c0f98418">
+    <a href="#informatiemodel_imibro_logisch_domein_gebouwen_codelijst_type_gebruikzone">
+      <title>TypeGebruikzone</title>
+      <rect x="1593.25" y="287" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="1593.75" y="287.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="1594.25" y="288" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="1702.72" y="304" font-size="12" font-weight="300" fill="#ffffff" textLength="61.06" lengthAdjust="spacingAndGlyphs">«Codelijst»</text>
+      <text x="1657.11" y="325" font-size="18" font-weight="500" fill="#ffffff" textLength="152.27" lengthAdjust="spacingAndGlyphs">TypeGebruikzone</text>
+    </a>
+  </g>
+  <g data-md-element="1547d941-a384-40a5-a51c-9862b62dc498">
+    <a href="#informatiemodel_imibro_logisch_domein_gebouwen_codelijst_type_pand">
+      <title>TypePand</title>
+      <rect x="1593.25" y="376" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="1593.75" y="376.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="1594.25" y="377" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="1702.72" y="393" font-size="12" font-weight="300" fill="#ffffff" textLength="61.06" lengthAdjust="spacingAndGlyphs">«Codelijst»</text>
+      <text x="1690.08" y="414" font-size="18" font-weight="500" fill="#ffffff" textLength="86.33" lengthAdjust="spacingAndGlyphs">TypePand</text>
+    </a>
+  </g>
+  <g data-md-element="db3530cf-8c1b-483b-8034-599655bee791">
+    <a href="#informatiemodel_imibro_logisch_domein_gebouwen_codelijst_type_panddeel">
+      <title>TypePanddeel</title>
+      <rect x="1593.25" y="465" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="1593.75" y="465.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="1594.25" y="466" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="1702.72" y="482" font-size="12" font-weight="300" fill="#ffffff" textLength="61.06" lengthAdjust="spacingAndGlyphs">«Codelijst»</text>
+      <text x="1671.67" y="503" font-size="18" font-weight="500" fill="#ffffff" textLength="123.14" lengthAdjust="spacingAndGlyphs">TypePanddeel</text>
+    </a>
+  </g>
+  <g data-md-element="365b36cf-5ee3-4939-9061-b18c9afef01a">
+    <a href="#informatiemodel_imibro_logisch_domein_gebouwen_enumeratie_aard_pand">
+      <title>AardPand</title>
+      <rect x="1593.25" y="554" width="280" height="126" rx="2" fill="#f5f7fd"/>
+      <rect x="1593.75" y="554.5" width="279" height="125" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="1594.25" y="555" width="278" height="47.5" fill="#4f73cc"/>
+      <line x1="1594.25" y1="602" x2="1872.25" y2="602" stroke="#4f73cc" stroke-width="1"/>
+      <text x="1695.36" y="571" font-size="12" font-weight="300" fill="#ffffff" textLength="75.78" lengthAdjust="spacingAndGlyphs">«Enumeratie»</text>
+      <text x="1691.06" y="592" font-size="18" font-weight="500" fill="#ffffff" textLength="84.38" lengthAdjust="spacingAndGlyphs">AardPand</text>
+    </a>
+    <g data-md-element="314a816c-bf2a-41bb-acac-c0a76b722a80">
+      <a href="#informatiemodel_imibro_logisch_domein_gebouwen_enumeratie_aard_pand_enumeratiewaarde_heterogeen">
+        <title>Heterogeen</title>
+        <text x="1602.25" y="625.5" font-size="14" font-weight="600" fill="#000000" textLength="79.47" lengthAdjust="spacingAndGlyphs">Heterogeen</text>
+      </a>
+    </g>
+    <g data-md-element="79a03805-4576-4d43-bdf0-0005508d42d6">
+      <a href="#informatiemodel_imibro_logisch_domein_gebouwen_enumeratie_aard_pand_enumeratiewaarde_repeterend">
+        <title>Repeterend</title>
+        <text x="1602.25" y="645.5" font-size="14" font-weight="600" fill="#000000" textLength="78.17" lengthAdjust="spacingAndGlyphs">Repeterend</text>
+      </a>
+    </g>
+    <g data-md-element="4bbbb6f0-f0e3-4f59-ad6d-e66f60199c6f">
+      <a href="#informatiemodel_imibro_logisch_domein_gebouwen_enumeratie_aard_pand_enumeratiewaarde_vrijstaand">
+        <title>Vrijstaand</title>
+        <text x="1602.25" y="665.5" font-size="14" font-weight="600" fill="#000000" textLength="69.17" lengthAdjust="spacingAndGlyphs">Vrijstaand</text>
+      </a>
+    </g>
+  </g>
+  <g data-md-element="eb596978-c394-41e5-a131-d61cb62eb22f">
+    <a href="#informatiemodel_imibro_logisch_domein_gebouwen_enumeratie_gebruiksaard_toegangpunt">
+      <title>GebruiksaardToegangpunt</title>
+      <rect x="1593.25" y="720" width="280" height="126" rx="2" fill="#f5f7fd"/>
+      <rect x="1593.75" y="720.5" width="279" height="125" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="1594.25" y="721" width="278" height="47.5" fill="#4f73cc"/>
+      <line x1="1594.25" y1="768" x2="1872.25" y2="768" stroke="#4f73cc" stroke-width="1"/>
+      <text x="1695.36" y="737" font-size="12" font-weight="300" fill="#ffffff" textLength="75.78" lengthAdjust="spacingAndGlyphs">«Enumeratie»</text>
+      <text x="1618.5" y="758" font-size="18" font-weight="500" fill="#ffffff" textLength="229.48" lengthAdjust="spacingAndGlyphs">GebruiksaardToegangpunt</text>
+    </a>
+    <g data-md-element="33855086-ad7c-4ad2-8c33-7fc64f76c8c3">
+      <a href="#informatiemodel_imibro_logisch_domein_gebouwen_enumeratie_gebruiksaard_toegangpunt_enumeratiewaarde_auto">
+        <title>Auto</title>
+        <text x="1602.25" y="791.5" font-size="14" font-weight="600" fill="#000000" textLength="32.09" lengthAdjust="spacingAndGlyphs">Auto</text>
+      </a>
+    </g>
+    <g data-md-element="12fe4901-407f-4a16-9caf-47c0a74c89e1">
+      <a href="#informatiemodel_imibro_logisch_domein_gebouwen_enumeratie_gebruiksaard_toegangpunt_enumeratiewaarde_personen">
+        <title>Personen</title>
+        <text x="1602.25" y="811.5" font-size="14" font-weight="600" fill="#000000" textLength="64.39" lengthAdjust="spacingAndGlyphs">Personen</text>
+      </a>
+    </g>
+    <g data-md-element="aaeca8c1-e994-4520-b044-360e2ce19284">
+      <a href="#informatiemodel_imibro_logisch_domein_gebouwen_enumeratie_gebruiksaard_toegangpunt_enumeratiewaarde_vracht">
+        <title>Vracht</title>
+        <text x="1602.25" y="831.5" font-size="14" font-weight="600" fill="#000000" textLength="45.27" lengthAdjust="spacingAndGlyphs">Vracht</text>
+      </a>
+    </g>
+  </g>
+  <g data-md-element="13ac9955-2535-451d-8e5c-f95cf203c007">
+    <a href="#informatiemodel_imibro_logisch_domein_gebouwen_enumeratie_toegangssoort">
+      <title>Toegangssoort</title>
+      <rect x="1593.25" y="886" width="369" height="126" rx="2" fill="#f5f7fd"/>
+      <rect x="1593.75" y="886.5" width="368" height="125" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="1594.25" y="887" width="367" height="47.5" fill="#4f73cc"/>
+      <line x1="1594.25" y1="934" x2="1961.25" y2="934" stroke="#4f73cc" stroke-width="1"/>
+      <text x="1739.86" y="903" font-size="12" font-weight="300" fill="#ffffff" textLength="75.78" lengthAdjust="spacingAndGlyphs">«Enumeratie»</text>
+      <text x="1712.91" y="924" font-size="18" font-weight="500" fill="#ffffff" textLength="129.67" lengthAdjust="spacingAndGlyphs">Toegangssoort</text>
+    </a>
+    <g data-md-element="560a0b2d-672d-4f9b-8da4-9d945533e4f2">
+      <a href="#informatiemodel_imibro_logisch_domein_gebouwen_enumeratie_toegangssoort_enumeratiewaarde_directe_toegang_vanaf_eigen_terrein">
+        <title>Directe toegang vanaf eigen terrein</title>
+        <text x="1602.25" y="957.5" font-size="14" font-weight="600" fill="#000000" textLength="238.66" lengthAdjust="spacingAndGlyphs">Directe toegang vanaf eigen terrein</text>
+      </a>
+    </g>
+    <g data-md-element="2a2278be-30cd-4d01-83d3-1830df6caa9e">
+      <a href="#informatiemodel_imibro_logisch_domein_gebouwen_enumeratie_toegangssoort_enumeratiewaarde_directe_toegang_vanaf_openbare_weg">
+        <title>Directe toegang vanaf openbare weg</title>
+        <text x="1602.25" y="977.5" font-size="14" font-weight="600" fill="#000000" textLength="249.69" lengthAdjust="spacingAndGlyphs">Directe toegang vanaf openbare weg</text>
+      </a>
+    </g>
+    <g data-md-element="121a1825-3662-4676-938b-621fddbae33c">
+      <a href="#informatiemodel_imibro_logisch_domein_gebouwen_enumeratie_toegangssoort_enumeratiewaarde_toegang_vanaf_gemeenschappelijke_verkeersruimte">
+        <title>Toegang vanaf gemeenschappelijke verkeersruimte</title>
+        <text x="1602.25" y="997.5" font-size="14" font-weight="600" fill="#000000" textLength="350.7" lengthAdjust="spacingAndGlyphs">Toegang vanaf gemeenschappelijke verkeersruimte</text>
+      </a>
+    </g>
+  </g>
+  <g data-md-element="ba47ac41-84e2-4512-a62a-55904a00fc08">
+    <a href="#informatiemodel_imibro_logisch_domein_kern_keuze_datatype__punt_of_vlak">
+      <title>PuntOfVlak</title>
+      <rect x="1593.25" y="1052" width="280" height="138" rx="2" fill="#f5f7fd"/>
+      <rect x="1593.75" y="1052.5" width="279" height="137" rx="1.5" fill="none" stroke="#66718b" stroke-width="1"/>
+      <rect x="1594.25" y="1053" width="278" height="63.5" fill="#66718b"/>
+      <line x1="1594.25" y1="1116" x2="1872.25" y2="1116" stroke="#66718b" stroke-width="1"/>
+      <text x="1709.53" y="1069" font-size="12" font-weight="300" fill="#ffffff" textLength="47.44" lengthAdjust="spacingAndGlyphs">«Keuze»</text>
+      <text x="1684.47" y="1090" font-size="18" font-weight="500" fill="#ffffff" textLength="97.55" lengthAdjust="spacingAndGlyphs">PuntOfVlak</text>
+      <text x="1701.59" y="1107.5" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="63.31" lengthAdjust="spacingAndGlyphs">(from Kern)</text>
+      <text x="1602.25" y="1136.5" font-size="12" font-weight="300" fill="#000000" textLength="63" lengthAdjust="spacingAndGlyphs">«Datatype»</text>
+    </a>
+    <g data-md-element="978d1907-9e79-4a2f-84d6-d870a46b1746">
+      <title>GM_Point</title>
+      <text x="1602.25" y="1155.5" font-size="14" font-weight="600" fill="#000000" textLength="65.23" lengthAdjust="spacingAndGlyphs">GM_Point</text>
+    </g>
+    <g data-md-element="8467112e-d4f6-497b-b0ff-8a3b0849d14d">
+      <title>GM_Surface</title>
+      <text x="1602.25" y="1175.5" font-size="14" font-weight="600" fill="#000000" textLength="83.3" lengthAdjust="spacingAndGlyphs">GM_Surface</text>
+    </g>
+  </g>
+</svg>
