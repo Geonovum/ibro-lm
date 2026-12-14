@@ -10,6 +10,10 @@ Het logisch model heeft niet altijd dezelfde structuur als het conceptuele model
 
 Het logisch model IBRO-LM is opgesteld volgens de richtlijnen van [[NEN3610-2022]] en het [[MIM12]]. Dit betekent dat het model is opgebouwd uit objecttypen, attribuutsoorten en relatiesoorten. Daarnaast wordt er gebruik gemaakt van de in NEN 3610 beschreven basisprincipes voor identificaties, tijdlijnen en geometrieën.
 
+## Naamgeving
+
+Namen voor technisch gebruik, zoals de naam van een modelelement of de URI van een begrip, bevatten geen spaties of diakritische tekens. De alias en de voorkeursterm volgen de gewone spelling. Zo heeft `Reliefzone` de alias Reliëfzone.
+
 ## Identificatie
 
 Aan elk <a data-cite="MIM12#object">object</a> wordt een unieke identificatie toegekend. Zolang het object bestaat, mag deze identificatie niet veranderen. De objectidentificatie moet uniek, betekenisloos, permanent en overal geldig (systeemonafhankelijk) zijn.
