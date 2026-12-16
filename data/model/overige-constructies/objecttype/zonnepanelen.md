@@ -162,13 +162,27 @@ Constructie die een technisch samenhangend systeem betreft dat een bepaald doel 
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_kern_keuze_datatype__punt_of_vlak" data-md-ref="ba47ac41-84e2-4512-a62a-55904a00fc08">PuntOfVlak</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>

@@ -10,11 +10,18 @@
     </marker>
   </defs>
   <rect x="0" y="0" width="2124" height="1252" fill="#ffffff"/>
-  <g data-md-element="2b348825-8563-4450-a73f-87246573f00b">
-    <a href="#informatiemodel_imibro_logisch_domein_kern_objecttype_functionele_ruimte_generalisatie_object">
-      <title>⁨«Generalisatie»⁩ (⁨FunctioneleRuimte⁩ → ⁨Object⁩)</title>
-      <path d="M874 649L874 501" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-90c47597-c7b4-3a14-a9fb-58f908a93697-triangle-hollow)"/>
-      <path d="M874 649L874 501" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+  <g data-md-element="59900758-7489-463a-9469-38bd9281b253">
+    <a href="#informatiemodel_imibro_logisch_domein_kern_objecttype_reeel_object_generalisatie_object">
+      <title>⁨«Generalisatie»⁩ (⁨ReeelObject⁩ → ⁨Object⁩)</title>
+      <path d="M503 649L 503,556Q 503,551 508,551L 798,551Q 803,551 803,546L803 501" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-90c47597-c7b4-3a14-a9fb-58f908a93697-triangle-hollow)"/>
+      <path d="M503 649L 503,556Q 503,551 508,551L 798,551Q 803,551 803,546L803 501" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="0e496766-e287-4f04-961a-f77184ece7a0">
+    <a href="#informatiemodel_imibro_logisch_domein_kern_objecttype_geografische_ruimte_generalisatie_object">
+      <title>⁨«Generalisatie»⁩ (⁨GeografischeRuimte⁩ → ⁨Object⁩)</title>
+      <path d="M1534 629L 1534,546Q 1534,541 1529,541L 1021,541Q 1016,541 1016,536L1016 501" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-90c47597-c7b4-3a14-a9fb-58f908a93697-triangle-hollow)"/>
+      <path d="M1534 629L 1534,546Q 1534,541 1529,541L 1021,541Q 1016,541 1016,536L1016 501" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
     </a>
   </g>
   <g data-md-element="b78ccdf6-efb8-4023-8913-2e571a434021">
@@ -77,11 +84,11 @@
       <path d="M952 930L952 751" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
     </a>
   </g>
-  <g data-md-element="59900758-7489-463a-9469-38bd9281b253">
-    <a href="#informatiemodel_imibro_logisch_domein_kern_objecttype_reeel_object_generalisatie_object">
-      <title>⁨«Generalisatie»⁩ (⁨ReeelObject⁩ → ⁨Object⁩)</title>
-      <path d="M503 649L 503,556Q 503,551 508,551L 798,551Q 803,551 803,546L803 501" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-90c47597-c7b4-3a14-a9fb-58f908a93697-triangle-hollow)"/>
-      <path d="M503 649L 503,556Q 503,551 508,551L 798,551Q 803,551 803,546L803 501" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+  <g data-md-element="2b348825-8563-4450-a73f-87246573f00b">
+    <a href="#informatiemodel_imibro_logisch_domein_kern_objecttype_functionele_ruimte_generalisatie_object">
+      <title>⁨«Generalisatie»⁩ (⁨FunctioneleRuimte⁩ → ⁨Object⁩)</title>
+      <path d="M874 649L874 501" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-90c47597-c7b4-3a14-a9fb-58f908a93697-triangle-hollow)"/>
+      <path d="M874 649L874 501" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
     </a>
   </g>
   <g data-md-element="7786489a-b2c3-433e-95e7-e57c8c489a8d">
@@ -91,19 +98,21 @@
       <path d="M1204 649L 1204,556Q 1204,551 1199,551L 950,551Q 945,551 945,546L945 501" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
     </a>
   </g>
+  <g data-md-element="59900758-7489-463a-9469-38bd9281b253">
+    <a href="#informatiemodel_imibro_logisch_domein_kern_objecttype_reeel_object_generalisatie_object">
+      <title>⁨«Generalisatie»⁩ (⁨ReeelObject⁩ → ⁨Object⁩)</title>
+      <g>
+        <rect x="461.5" y="561" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="463.5" y="574" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
   <g data-md-element="0e496766-e287-4f04-961a-f77184ece7a0">
     <a href="#informatiemodel_imibro_logisch_domein_kern_objecttype_geografische_ruimte_generalisatie_object">
       <title>⁨«Generalisatie»⁩ (⁨GeografischeRuimte⁩ → ⁨Object⁩)</title>
-      <path d="M1534 629L 1534,546Q 1534,541 1529,541L 1021,541Q 1016,541 1016,536L1016 501" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-90c47597-c7b4-3a14-a9fb-58f908a93697-triangle-hollow)"/>
-      <path d="M1534 629L 1534,546Q 1534,541 1529,541L 1021,541Q 1016,541 1016,536L1016 501" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
-    </a>
-  </g>
-  <g data-md-element="2b348825-8563-4450-a73f-87246573f00b">
-    <a href="#informatiemodel_imibro_logisch_domein_kern_objecttype_functionele_ruimte_generalisatie_object">
-      <title>⁨«Generalisatie»⁩ (⁨FunctioneleRuimte⁩ → ⁨Object⁩)</title>
       <g>
-        <rect x="832.5" y="561" width="83.17" height="20.19" fill="#ffffff"/>
-        <text x="834.5" y="574" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+        <rect x="1492.5" y="561" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="1494.5" y="574" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
       </g>
     </a>
   </g>
@@ -213,12 +222,12 @@
       </g>
     </a>
   </g>
-  <g data-md-element="59900758-7489-463a-9469-38bd9281b253">
-    <a href="#informatiemodel_imibro_logisch_domein_kern_objecttype_reeel_object_generalisatie_object">
-      <title>⁨«Generalisatie»⁩ (⁨ReeelObject⁩ → ⁨Object⁩)</title>
+  <g data-md-element="2b348825-8563-4450-a73f-87246573f00b">
+    <a href="#informatiemodel_imibro_logisch_domein_kern_objecttype_functionele_ruimte_generalisatie_object">
+      <title>⁨«Generalisatie»⁩ (⁨FunctioneleRuimte⁩ → ⁨Object⁩)</title>
       <g>
-        <rect x="461.5" y="561" width="83.17" height="20.19" fill="#ffffff"/>
-        <text x="463.5" y="574" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+        <rect x="832.5" y="561" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="834.5" y="574" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
       </g>
     </a>
   </g>
@@ -228,15 +237,6 @@
       <g>
         <rect x="1162.5" y="561" width="83.17" height="20.19" fill="#ffffff"/>
         <text x="1164.5" y="574" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
-      </g>
-    </a>
-  </g>
-  <g data-md-element="0e496766-e287-4f04-961a-f77184ece7a0">
-    <a href="#informatiemodel_imibro_logisch_domein_kern_objecttype_geografische_ruimte_generalisatie_object">
-      <title>⁨«Generalisatie»⁩ (⁨GeografischeRuimte⁩ → ⁨Object⁩)</title>
-      <g>
-        <rect x="1492.5" y="561" width="83.17" height="20.19" fill="#ffffff"/>
-        <text x="1494.5" y="574" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
       </g>
     </a>
   </g>

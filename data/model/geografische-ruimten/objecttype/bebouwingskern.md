@@ -183,13 +183,27 @@ Ruimte die bekendstaat onder een vanuit de historie of het gebruik bekende benam
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_kern_keuze_datatype__vlak_of_multi_vlak" data-md-ref="d6a3e545-2e19-49ce-a607-5a5354f9cc52">VlakOfMultiVlak</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -248,13 +262,27 @@ Ruimte die bekendstaat onder een vanuit de historie of het gebruik bekende benam
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_geografische_ruimten_codelijst_type_bebouwingskern" data-md-ref="6fc4d99e-f534-4ef8-bc22-28e0202cc0b0">TypeBebouwingskern</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -317,12 +345,20 @@ Ruimte die bekendstaat onder een vanuit de historie of het gebruik bekende benam
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="kardinaliteit">

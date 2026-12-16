@@ -162,13 +162,27 @@ De reguliere expressie voor de toegestane tekens is: [a-zA-Z|0-9|_|.|-|\/|:|]</t
 <th>Identificerend</th>
 <td>Ja</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Nee</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Nee</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Nee</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> CharacterString</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -240,13 +254,27 @@ De reguliere expressie voor de toegestane tekens is: [a-zA-Z|0-9|_|.|-|\/|:|]</t
 <th>Identificerend</th>
 <td>Ja</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Nee</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Nee</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Nee</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> CharacterString</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -326,12 +354,20 @@ De reguliere expressie voor de toegestane tekens is: [a-zA-Z|0-9|_|.|-|\/|:|]</t
 <th>Identificerend</th>
 <td>Ja</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Nee</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Nee</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Nee</td>
 </tr>
 <tr data-md-field="kardinaliteit">
@@ -552,13 +588,27 @@ Een fenomeen in de werkelijkheid dat direct of indirect is geassocieerd met een 
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_kern_codelijst_status_functionele_ruimte" data-md-ref="b4363097-eaad-4a96-bb85-b4473f5c233c">StatusFunctioneleRuimte</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -784,13 +834,27 @@ Een fenomeen in de werkelijkheid dat direct of indirect is geassocieerd met een 
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_kern_codelijst_status_geografische_ruimte" data-md-ref="03d29684-8d5b-4609-8566-349d643bf9be">StatusGeografischeRuimte</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -853,13 +917,27 @@ Een fenomeen in de werkelijkheid dat direct of indirect is geassocieerd met een 
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> CharacterString</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -922,13 +1000,27 @@ Een fenomeen in de werkelijkheid dat direct of indirect is geassocieerd met een 
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> CharacterString</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -1130,13 +1222,27 @@ Een fenomeen in de werkelijkheid dat direct of indirect is geassocieerd met een 
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_kern_codelijst_status_reeel_object" data-md-ref="ca034f05-8c4f-4555-bcd5-765f1e04ab13">StatusReeelObject</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -1360,13 +1466,27 @@ Geo-object dat zich geheel materieel manifesteert.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://geonovum.github.io/iso-19107-datatypen/#global_class_ISO191072003Spatialschema_GM_Solid"> GM_Solid</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -1429,13 +1549,27 @@ Geo-object dat zich geheel materieel manifesteert.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://geonovum.github.io/iso-19107-datatypen/#global_class_ISO191072003Spatialschema_GM_Solid"> GM_Solid</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -1498,13 +1632,27 @@ Geo-object dat zich geheel materieel manifesteert.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://geonovum.github.io/iso-19107-datatypen/#global_class_ISO191072003Spatialschema_GM_Solid"> GM_Solid</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -1710,13 +1858,27 @@ Geo-object dat zich geheel materieel manifesteert.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://geonovum.github.io/iso-19107-datatypen/#global_class_ISO191072003Spatialschema_GM_Surface"> GM_Surface</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -1919,13 +2081,27 @@ Een fenomeen in de werkelijkheid dat direct of indirect is geassocieerd met een 
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_kern_codelijst_status_registratieve_ruimte" data-md-ref="9a58f2f9-f1a5-4474-84ac-c3cf0de881d2">StatusRegistratieveRuimte</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -2733,13 +2909,27 @@ Planten die op natuurlijke wijze zijn ontstaan of door mensen zijn aangeplant.</
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_groen_codelijst_type_bos" data-md-ref="d554dbef-f4d0-45fc-ac14-823842a523cb">TypeBos</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -2798,13 +2988,27 @@ Planten die op natuurlijke wijze zijn ontstaan of door mensen zijn aangeplant.</
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://geonovum.github.io/iso-19107-datatypen/#global_class_ISO191072003Spatialschema_GM_Surface"> GM_Surface</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -3002,13 +3206,27 @@ Planten die op natuurlijke wijze zijn ontstaan of door mensen zijn aangeplant.</
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://geonovum.github.io/iso-19107-datatypen/#global_class_ISO191072003Spatialschema_GM_Point"> GM_Point</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -3222,13 +3440,27 @@ Planten die op natuurlijke wijze zijn ontstaan of door mensen zijn aangeplant.</
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_groen_codelijst_type_fruit_of_kweekbomen" data-md-ref="5f3bbc20-7089-4148-8c81-8f5cd5047702">TypeFruitOfKweekbomen</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -3287,13 +3519,27 @@ Planten die op natuurlijke wijze zijn ontstaan of door mensen zijn aangeplant.</
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://geonovum.github.io/iso-19107-datatypen/#global_class_ISO191072003Spatialschema_GM_Surface"> GM_Surface</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -3498,13 +3744,27 @@ Planten die op natuurlijke wijze zijn ontstaan of door mensen zijn aangeplant.</
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_groen_codelijst_type_overige_begroeiing" data-md-ref="687a0699-7816-48ef-9390-401beb325c05">TypeOverigeBegroeiing</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -3563,13 +3823,27 @@ Planten die op natuurlijke wijze zijn ontstaan of door mensen zijn aangeplant.</
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://geonovum.github.io/iso-19107-datatypen/#global_class_ISO191072003Spatialschema_GM_Surface"> GM_Surface</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -3928,13 +4202,27 @@ Geo-object dat zich geheel materieel manifesteert.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://geonovum.github.io/iso-19107-datatypen/#global_class_ISO191072003Spatialschema_GM_Surface"> GM_Surface</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -4141,13 +4429,27 @@ Geo-object dat zich geheel materieel manifesteert.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://geonovum.github.io/iso-19107-datatypen/#global_class_ISO191072003Spatialschema_GM_Surface"> GM_Surface</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -4343,13 +4645,27 @@ Massa van water dat de bodem bedekt of in normale omstandigheden kan bedekken.</
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_water_codelijst_type_getijdengebied" data-md-ref="557880c4-e9bf-45a8-a67a-203e3da83998">TypeGetijdengebied</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -4668,13 +4984,27 @@ Massa van water dat de bodem bedekt of in normale omstandigheden kan bedekken.</
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_water_codelijst_type_watergang" data-md-ref="c622e0d6-be98-4ab7-a0e4-f0c0ee0d694c">TypeWatergang</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -4737,13 +5067,27 @@ Massa van water dat de bodem bedekt of in normale omstandigheden kan bedekken.</
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> Boolean</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -4957,13 +5301,27 @@ Massa van water dat de bodem bedekt of in normale omstandigheden kan bedekken.</
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_water_codelijst_type_watervlakte" data-md-ref="fd050dd5-2cf3-4627-a6d1-6cf25d27efaa">TypeWatervlakte</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -5026,13 +5384,27 @@ Massa van water dat de bodem bedekt of in normale omstandigheden kan bedekken.</
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> Boolean</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -5404,13 +5776,27 @@ Gebouwd object dat direct of indirect met de bodem is verbonden en bedoeld is om
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://geonovum.github.io/iso-19107-datatypen/#global_class_ISO191072003Spatialschema_GM_Surface"> GM_Surface</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -5479,13 +5865,27 @@ Gebouwd object dat direct of indirect met de bodem is verbonden en bedoeld is om
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> Integer</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -5552,12 +5952,20 @@ Gebouwd object dat direct of indirect met de bodem is verbonden en bedoeld is om
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="kardinaliteit">
@@ -5816,13 +6224,27 @@ Ruimte met een specifieke functie.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://geonovum.github.io/iso-19107-datatypen/#global_class_ISO191072003Spatialschema_GM_Surface"> GM_Surface</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -5881,13 +6303,27 @@ Ruimte met een specifieke functie.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_gebouwen_codelijst_type_functiezone" data-md-ref="c84bb066-2ab4-4dad-ae3a-0c1e39333a94">TypeFunctiezone</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -5950,13 +6386,27 @@ Ruimte met een specifieke functie.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> Integer</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -6023,12 +6473,20 @@ Ruimte met een specifieke functie.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="kardinaliteit">
@@ -6288,13 +6746,27 @@ Ruimte met een specifieke functie.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://geonovum.github.io/iso-19107-datatypen/#global_class_ISO191072003Spatialschema_GM_MultiSurface"> GM_MultiSurface</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -6353,13 +6825,27 @@ Ruimte met een specifieke functie.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_gebouwen_codelijst_type_gebruikzone" data-md-ref="27cd3e8d-e635-40ab-b528-dcc2c0f98418">TypeGebruikzone</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -6418,13 +6904,27 @@ Ruimte met een specifieke functie.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_gebouwen_codelijst_subtype_gebruikzone" data-md-ref="47a4c1f0-4bfc-4046-b73f-eefb49ebe896">SubtypeGebruikzone</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -6483,13 +6983,27 @@ Ruimte met een specifieke functie.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> Integer</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -6556,12 +7070,20 @@ Ruimte met een specifieke functie.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="kardinaliteit">
@@ -6865,13 +7387,27 @@ Gebouwd object dat direct of indirect met de bodem is verbonden en bedoeld is om
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://geonovum.github.io/iso-19107-datatypen/#global_class_ISO191072003Spatialschema_GM_Surface"> GM_Surface</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -6934,13 +7470,27 @@ Gebouwd object dat direct of indirect met de bodem is verbonden en bedoeld is om
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_gebouwen_codelijst_type_pand" data-md-ref="1547d941-a384-40a5-a51c-9862b62dc498">TypePand</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -6999,13 +7549,27 @@ Gebouwd object dat direct of indirect met de bodem is verbonden en bedoeld is om
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_gebouwen_codelijst_subtype_pand" data-md-ref="f0509797-843f-40e8-8373-345f27178377">SubtypePand</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -7068,13 +7632,27 @@ Gebouwd object dat direct of indirect met de bodem is verbonden en bedoeld is om
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_gebouwen_enumeratie_aard_pand" data-md-ref="365b36cf-5ee3-4939-9061-b18c9afef01a">AardPand</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -7141,13 +7719,27 @@ Gebouwd object dat direct of indirect met de bodem is verbonden en bedoeld is om
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> Year</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -7206,13 +7798,27 @@ Gebouwd object dat direct of indirect met de bodem is verbonden en bedoeld is om
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> CharacterString</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -7275,13 +7881,27 @@ Gebouwd object dat direct of indirect met de bodem is verbonden en bedoeld is om
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> Boolean</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -7518,13 +8138,27 @@ Gebouwd object dat direct of indirect met de bodem is verbonden en bedoeld is om
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://geonovum.github.io/iso-19107-datatypen/#global_class_ISO191072003Spatialschema_GM_Surface"> GM_Surface</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -7583,13 +8217,27 @@ Gebouwd object dat direct of indirect met de bodem is verbonden en bedoeld is om
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_gebouwen_codelijst_type_panddeel" data-md-ref="db3530cf-8c1b-483b-8034-599655bee791">TypePanddeel</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -7652,13 +8300,27 @@ Gebouwd object dat direct of indirect met de bodem is verbonden en bedoeld is om
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> Year</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -7725,12 +8387,20 @@ Gebouwd object dat direct of indirect met de bodem is verbonden en bedoeld is om
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="kardinaliteit">
@@ -7978,13 +8648,27 @@ Ruimte met een specifieke functie.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://geonovum.github.io/iso-19107-datatypen/#global_class_ISO191072003Spatialschema_GM_Point"> GM_Point</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -8043,13 +8727,27 @@ Ruimte met een specifieke functie.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_gebouwen_enumeratie_toegangssoort" data-md-ref="13ac9955-2535-451d-8e5c-f95cf203c007">Toegangssoort</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -8108,13 +8806,27 @@ Ruimte met een specifieke functie.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_gebouwen_enumeratie_gebruiksaard_toegangpunt" data-md-ref="eb596978-c394-41e5-a131-d61cb62eb22f">GebruiksaardToegangpunt</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -8181,12 +8893,20 @@ Ruimte met een specifieke functie.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="kardinaliteit">
@@ -8431,13 +9151,27 @@ Een adresseerbaar object is een object waaraan formeel adressen kunnen en moeten
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_kern_keuze_datatype__punt_of_vlak" data-md-ref="ba47ac41-84e2-4512-a62a-55904a00fc08">PuntOfVlak</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -8500,13 +9234,27 @@ Een adresseerbaar object is een object waaraan formeel adressen kunnen en moeten
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> Integer</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -8569,12 +9317,20 @@ Een adresseerbaar object is een object waaraan formeel adressen kunnen en moeten
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="kardinaliteit">
@@ -8658,12 +9414,20 @@ Een adresseerbaar object is een object waaraan formeel adressen kunnen en moeten
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="kardinaliteit">
@@ -9464,13 +10228,27 @@ Geo-object dat zich geheel materieel manifesteert.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://geonovum.github.io/iso-19107-datatypen/#global_class_ISO191072003Spatialschema_GM_Surface"> GM_Surface</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -9529,13 +10307,27 @@ Geo-object dat zich geheel materieel manifesteert.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_verhardingen_codelijst_type_verharding" data-md-ref="fe33ecda-c25f-4a69-97cb-07bb5b4c00a1">TypeVerharding</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -9803,13 +10595,27 @@ Gebouwd object dat direct of indirect met de bodem is verbonden en bedoeld is om
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://geonovum.github.io/iso-19107-datatypen/#global_class_ISO191072003Spatialschema_GM_Surface"> GM_Surface</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -9872,13 +10678,27 @@ Gebouwd object dat direct of indirect met de bodem is verbonden en bedoeld is om
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> CharacterString</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -10098,13 +10918,27 @@ Civiel-technische constructie voor de infrastructuur van wegen, water, spoorbane
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_kunstwerken_codelijst_type_overbrugging" data-md-ref="fbb42b30-c6b9-494f-9be6-7da586f4e6e1">TypeOverbrugging</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -10163,13 +10997,27 @@ Civiel-technische constructie voor de infrastructuur van wegen, water, spoorbane
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_kunstwerken_codelijst_subtype_overbrugging" data-md-ref="f636ad51-502f-4dda-aac0-40144fa58f7e">SubtypeOverbrugging</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -10232,13 +11080,27 @@ Civiel-technische constructie voor de infrastructuur van wegen, water, spoorbane
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> Boolean</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -10440,13 +11302,27 @@ Civiel-technische constructie voor de infrastructuur van wegen, water, spoorbane
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_kunstwerken_codelijst_type_ondertunneling" data-md-ref="b2b2876d-fcf6-4b45-8bc0-704e1d4ee572">TypeOndertunneling</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -10635,12 +11511,20 @@ Civiel-technische constructie voor de infrastructuur van wegen, water, spoorbane
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="kardinaliteit">
@@ -10852,13 +11736,27 @@ Kunstwerk voor de beheersing van het oppervlaktewater en alles wat daarin voorko
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_kunstwerken_codelijst_type_waterstaatkundig_kunstwerk" data-md-ref="ef92331f-31ae-4753-85a3-145ad1916b73">TypeWaterstaatkundigKunstwerk</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -11241,12 +12139,20 @@ Onderdeel van een civieltechnisch werk voor de infrastructuur van wegen, water, 
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="kardinaliteit">
@@ -11444,12 +12350,20 @@ Onderdeel van een civieltechnisch werk voor de infrastructuur van wegen, water, 
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="kardinaliteit">
@@ -11647,12 +12561,20 @@ Onderdeel van een civieltechnisch werk voor de infrastructuur van wegen, water, 
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="kardinaliteit">
@@ -11850,12 +12772,20 @@ Onderdeel van een civieltechnisch werk voor de infrastructuur van wegen, water, 
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="kardinaliteit">
@@ -12053,12 +12983,20 @@ Onderdeel van een civieltechnisch werk voor de infrastructuur van wegen, water, 
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="kardinaliteit">
@@ -12256,12 +13194,20 @@ Onderdeel van een civieltechnisch werk voor de infrastructuur van wegen, water, 
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="kardinaliteit">
@@ -12459,12 +13405,20 @@ Onderdeel van een civieltechnisch werk voor de infrastructuur van wegen, water, 
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="kardinaliteit">
@@ -12866,12 +13820,20 @@ Gebouwd object dat direct of indirect met de bodem is verbonden en bedoeld is om
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="kardinaliteit">
@@ -13084,13 +14046,27 @@ Constructie die een technisch samenhangend systeem betreft dat een bepaald doel 
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://geonovum.github.io/iso-19107-datatypen/#global_class_ISO191072003Spatialschema_GM_Point"> GM_Point</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -13284,13 +14260,27 @@ Constructie die een technisch samenhangend systeem betreft dat een bepaald doel 
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://geonovum.github.io/iso-19107-datatypen/#global_class_ISO191072003Spatialschema_GM_Surface"> GM_Surface</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -13484,13 +14474,27 @@ Constructie die een technisch samenhangend systeem betreft dat een bepaald doel 
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://geonovum.github.io/iso-19107-datatypen/#global_class_ISO191072003Spatialschema_GM_Point"> GM_Point</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -13688,13 +14692,27 @@ Constructie die een technisch samenhangend systeem betreft dat een bepaald doel 
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://geonovum.github.io/iso-19107-datatypen/#global_class_ISO191072003Spatialschema_GM_Point"> GM_Point</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -13888,13 +14906,27 @@ Constructie die een technisch samenhangend systeem betreft dat een bepaald doel 
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://geonovum.github.io/iso-19107-datatypen/#global_class_ISO191072003Spatialschema_GM_Point"> GM_Point</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -14088,13 +15120,27 @@ Constructie die een technisch samenhangend systeem betreft dat een bepaald doel 
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://geonovum.github.io/iso-19107-datatypen/#global_class_ISO191072003Spatialschema_GM_Point"> GM_Point</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -14288,13 +15334,27 @@ Constructie die een technisch samenhangend systeem betreft dat een bepaald doel 
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://geonovum.github.io/iso-19107-datatypen/#global_class_ISO191072003Spatialschema_GM_Point"> GM_Point</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -14488,13 +15548,27 @@ Constructie die een technisch samenhangend systeem betreft dat een bepaald doel 
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://geonovum.github.io/iso-19107-datatypen/#global_class_ISO191072003Spatialschema_GM_Point"> GM_Point</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -14688,13 +15762,27 @@ Constructie die een technisch samenhangend systeem betreft dat een bepaald doel 
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_kern_keuze_datatype__punt_of_vlak" data-md-ref="ba47ac41-84e2-4512-a62a-55904a00fc08">PuntOfVlak</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -14917,13 +16005,27 @@ Gebouwd object dat direct of indirect met de bodem is verbonden en bedoeld is om
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_kern_keuze_datatype__multi_punt_of_multi_vlak" data-md-ref="44138fa4-fdbb-411c-80f0-0703725fefd3">MultiPuntOfMultiVlak</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -14982,13 +16084,27 @@ Gebouwd object dat direct of indirect met de bodem is verbonden en bedoeld is om
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_overige_constructies_codelijst_type_mast" data-md-ref="f0269b36-bade-4acf-9b9f-b6a5d14f011f">TypeMast</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -15051,13 +16167,27 @@ Gebouwd object dat direct of indirect met de bodem is verbonden en bedoeld is om
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> Boolean</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -15300,13 +16430,27 @@ Gebouwd object dat direct of indirect met de bodem is verbonden en bedoeld is om
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://geonovum.github.io/iso-19107-datatypen/#global_class_ISO191072003Spatialschema_GM_Curve"> GM_Curve</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -15365,13 +16509,27 @@ Gebouwd object dat direct of indirect met de bodem is verbonden en bedoeld is om
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://geonovum.github.io/iso-19107-datatypen/#global_class_ISO191072003Spatialschema_GM_Surface"> GM_Surface</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -15430,13 +16588,27 @@ Gebouwd object dat direct of indirect met de bodem is verbonden en bedoeld is om
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_overige_constructies_codelijst_type_muur" data-md-ref="473b9de2-6808-470f-aedd-cbd9ecb85a6a">TypeMuur</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -15499,13 +16671,27 @@ Gebouwd object dat direct of indirect met de bodem is verbonden en bedoeld is om
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> Boolean</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -15572,12 +16758,20 @@ Gebouwd object dat direct of indirect met de bodem is verbonden en bedoeld is om
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="kardinaliteit">
@@ -15801,13 +16995,27 @@ Gebouwd object dat direct of indirect met de bodem is verbonden en bedoeld is om
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://geonovum.github.io/iso-19107-datatypen/#global_class_ISO191072003Spatialschema_GM_Curve"> GM_Curve</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -15874,12 +17082,20 @@ Gebouwd object dat direct of indirect met de bodem is verbonden en bedoeld is om
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="kardinaliteit">
@@ -16117,13 +17333,27 @@ Gebouwd object dat direct of indirect met de bodem is verbonden en bedoeld is om
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_kern_keuze_datatype__punt_lijn_of_vlak" data-md-ref="444b846d-54b6-473b-89eb-ed52363461a8">PuntLijnOfVlak</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -16182,13 +17412,27 @@ Gebouwd object dat direct of indirect met de bodem is verbonden en bedoeld is om
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_overige_constructies_codelijst_type_overige_constructie" data-md-ref="ba81a05e-5c8a-405b-91fa-db3a654bcb36">TypeOverigeConstructie</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -16247,13 +17491,27 @@ Gebouwd object dat direct of indirect met de bodem is verbonden en bedoeld is om
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_overige_constructies_codelijst_subtype_overige_constructie" data-md-ref="bce8e411-dda8-45fc-9cef-f0ffd89c6a05">SubtypeOverigeConstructie</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -16460,13 +17718,27 @@ Gebouwd object dat direct of indirect met de bodem is verbonden en bedoeld is om
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://geonovum.github.io/iso-19107-datatypen/#global_class_ISO191072003Spatialschema_GM_Curve"> GM_Curve</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -16533,12 +17805,20 @@ Gebouwd object dat direct of indirect met de bodem is verbonden en bedoeld is om
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="kardinaliteit">
@@ -16931,12 +18211,20 @@ Een fenomeen in de werkelijkheid dat direct of indirect is geassocieerd met een 
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="kardinaliteit">
@@ -17143,12 +18431,20 @@ Ruimte met een specifieke functie.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="kardinaliteit">
@@ -17232,12 +18528,20 @@ Ruimte met een specifieke functie.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="kardinaliteit">
@@ -17450,13 +18754,27 @@ Natuurlijke of aangelegde transportlijnen of verbindingen met knooppunten waarla
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://geonovum.github.io/iso-19107-datatypen/#global_class_ISO191072003Spatialschema_GM_Curve"> GM_Curve</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -17650,13 +18968,27 @@ Natuurlijke of aangelegde transportlijnen of verbindingen met knooppunten waarla
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://geonovum.github.io/iso-19107-datatypen/#global_class_ISO191072003Spatialschema_GM_Point"> GM_Point</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -17868,13 +19200,27 @@ Een fenomeen in de werkelijkheid dat direct of indirect is geassocieerd met een 
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_transportnetwerk_enumeratie_verbindingsrichting" data-md-ref="a7ee37d5-aaeb-44ce-b738-ed905d741555">Verbindingsrichting</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -17937,12 +19283,20 @@ Een fenomeen in de werkelijkheid dat direct of indirect is geassocieerd met een 
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="kardinaliteit">
@@ -18187,13 +19541,27 @@ Een verwijzing naar een verbinding in een netwerk.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_transportnetwerk_primitief_datatype_lengte" data-md-ref="fb3c9c34-b342-4710-b405-7f271764df57">Lengte</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -18256,13 +19624,27 @@ Een verwijzing naar een verbinding in een netwerk.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_transportnetwerk_primitief_datatype_lengte" data-md-ref="fb3c9c34-b342-4710-b405-7f271764df57">Lengte</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -18321,13 +19703,27 @@ Een verwijzing naar een verbinding in een netwerk.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_transportnetwerk_primitief_datatype_lengte" data-md-ref="fb3c9c34-b342-4710-b405-7f271764df57">Lengte</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -18541,13 +19937,27 @@ Een verwijzing naar een verbinding in een netwerk.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_transportnetwerk_primitief_datatype_lengte" data-md-ref="fb3c9c34-b342-4710-b405-7f271764df57">Lengte</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -18606,13 +20016,27 @@ Een verwijzing naar een verbinding in een netwerk.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_transportnetwerk_primitief_datatype_lengte" data-md-ref="fb3c9c34-b342-4710-b405-7f271764df57">Lengte</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -18975,12 +20399,20 @@ Transportruimte die een begin-, eind- of keuzepunt voor de gebruiker is.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="kardinaliteit">
@@ -19064,12 +20496,20 @@ Transportruimte die een begin-, eind- of keuzepunt voor de gebruiker is.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="kardinaliteit">
@@ -19377,12 +20817,20 @@ Transportruimte die een begin-, eind- of keuzepunt voor de gebruiker is.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="kardinaliteit">
@@ -19466,12 +20914,20 @@ Transportruimte die een begin-, eind- of keuzepunt voor de gebruiker is.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="kardinaliteit">
@@ -19725,13 +21181,27 @@ Transportruimte die een begin-, eind- of keuzepunt voor de gebruiker is.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://geonovum.github.io/iso-19107-datatypen/#global_class_ISO191072003Spatialschema_GM_Surface"> GM_Surface</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -19790,13 +21260,27 @@ Transportruimte die een begin-, eind- of keuzepunt voor de gebruiker is.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_wegennetwerk_codelijst_type_wegknoop" data-md-ref="20672170-23d7-4592-b5de-146dc0a1f8df">TypeWegknoop</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -19863,12 +21347,20 @@ Transportruimte die een begin-, eind- of keuzepunt voor de gebruiker is.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="kardinaliteit">
@@ -19952,12 +21444,20 @@ Transportruimte die een begin-, eind- of keuzepunt voor de gebruiker is.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="kardinaliteit">
@@ -20041,12 +21541,20 @@ Transportruimte die een begin-, eind- of keuzepunt voor de gebruiker is.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="kardinaliteit">
@@ -20273,13 +21781,27 @@ Transportruimte die twee knopen met elkaar verbindt.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_wegennetwerk_enumeratie_rijrichting" data-md-ref="8e5a2b86-241c-446c-b783-334cb347e9a0">Rijrichting</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -20338,13 +21860,27 @@ Transportruimte die twee knopen met elkaar verbindt.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://geonovum.github.io/iso-19107-datatypen/#global_class_ISO191072003Spatialschema_GM_Surface"> GM_Surface</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -20563,13 +22099,27 @@ Transportverbinding ten behoeve van wegverkeer.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_wegennetwerk_codelijst_type_baanverbinding" data-md-ref="d0a3c9c0-f361-4fe5-bcc0-09840ebadc3f">TypeBaanverbinding</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -20632,12 +22182,20 @@ Transportverbinding ten behoeve van wegverkeer.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="kardinaliteit">
@@ -20717,12 +22275,20 @@ Transportverbinding ten behoeve van wegverkeer.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="kardinaliteit">
@@ -20806,12 +22372,20 @@ Transportverbinding ten behoeve van wegverkeer.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="kardinaliteit">
@@ -21053,13 +22627,27 @@ Transportverbinding ten behoeve van wegverkeer.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_wegennetwerk_codelijst_type_strookverbinding" data-md-ref="a98b02a9-e273-432a-86a5-b564e245fbb0">TypeStrookverbinding</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -21122,12 +22710,20 @@ Transportverbinding ten behoeve van wegverkeer.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="kardinaliteit">
@@ -21207,12 +22803,20 @@ Transportverbinding ten behoeve van wegverkeer.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="kardinaliteit">
@@ -21296,12 +22900,20 @@ Transportverbinding ten behoeve van wegverkeer.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="kardinaliteit">
@@ -21567,13 +23179,27 @@ Transportverbinding ten behoeve van wegverkeer.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_wegennetwerk_codelijst_type_wegverbinding" data-md-ref="d71e2bbd-d3b3-4881-a6b5-d6695f2826aa">TypeWegverbinding</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -21632,13 +23258,27 @@ Transportverbinding ten behoeve van wegverkeer.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> CharacterString</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -21701,13 +23341,27 @@ Transportverbinding ten behoeve van wegverkeer.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> Boolean</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -21774,12 +23428,20 @@ Transportverbinding ten behoeve van wegverkeer.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="kardinaliteit">
@@ -21859,12 +23521,20 @@ Transportverbinding ten behoeve van wegverkeer.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="kardinaliteit">
@@ -21944,12 +23614,20 @@ Transportverbinding ten behoeve van wegverkeer.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="kardinaliteit">
@@ -22455,13 +24133,27 @@ Transportruimte die twee knopen met elkaar verbindt.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_spoorwegennetwerk_codelijst_type_spoorverbinding" data-md-ref="4a108992-cc6b-4ee6-af68-ffd011d9490b">TypeSpoorverbinding</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -22524,12 +24216,20 @@ Transportruimte die twee knopen met elkaar verbindt.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="kardinaliteit">
@@ -22609,12 +24309,20 @@ Transportruimte die twee knopen met elkaar verbindt.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="kardinaliteit">
@@ -22821,12 +24529,20 @@ Transportruimte die een begin-, eind- of keuzepunt voor de gebruiker is.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="kardinaliteit">
@@ -22910,12 +24626,20 @@ Transportruimte die een begin-, eind- of keuzepunt voor de gebruiker is.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="kardinaliteit">
@@ -23057,7 +24781,7 @@ Transportruimte die een begin-, eind- of keuzepunt voor de gebruiker is.</td>
 </tr>
 <tr data-md-field="populatie">
 <th>Populatie</th>
-<td>Het betreft hier de functionele vertaling van de bestaande populatie scheiding type muur, hek en raster zoals deze is opgenomen in de basisregistratie grootschalige topografie.</td>
+<td>Het betreft hier de functionele vertaling van de bestaande populatie scheiding van het type muur en hek zoals deze is opgenomen in de basisregistratie grootschalige topografie, en van de IMGeo-plustypen draadraster en faunaraster.</td>
 </tr>
 <tr data-md-field="datumOpname" data-md-detail>
 <th>Datum opname</th>
@@ -23192,13 +24916,27 @@ Ruimte met een specifieke functie.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://geonovum.github.io/iso-19107-datatypen/#global_class_ISO191072003Spatialschema_GM_Curve"> GM_Curve</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -23416,13 +25154,27 @@ Ruimte met een specifieke functie.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://geonovum.github.io/iso-19107-datatypen/#global_class_ISO191072003Spatialschema_GM_Surface"> GM_Surface</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -23481,13 +25233,27 @@ Ruimte met een specifieke functie.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_functionele_ruimten_codelijst_type_complex" data-md-ref="94347575-de9f-42ae-92f1-1afcbf5c4492">TypeComplex</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -23550,13 +25316,27 @@ Ruimte met een specifieke functie.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> CharacterString</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -23766,13 +25546,27 @@ Ruimte met een specifieke functie.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://geonovum.github.io/iso-19107-datatypen/#global_class_ISO191072003Spatialschema_GM_Surface"> GM_Surface</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -23831,13 +25625,27 @@ Ruimte met een specifieke functie.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_functionele_ruimten_codelijst_type_gebruikszone_oppervlaktewater" data-md-ref="cf149dd5-55a5-4a20-a835-5dca10b5a39c">TypeGebruikszoneOppervlaktewater</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -24133,13 +25941,27 @@ Voorziening met een kerende functie.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://geonovum.github.io/iso-19107-datatypen/#global_class_ISO191072003Spatialschema_GM_Curve"> GM_Curve</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -24333,13 +26155,27 @@ Voorziening met een kerende functie.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://geonovum.github.io/iso-19107-datatypen/#global_class_ISO191072003Spatialschema_GM_Surface"> GM_Surface</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -24562,13 +26398,27 @@ Ruimte met een specifieke functie.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://geonovum.github.io/iso-19107-datatypen/#global_class_ISO191072003Spatialschema_GM_Surface"> GM_Surface</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -24627,13 +26477,27 @@ Ruimte met een specifieke functie.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_functionele_ruimten_codelijst_type_luchtvaartzone" data-md-ref="68240e2f-86a8-4874-9b90-0710f2e8ebac">TypeLuchtvaartzone</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -24696,13 +26560,27 @@ Ruimte met een specifieke functie.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> CharacterString</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -24916,13 +26794,27 @@ Ruimte met een specifieke functie.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://geonovum.github.io/iso-19107-datatypen/#global_class_ISO191072003Spatialschema_GM_Surface"> GM_Surface</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -24985,13 +26877,27 @@ Ruimte met een specifieke functie.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> Boolean</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -25213,13 +27119,27 @@ Ruimte met een specifieke functie.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://geonovum.github.io/iso-19107-datatypen/#global_class_ISO191072003Spatialschema_GM_Surface"> GM_Surface</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -25278,13 +27198,27 @@ Ruimte met een specifieke functie.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_functionele_ruimten_codelijst_type_recreatiezone" data-md-ref="b17fbca8-945f-4764-82dd-b7b292af49c6">TypeRecreatiezone</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -25347,13 +27281,27 @@ Ruimte met een specifieke functie.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> CharacterString</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -25563,13 +27511,27 @@ Ruimte met een specifieke functie.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://geonovum.github.io/iso-19107-datatypen/#global_class_ISO191072003Spatialschema_GM_Curve"> GM_Curve</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -25628,13 +27590,27 @@ Ruimte met een specifieke functie.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_functionele_ruimten_codelijst_type_reducering" data-md-ref="b993be52-015f-46ce-968d-a71676c5e8f4">TypeReducering</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -25844,13 +27820,27 @@ Ruimte met een specifieke functie.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://geonovum.github.io/iso-19107-datatypen/#global_class_ISO191072003Spatialschema_GM_Surface"> GM_Surface</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -25909,13 +27899,27 @@ Ruimte met een specifieke functie.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_functionele_ruimten_codelijst_type_spoorzone" data-md-ref="e72c5984-ca9b-4b7a-a0e2-731efa1c0993">TypeSpoorzone</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -26137,13 +28141,27 @@ Ruimte met een specifieke functie.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://geonovum.github.io/iso-19107-datatypen/#global_class_ISO191072003Spatialschema_GM_Surface"> GM_Surface</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -26202,13 +28220,27 @@ Ruimte met een specifieke functie.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_functionele_ruimten_codelijst_type_verkeerskundig_functionele_zone" data-md-ref="106c3678-9f91-4bb0-8256-65a07f6cfb00">TypeVerkeerskundigFunctioneleZone</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -26271,13 +28303,27 @@ Ruimte met een specifieke functie.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> CharacterString</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -26475,13 +28521,27 @@ Ruimte met een specifieke functie.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://geonovum.github.io/iso-19107-datatypen/#global_class_ISO191072003Spatialschema_GM_Surface"> GM_Surface</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -26691,13 +28751,27 @@ Ruimte met een specifieke functie.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://geonovum.github.io/iso-19107-datatypen/#global_class_ISO191072003Spatialschema_GM_Surface"> GM_Surface</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -26756,13 +28830,27 @@ Ruimte met een specifieke functie.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_functionele_ruimten_codelijst_type_wegzone" data-md-ref="7d608589-be3b-4bae-ba34-bedfcaa65fa6">TypeWegzone</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -27508,12 +29596,20 @@ Op basis van wet- of regelgeving afgebakende ruimte die als eenheid geldt van po
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="kardinaliteit">
@@ -27601,12 +29697,20 @@ Op basis van wet- of regelgeving afgebakende ruimte die als eenheid geldt van po
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="kardinaliteit">
@@ -27843,13 +29947,27 @@ Een adresseerbaar object is een object waaraan formeel adressen kunnen en moeten
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://geonovum.github.io/iso-19107-datatypen/#global_class_ISO191072003Spatialschema_GM_Surface"> GM_Surface</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -27912,13 +30030,27 @@ Een adresseerbaar object is een object waaraan formeel adressen kunnen en moeten
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_registratieve_ruimten_codelijst_type_te_plaatsen_object" data-md-ref="680fbd6f-c6ba-4d2a-a6e7-dbe31059972d">TypeTePlaatsenObject</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -27986,7 +30118,7 @@ Een adresseerbaar object is een object waaraan formeel adressen kunnen en moeten
 </tr>
 <tr data-md-field="populatie">
 <th>Populatie</th>
-<td>Buurten zijn op dit moment nog geen onderdeel van een basisregistratie. Wel hebben alle gemeenten (in overleg met het CBS) buurten vastgesteld. Deze zijn landelijk opgenomen in de WBI (wijk- en buurtindeling) die momenteel wordt beheerd door het CBS. Door de opname van buurten in de objectenregistratie ontstaat een formele vastlegging van buurten.</td>
+<td>Buurten zijn op dit moment nog geen onderdeel van een basisregistratie. Wel zijn ze onderdeel van het optionele deel van IMGeo en hebben alle gemeenten (in overleg met het CBS) buurten vastgesteld. Deze zijn landelijk opgenomen in de WBI (wijk- en buurtindeling) die momenteel wordt beheerd door het CBS. Door de opname van buurten in de objectenregistratie ontstaat een formele vastlegging van buurten.</td>
 </tr>
 <tr data-md-field="datumOpname" data-md-detail>
 <th>Datum opname</th>
@@ -28154,13 +30286,27 @@ Op basis van wet- of regelgeving afgebakende ruimte die als eenheid geldt van po
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_kern_keuze_datatype__vlak_of_multi_vlak" data-md-ref="d6a3e545-2e19-49ce-a607-5a5354f9cc52">VlakOfMultiVlak</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -28219,13 +30365,27 @@ Op basis van wet- of regelgeving afgebakende ruimte die als eenheid geldt van po
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> CharacterString</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -28284,13 +30444,27 @@ Op basis van wet- of regelgeving afgebakende ruimte die als eenheid geldt van po
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> CharacterString</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -28357,12 +30531,20 @@ Op basis van wet- of regelgeving afgebakende ruimte die als eenheid geldt van po
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="kardinaliteit">
@@ -28643,13 +30825,27 @@ Op basis van wet- of regelgeving afgebakende ruimte die als eenheid geldt van po
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> Integer</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -28712,13 +30908,27 @@ Op basis van wet- of regelgeving afgebakende ruimte die als eenheid geldt van po
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> CharacterString</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -28781,13 +30991,27 @@ Op basis van wet- of regelgeving afgebakende ruimte die als eenheid geldt van po
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> CharacterString</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -28850,13 +31074,27 @@ Op basis van wet- of regelgeving afgebakende ruimte die als eenheid geldt van po
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> CharacterString</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -28923,12 +31161,20 @@ Op basis van wet- of regelgeving afgebakende ruimte die als eenheid geldt van po
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="kardinaliteit">
@@ -29012,12 +31258,20 @@ Op basis van wet- of regelgeving afgebakende ruimte die als eenheid geldt van po
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="kardinaliteit">
@@ -29277,13 +31531,27 @@ Op basis van wet- of regelgeving afgebakende ruimte die als eenheid geldt van po
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://geonovum.github.io/iso-19107-datatypen/#global_class_ISO191072003Spatialschema_GM_Surface"> GM_Surface</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -29346,13 +31614,27 @@ Op basis van wet- of regelgeving afgebakende ruimte die als eenheid geldt van po
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> CharacterString</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -29419,13 +31701,27 @@ Op basis van wet- of regelgeving afgebakende ruimte die als eenheid geldt van po
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> CharacterString</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -29492,12 +31788,20 @@ Op basis van wet- of regelgeving afgebakende ruimte die als eenheid geldt van po
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="kardinaliteit">
@@ -29745,13 +32049,27 @@ Op basis van wet- of regelgeving afgebakende ruimte die als eenheid geldt van po
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_kern_keuze_datatype__vlak_of_multi_vlak" data-md-ref="d6a3e545-2e19-49ce-a607-5a5354f9cc52">VlakOfMultiVlak</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -29810,13 +32128,27 @@ Op basis van wet- of regelgeving afgebakende ruimte die als eenheid geldt van po
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> CharacterString</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -29875,13 +32207,27 @@ Op basis van wet- of regelgeving afgebakende ruimte die als eenheid geldt van po
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> CharacterString</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -29948,12 +32294,20 @@ Op basis van wet- of regelgeving afgebakende ruimte die als eenheid geldt van po
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="kardinaliteit">
@@ -30201,13 +32555,27 @@ Op basis van wet- of regelgeving afgebakende ruimte die als eenheid geldt van po
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_kern_keuze_datatype__vlak_of_multi_vlak" data-md-ref="d6a3e545-2e19-49ce-a607-5a5354f9cc52">VlakOfMultiVlak</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -30266,13 +32634,27 @@ Op basis van wet- of regelgeving afgebakende ruimte die als eenheid geldt van po
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> CharacterString</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -30331,13 +32713,27 @@ Op basis van wet- of regelgeving afgebakende ruimte die als eenheid geldt van po
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> CharacterString</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -30404,12 +32800,20 @@ Op basis van wet- of regelgeving afgebakende ruimte die als eenheid geldt van po
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="kardinaliteit">
@@ -30497,7 +32901,7 @@ Op basis van wet- of regelgeving afgebakende ruimte die als eenheid geldt van po
 </tr>
 <tr data-md-field="populatie">
 <th>Populatie</th>
-<td>Wijken zijn op dit moment nog geen onderdeel van een basisregistratie. Wel hebben alle gemeenten (in overleg met het CBS) wijken vastgesteld. Deze zijn landelijk opgenomen in de WBI (wijk- en buurtindeling) die momenteel wordt beheerd door het CBS. Door de opname van wijken in de objectenregistratie ontstaat een formele vastlegging van wijken.</td>
+<td>Wijken zijn op dit moment nog geen onderdeel van een basisregistratie. Wel zijn ze onderdeel van het optionele deel van IMGeo en hebben alle gemeenten (in overleg met het CBS) wijken vastgesteld. Deze zijn landelijk opgenomen in de WBI (wijk- en buurtindeling) die momenteel wordt beheerd door het CBS. Door de opname van wijken in de objectenregistratie ontstaat een formele vastlegging van wijken.</td>
 </tr>
 <tr data-md-field="datumOpname" data-md-detail>
 <th>Datum opname</th>
@@ -30665,13 +33069,27 @@ Op basis van wet- of regelgeving afgebakende ruimte die als eenheid geldt van po
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_kern_keuze_datatype__vlak_of_multi_vlak" data-md-ref="d6a3e545-2e19-49ce-a607-5a5354f9cc52">VlakOfMultiVlak</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -30730,13 +33148,27 @@ Op basis van wet- of regelgeving afgebakende ruimte die als eenheid geldt van po
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> CharacterString</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -30795,13 +33227,27 @@ Op basis van wet- of regelgeving afgebakende ruimte die als eenheid geldt van po
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> CharacterString</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -30868,12 +33314,20 @@ Op basis van wet- of regelgeving afgebakende ruimte die als eenheid geldt van po
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="kardinaliteit">
@@ -31129,13 +33583,27 @@ Op basis van wet- of regelgeving afgebakende ruimte die als eenheid geldt van po
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_kern_keuze_datatype__vlak_of_multi_vlak" data-md-ref="d6a3e545-2e19-49ce-a607-5a5354f9cc52">VlakOfMultiVlak</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -31198,13 +33666,27 @@ Op basis van wet- of regelgeving afgebakende ruimte die als eenheid geldt van po
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> CharacterString</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -31271,13 +33753,27 @@ Op basis van wet- of regelgeving afgebakende ruimte die als eenheid geldt van po
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> CharacterString</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -31344,12 +33840,20 @@ Op basis van wet- of regelgeving afgebakende ruimte die als eenheid geldt van po
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="kardinaliteit">
@@ -31643,13 +34147,27 @@ Ruimte die bekendstaat onder een vanuit de historie of het gebruik bekende benam
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_kern_keuze_datatype__vlak_of_multi_vlak" data-md-ref="d6a3e545-2e19-49ce-a607-5a5354f9cc52">VlakOfMultiVlak</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -31708,13 +34226,27 @@ Ruimte die bekendstaat onder een vanuit de historie of het gebruik bekende benam
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_geografische_ruimten_codelijst_type_bebouwingskern" data-md-ref="6fc4d99e-f534-4ef8-bc22-28e0202cc0b0">TypeBebouwingskern</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -31777,12 +34309,20 @@ Ruimte die bekendstaat onder een vanuit de historie of het gebruik bekende benam
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="kardinaliteit">
@@ -32017,13 +34557,27 @@ Ruimte die bekendstaat onder een vanuit de historie of het gebruik bekende benam
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://geonovum.github.io/iso-19107-datatypen/#global_class_ISO191072003Spatialschema_GM_Surface"> GM_Surface</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -32082,13 +34636,27 @@ Ruimte die bekendstaat onder een vanuit de historie of het gebruik bekende benam
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_geografische_ruimten_codelijst_type_landschappelijk_gebied" data-md-ref="ee6458e5-5437-4fed-9c21-339501c10bb2">TypeLandschappelijkGebied</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -32396,13 +34964,27 @@ Geografische ruimte die een hoogteverschil in het landschap aanduidt.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://geonovum.github.io/iso-19107-datatypen/#global_class_ISO191072003Spatialschema_GM_Surface"> GM_Surface</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -32461,13 +35043,27 @@ Geografische ruimte die een hoogteverschil in het landschap aanduidt.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_geografische_ruimten_codelijst_type_overige_reliefzone" data-md-ref="78b43aef-6f46-488e-ae7a-8dc1df634d5e">TypeOverigeReliefzone</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -32661,13 +35257,27 @@ Geografische ruimte die een hoogteverschil in het landschap aanduidt.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://geonovum.github.io/iso-19107-datatypen/#global_class_ISO191072003Spatialschema_GM_Curve"> GM_Curve</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -32862,13 +35472,27 @@ Ruimte die bekendstaat onder een vanuit de historie of het gebruik bekende benam
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Ja</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://geonovum.github.io/iso-19107-datatypen/#global_class_ISO191072003Spatialschema_GM_Surface"> GM_Surface</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -33365,13 +35989,27 @@ Een organisatie is een actor in de vorm van een sociaal of legaal samenwerkingsv
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Nee</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Nee</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Nee</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> CharacterString</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -33430,13 +36068,27 @@ Een organisatie is een actor in de vorm van een sociaal of legaal samenwerkingsv
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Nee</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Nee</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Nee</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> CharacterString</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -33499,13 +36151,27 @@ Een organisatie is een actor in de vorm van een sociaal of legaal samenwerkingsv
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Nee</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Nee</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Nee</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> CharacterString</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -33640,13 +36306,27 @@ Unieke identificatiecode van een informatieobject binnen de context van een regi
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Nee</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Nee</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Nee</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> CharacterString</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -33845,13 +36525,27 @@ Een bronentiteit is een entiteit waaraan een ander object ter herleiden is.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Nee</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Nee</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Nee</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> CharacterString</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -33910,13 +36604,27 @@ Een bronentiteit is een entiteit waaraan een ander object ter herleiden is.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Nee</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Nee</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Nee</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> Date</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -34164,13 +36872,27 @@ Een verantwoordelijke partij is een actor die verantwoordelijk is voor het objec
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Nee</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Nee</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Nee</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> CharacterString</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -34237,13 +36959,27 @@ Een verantwoordelijke partij is een actor die verantwoordelijk is voor het objec
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Nee</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Nee</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Nee</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_imibro_logisch_domein_registratiegegevens_enumeratie_status_registratie" data-md-ref="8cddb096-c961-4b5b-b9f3-75d29fd1dc2a">StatusRegistratie</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -34311,13 +37047,27 @@ Een verantwoordelijke partij is een actor die verantwoordelijk is voor het objec
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Nee</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Nee</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Nee</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> Date</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -34385,13 +37135,27 @@ Een verantwoordelijke partij is een actor die verantwoordelijk is voor het objec
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Nee</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Nee</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Nee</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> Date</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -34459,13 +37223,27 @@ Een verantwoordelijke partij is een actor die verantwoordelijk is voor het objec
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Nee</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Nee</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Nee</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> DateTime</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -34533,13 +37311,27 @@ Een verantwoordelijke partij is een actor die verantwoordelijk is voor het objec
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Nee</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Nee</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Nee</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> DateTime</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -34602,13 +37394,27 @@ Een verantwoordelijke partij is een actor die verantwoordelijk is voor het objec
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Nee</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Nee</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Nee</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> Boolean</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -34671,12 +37477,20 @@ Een verantwoordelijke partij is een actor die verantwoordelijk is voor het objec
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Nee</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Nee</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Nee</td>
 </tr>
 <tr data-md-field="kardinaliteit">
@@ -34756,12 +37570,20 @@ Een verantwoordelijke partij is een actor die verantwoordelijk is voor het objec
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Nee</td>
+</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
-<th>heeft tijdlijn geldigheid</th>
+<th>Heeft tijdlijn geldigheid</th>
 <td>Nee</td>
 </tr>
 <tr data-md-field="heeftTijdlijnRegistratie">
-<th>heeft tijdlijn registratie</th>
+<th>Heeft tijdlijn registratie</th>
 <td>Nee</td>
 </tr>
 <tr data-md-field="kardinaliteit">

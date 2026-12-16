@@ -38,17 +38,17 @@
       <path d="M308 1147.5L 308,1127.5Q 308,1122.5 303,1122.5L 165,1122.5Q 160,1122.5 160,1117.5L160 1009.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
     </a>
   </g>
-  <g data-md-element="ddc6c4bd-ef14-435a-b514-63951460333e">
-    <a href="#informatiemodel_imibro_logisch_domein_spoorwegennetwerk_objecttype_spoorverbinding_relatiesoort_eindknoop">
-      <title>⁨«Relatiesoort» eindknoop⁩ (⁨Spoorverbinding⁩ → ⁨Spoorwegknoop⁩)</title>
+  <g data-md-element="025483d0-f89c-4eca-a9ef-a95d4f8c9d99">
+    <a href="#informatiemodel_imibro_logisch_domein_spoorwegennetwerk_objecttype_spoorverbinding_relatiesoort_startknoop">
+      <title>⁨«Relatiesoort» startknoop⁩ (⁨Spoorverbinding⁩ → ⁨Spoorwegknoop⁩)</title>
       <desc>⁨Spoorverbinding⁩: ⁨0..*⁩; ⁨Spoorwegknoop⁩: ⁨0..1⁩</desc>
       <path d="M378 1001.5L 378,1036.5Q 378,1041.5 373,1041.5L 324,1041.5Q 319,1041.5 319,1046.5L 319,1102.5Q 319,1107.5 324,1107.5L 344,1107.5Q 349,1107.5 349,1112.5L349 1147.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-16283f31-3076-3504-91dc-51ae12217d79-triangle-filled)"/>
       <path d="M378 1001.5L 378,1036.5Q 378,1041.5 373,1041.5L 324,1041.5Q 319,1041.5 319,1046.5L 319,1102.5Q 319,1107.5 324,1107.5L 344,1107.5Q 349,1107.5 349,1112.5L349 1147.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
     </a>
   </g>
-  <g data-md-element="025483d0-f89c-4eca-a9ef-a95d4f8c9d99">
-    <a href="#informatiemodel_imibro_logisch_domein_spoorwegennetwerk_objecttype_spoorverbinding_relatiesoort_startknoop">
-      <title>⁨«Relatiesoort» startknoop⁩ (⁨Spoorverbinding⁩ → ⁨Spoorwegknoop⁩)</title>
+  <g data-md-element="ddc6c4bd-ef14-435a-b514-63951460333e">
+    <a href="#informatiemodel_imibro_logisch_domein_spoorwegennetwerk_objecttype_spoorverbinding_relatiesoort_eindknoop">
+      <title>⁨«Relatiesoort» eindknoop⁩ (⁨Spoorverbinding⁩ → ⁨Spoorwegknoop⁩)</title>
       <desc>⁨Spoorverbinding⁩: ⁨0..*⁩; ⁨Spoorwegknoop⁩: ⁨0..1⁩</desc>
       <path d="M456 1001.5L 456,1036.5Q 456,1041.5 451,1041.5L 421,1041.5Q 416,1041.5 416,1046.5L416 1147.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-16283f31-3076-3504-91dc-51ae12217d79-triangle-filled)"/>
       <path d="M456 1001.5L 456,1036.5Q 456,1041.5 451,1041.5L 421,1041.5Q 416,1041.5 416,1046.5L416 1147.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
@@ -120,13 +120,13 @@
       </g>
     </a>
   </g>
-  <g data-md-element="ddc6c4bd-ef14-435a-b514-63951460333e">
-    <a href="#informatiemodel_imibro_logisch_domein_spoorwegennetwerk_objecttype_spoorverbinding_relatiesoort_eindknoop">
-      <title>⁨«Relatiesoort» eindknoop⁩ (⁨Spoorverbinding⁩ → ⁨Spoorwegknoop⁩)</title>
+  <g data-md-element="025483d0-f89c-4eca-a9ef-a95d4f8c9d99">
+    <a href="#informatiemodel_imibro_logisch_domein_spoorwegennetwerk_objecttype_spoorverbinding_relatiesoort_startknoop">
+      <title>⁨«Relatiesoort» startknoop⁩ (⁨Spoorverbinding⁩ → ⁨Spoorwegknoop⁩)</title>
       <g>
         <rect x="280" y="1051.5" width="77.2" height="36.38" fill="#ffffff"/>
         <text x="282" y="1064.5" font-size="10.8" fill="#000000" textLength="73.2" lengthAdjust="spacingAndGlyphs">«Relatiesoort»</text>
-        <text x="291.72" y="1080.69" font-size="10.8" fill="#000000" textLength="53.77" lengthAdjust="spacingAndGlyphs">eindknoop</text>
+        <text x="291.11" y="1080.69" font-size="10.8" fill="#000000" textLength="54.98" lengthAdjust="spacingAndGlyphs">startknoop</text>
       </g>
       <g>
         <text x="350" y="1013.5" font-size="10.8" fill="#000000" textLength="18.17" lengthAdjust="spacingAndGlyphs">0..*</text>
@@ -136,13 +136,13 @@
       </g>
     </a>
   </g>
-  <g data-md-element="025483d0-f89c-4eca-a9ef-a95d4f8c9d99">
-    <a href="#informatiemodel_imibro_logisch_domein_spoorwegennetwerk_objecttype_spoorverbinding_relatiesoort_startknoop">
-      <title>⁨«Relatiesoort» startknoop⁩ (⁨Spoorverbinding⁩ → ⁨Spoorwegknoop⁩)</title>
+  <g data-md-element="ddc6c4bd-ef14-435a-b514-63951460333e">
+    <a href="#informatiemodel_imibro_logisch_domein_spoorwegennetwerk_objecttype_spoorverbinding_relatiesoort_eindknoop">
+      <title>⁨«Relatiesoort» eindknoop⁩ (⁨Spoorverbinding⁩ → ⁨Spoorwegknoop⁩)</title>
       <g>
         <rect x="377" y="1051.5" width="77.2" height="36.38" fill="#ffffff"/>
         <text x="379" y="1064.5" font-size="10.8" fill="#000000" textLength="73.2" lengthAdjust="spacingAndGlyphs">«Relatiesoort»</text>
-        <text x="388.11" y="1080.69" font-size="10.8" fill="#000000" textLength="54.98" lengthAdjust="spacingAndGlyphs">startknoop</text>
+        <text x="388.72" y="1080.69" font-size="10.8" fill="#000000" textLength="53.77" lengthAdjust="spacingAndGlyphs">eindknoop</text>
       </g>
       <g>
         <text x="427.75" y="1013.5" font-size="10.8" fill="#000000" textLength="18.17" lengthAdjust="spacingAndGlyphs">0..*</text>

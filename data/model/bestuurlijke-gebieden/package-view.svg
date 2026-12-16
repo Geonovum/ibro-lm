@@ -18,12 +18,12 @@
       <path d="M493 445.5L493 312.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
     </a>
   </g>
-  <g data-md-element="bf961be4-dda3-4559-9ebf-bc2baebda29f">
-    <a href="#informatiemodel_imibro_logisch_domein_registratieve_ruimten_objecttype_wijk_relatiesoort_ligt_in">
-      <title>⁨«Relatiesoort» ligtIn⁩ (⁨Wijk⁩ → ⁨Gemeentegebied⁩)</title>
-      <desc>⁨Wijk⁩: ⁨1..*⁩; ⁨Gemeentegebied⁩: ⁨1 «Relatierol doel»⁩</desc>
-      <path d="M826 445.5L 826,357.5Q 826,352.5 821,352.5L 629,352.5Q 624,352.5 624,347.5L624 312.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-e9998b4a-7210-3f7f-ac14-50e851f83796-triangle-filled)"/>
-      <path d="M826 445.5L 826,357.5Q 826,352.5 821,352.5L 629,352.5Q 624,352.5 624,347.5L624 312.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+  <g data-md-element="d72dba94-51e7-4a50-800f-412f9a81c0d9">
+    <a href="#informatiemodel_imibro_logisch_domein_geografische_ruimten_objecttype_bebouwingskern_relatiesoort_ligt_in">
+      <title>⁨«Relatiesoort» ligtIn⁩ (⁨Bebouwingskern⁩ → ⁨Gemeentegebied⁩)</title>
+      <desc>⁨Bebouwingskern⁩: ⁨0..*⁩; ⁨Gemeentegebied⁩: ⁨1 «Relatierol doel»⁩</desc>
+      <path d="M826 455.5L 826,357.5Q 826,352.5 821,352.5L 629,352.5Q 624,352.5 624,347.5L624 312.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-e9998b4a-7210-3f7f-ac14-50e851f83796-triangle-filled)"/>
+      <path d="M826 455.5L 826,357.5Q 826,352.5 821,352.5L 629,352.5Q 624,352.5 624,347.5L624 312.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
     </a>
   </g>
   <g data-md-element="bb2a5d3e-2693-4894-a26e-bebacfccb418">
@@ -33,12 +33,12 @@
       <path d="M493 263.5L493 158.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
     </a>
   </g>
-  <g data-md-element="d72dba94-51e7-4a50-800f-412f9a81c0d9">
-    <a href="#informatiemodel_imibro_logisch_domein_geografische_ruimten_objecttype_bebouwingskern_relatiesoort_ligt_in">
-      <title>⁨«Relatiesoort» ligtIn⁩ (⁨Bebouwingskern⁩ → ⁨Gemeentegebied⁩)</title>
-      <desc>⁨Bebouwingskern⁩: ⁨0..*⁩; ⁨Gemeentegebied⁩: ⁨1 «Relatierol doel»⁩</desc>
-      <path d="M160 455.5L 160,357.5Q 160,352.5 165,352.5L 357,352.5Q 362,352.5 362,347.5L362 312.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-e9998b4a-7210-3f7f-ac14-50e851f83796-triangle-filled)"/>
-      <path d="M160 455.5L 160,357.5Q 160,352.5 165,352.5L 357,352.5Q 362,352.5 362,347.5L362 312.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+  <g data-md-element="bf961be4-dda3-4559-9ebf-bc2baebda29f">
+    <a href="#informatiemodel_imibro_logisch_domein_registratieve_ruimten_objecttype_wijk_relatiesoort_ligt_in">
+      <title>⁨«Relatiesoort» ligtIn⁩ (⁨Wijk⁩ → ⁨Gemeentegebied⁩)</title>
+      <desc>⁨Wijk⁩: ⁨1..*⁩; ⁨Gemeentegebied⁩: ⁨1 «Relatierol doel»⁩</desc>
+      <path d="M160 445.5L 160,357.5Q 160,352.5 165,352.5L 357,352.5Q 362,352.5 362,347.5L362 312.5" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-e9998b4a-7210-3f7f-ac14-50e851f83796-triangle-filled)"/>
+      <path d="M160 445.5L 160,357.5Q 160,352.5 165,352.5L 357,352.5Q 362,352.5 362,347.5L362 312.5" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
     </a>
   </g>
   <g data-md-element="fc630047-c597-4642-a664-8413fadfd914">
@@ -60,9 +60,9 @@
       </g>
     </a>
   </g>
-  <g data-md-element="bf961be4-dda3-4559-9ebf-bc2baebda29f">
-    <a href="#informatiemodel_imibro_logisch_domein_registratieve_ruimten_objecttype_wijk_relatiesoort_ligt_in">
-      <title>⁨«Relatiesoort» ligtIn⁩ (⁨Wijk⁩ → ⁨Gemeentegebied⁩)</title>
+  <g data-md-element="d72dba94-51e7-4a50-800f-412f9a81c0d9">
+    <a href="#informatiemodel_imibro_logisch_domein_geografische_ruimten_objecttype_bebouwingskern_relatiesoort_ligt_in">
+      <title>⁨«Relatiesoort» ligtIn⁩ (⁨Bebouwingskern⁩ → ⁨Gemeentegebied⁩)</title>
       <g>
         <rect x="787.5" y="362" width="77.2" height="36.38" fill="#ffffff"/>
         <text x="789.5" y="375" font-size="10.8" fill="#000000" textLength="73.2" lengthAdjust="spacingAndGlyphs">«Relatiesoort»</text>
@@ -72,7 +72,7 @@
         <text x="633.66" y="324" font-size="10.8" fill="#000000" textLength="84.8" lengthAdjust="spacingAndGlyphs">«Relatierol doel»</text>
       </g>
       <g>
-        <text x="836" y="439.5" font-size="10.8" fill="#000000" textLength="16.03" lengthAdjust="spacingAndGlyphs">1..*</text>
+        <text x="836" y="449.5" font-size="10.8" fill="#000000" textLength="18.17" lengthAdjust="spacingAndGlyphs">0..*</text>
       </g>
       <g>
         <text x="609.66" y="324" font-size="10.8" fill="#000000" textLength="4.41" lengthAdjust="spacingAndGlyphs">1</text>
@@ -88,9 +88,9 @@
       </g>
     </a>
   </g>
-  <g data-md-element="d72dba94-51e7-4a50-800f-412f9a81c0d9">
-    <a href="#informatiemodel_imibro_logisch_domein_geografische_ruimten_objecttype_bebouwingskern_relatiesoort_ligt_in">
-      <title>⁨«Relatiesoort» ligtIn⁩ (⁨Bebouwingskern⁩ → ⁨Gemeentegebied⁩)</title>
+  <g data-md-element="bf961be4-dda3-4559-9ebf-bc2baebda29f">
+    <a href="#informatiemodel_imibro_logisch_domein_registratieve_ruimten_objecttype_wijk_relatiesoort_ligt_in">
+      <title>⁨«Relatiesoort» ligtIn⁩ (⁨Wijk⁩ → ⁨Gemeentegebied⁩)</title>
       <g>
         <rect x="121.5" y="362" width="77.2" height="36.38" fill="#ffffff"/>
         <text x="123.5" y="375" font-size="10.8" fill="#000000" textLength="73.2" lengthAdjust="spacingAndGlyphs">«Relatiesoort»</text>
@@ -100,7 +100,7 @@
         <text x="372.33" y="324" font-size="10.8" fill="#000000" textLength="84.8" lengthAdjust="spacingAndGlyphs">«Relatierol doel»</text>
       </g>
       <g>
-        <text x="170" y="449.5" font-size="10.8" fill="#000000" textLength="18.17" lengthAdjust="spacingAndGlyphs">0..*</text>
+        <text x="170" y="439.5" font-size="10.8" fill="#000000" textLength="16.03" lengthAdjust="spacingAndGlyphs">1..*</text>
       </g>
       <g>
         <text x="348.33" y="324" font-size="10.8" fill="#000000" textLength="4.41" lengthAdjust="spacingAndGlyphs">1</text>
@@ -117,32 +117,40 @@
       <text x="419.19" y="301" font-size="18" font-weight="500" fill="#ffffff" textLength="147.61" lengthAdjust="spacingAndGlyphs">Gemeentegebied</text>
     </a>
   </g>
-  <g data-md-element="0a3529e9-b423-4010-8f8c-d2ee660534e1">
-    <a href="#informatiemodel_imibro_logisch_domein_geografische_ruimten_objecttype_bebouwingskern">
-      <title>Bebouwingskern</title>
-      <rect x="20" y="455.5" width="280" height="138" rx="2" fill="#f5f7fd"/>
-      <rect x="20.5" y="456" width="279" height="137" rx="1.5" fill="none" stroke="#66718b" stroke-width="1"/>
-      <rect x="21" y="456.5" width="278" height="63.5" fill="#66718b"/>
-      <line x1="21" y1="519.5" x2="299" y2="519.5" stroke="#66718b" stroke-width="1"/>
-      <text x="123.05" y="472.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
-      <text x="87.69" y="493.5" font-size="18" font-weight="500" fill="#ffffff" textLength="144.61" lengthAdjust="spacingAndGlyphs">Bebouwingskern</text>
-      <text x="80.95" y="511" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="158.08" lengthAdjust="spacingAndGlyphs">(from Geografische ruimten)</text>
-      <text x="29" y="540" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+  <g data-md-element="8c1facee-017d-4972-828b-828a738c67b5">
+    <a href="#informatiemodel_imibro_logisch_domein_registratieve_ruimten_objecttype_wijk">
+      <title>Wijk</title>
+      <rect x="20" y="445.5" width="280" height="158" rx="2" fill="#f5f7fd"/>
+      <rect x="20.5" y="446" width="279" height="157" rx="1.5" fill="none" stroke="#66718b" stroke-width="1"/>
+      <rect x="21" y="446.5" width="278" height="63.5" fill="#66718b"/>
+      <line x1="21" y1="509.5" x2="299" y2="509.5" stroke="#66718b" stroke-width="1"/>
+      <text x="123.05" y="462.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="141.41" y="483.5" font-size="18" font-weight="500" fill="#ffffff" textLength="37.19" lengthAdjust="spacingAndGlyphs">Wijk</text>
+      <text x="82.64" y="501" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="154.7" lengthAdjust="spacingAndGlyphs">(from Registratieve ruimten)</text>
+      <text x="29" y="530" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
     </a>
-    <g data-md-element="6931b073-1dc6-4f0e-87cb-84536d93202e">
-      <a href="#informatiemodel_imibro_logisch_domein_geografische_ruimten_objecttype_bebouwingskern_attribuutsoort_geometrie">
+    <g data-md-element="decd97a7-f483-4238-830f-39e3bba381b2">
+      <a href="#informatiemodel_imibro_logisch_domein_registratieve_ruimten_objecttype_wijk_attribuutsoort_geometrie">
         <title>geometrie</title>
-        <text x="29" y="559" font-size="14" font-weight="600" fill="#000000" textLength="68.98" lengthAdjust="spacingAndGlyphs">geometrie</text>
-        <text x="97.98" y="559" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
-        <text x="106.45" y="559" font-size="14" fill="#000000" textLength="105.58" lengthAdjust="spacingAndGlyphs">VlakOfMultiVlak</text>
+        <text x="29" y="549" font-size="14" font-weight="600" fill="#000000" textLength="68.98" lengthAdjust="spacingAndGlyphs">geometrie</text>
+        <text x="97.98" y="549" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="106.45" y="549" font-size="14" fill="#000000" textLength="105.58" lengthAdjust="spacingAndGlyphs">VlakOfMultiVlak</text>
       </a>
     </g>
-    <g data-md-element="43bea7fe-a3f9-48e8-9e23-108656780217">
-      <a href="#informatiemodel_imibro_logisch_domein_geografische_ruimten_objecttype_bebouwingskern_attribuutsoort_type">
-        <title>type</title>
-        <text x="29" y="579" font-size="14" font-weight="600" fill="#000000" textLength="30.5" lengthAdjust="spacingAndGlyphs">type</text>
-        <text x="59.5" y="579" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
-        <text x="67.97" y="579" font-size="14" fill="#000000" textLength="143.72" lengthAdjust="spacingAndGlyphs">TypeBebouwingskern</text>
+    <g data-md-element="e4041d46-adcd-444f-82b1-9e94e59f6448">
+      <a href="#informatiemodel_imibro_logisch_domein_registratieve_ruimten_objecttype_wijk_attribuutsoort_wijkcode">
+        <title>wijkcode</title>
+        <text x="29" y="569" font-size="14" font-weight="600" fill="#000000" textLength="60.44" lengthAdjust="spacingAndGlyphs">wijkcode</text>
+        <text x="89.44" y="569" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="97.91" y="569" font-size="14" fill="#000000" textLength="104.59" lengthAdjust="spacingAndGlyphs">CharacterString</text>
+      </a>
+    </g>
+    <g data-md-element="181b4847-c03b-41b0-9b7e-c6347da3f0af">
+      <a href="#informatiemodel_imibro_logisch_domein_registratieve_ruimten_objecttype_wijk_attribuutsoort_wijknaam">
+        <title>wijknaam</title>
+        <text x="29" y="589" font-size="14" font-weight="600" fill="#000000" textLength="64.31" lengthAdjust="spacingAndGlyphs">wijknaam</text>
+        <text x="93.31" y="589" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="101.78" y="589" font-size="14" fill="#000000" textLength="104.59" lengthAdjust="spacingAndGlyphs">CharacterString</text>
       </a>
     </g>
   </g>
@@ -177,40 +185,32 @@
       </a>
     </g>
   </g>
-  <g data-md-element="8c1facee-017d-4972-828b-828a738c67b5">
-    <a href="#informatiemodel_imibro_logisch_domein_registratieve_ruimten_objecttype_wijk">
-      <title>Wijk</title>
-      <rect x="686" y="445.5" width="280" height="158" rx="2" fill="#f5f7fd"/>
-      <rect x="686.5" y="446" width="279" height="157" rx="1.5" fill="none" stroke="#66718b" stroke-width="1"/>
-      <rect x="687" y="446.5" width="278" height="63.5" fill="#66718b"/>
-      <line x1="687" y1="509.5" x2="965" y2="509.5" stroke="#66718b" stroke-width="1"/>
-      <text x="789.05" y="462.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
-      <text x="807.41" y="483.5" font-size="18" font-weight="500" fill="#ffffff" textLength="37.19" lengthAdjust="spacingAndGlyphs">Wijk</text>
-      <text x="748.64" y="501" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="154.7" lengthAdjust="spacingAndGlyphs">(from Registratieve ruimten)</text>
-      <text x="695" y="530" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+  <g data-md-element="0a3529e9-b423-4010-8f8c-d2ee660534e1">
+    <a href="#informatiemodel_imibro_logisch_domein_geografische_ruimten_objecttype_bebouwingskern">
+      <title>Bebouwingskern</title>
+      <rect x="686" y="455.5" width="280" height="138" rx="2" fill="#f5f7fd"/>
+      <rect x="686.5" y="456" width="279" height="137" rx="1.5" fill="none" stroke="#66718b" stroke-width="1"/>
+      <rect x="687" y="456.5" width="278" height="63.5" fill="#66718b"/>
+      <line x1="687" y1="519.5" x2="965" y2="519.5" stroke="#66718b" stroke-width="1"/>
+      <text x="789.05" y="472.5" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="753.69" y="493.5" font-size="18" font-weight="500" fill="#ffffff" textLength="144.61" lengthAdjust="spacingAndGlyphs">Bebouwingskern</text>
+      <text x="746.95" y="511" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="158.08" lengthAdjust="spacingAndGlyphs">(from Geografische ruimten)</text>
+      <text x="695" y="540" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
     </a>
-    <g data-md-element="decd97a7-f483-4238-830f-39e3bba381b2">
-      <a href="#informatiemodel_imibro_logisch_domein_registratieve_ruimten_objecttype_wijk_attribuutsoort_geometrie">
+    <g data-md-element="6931b073-1dc6-4f0e-87cb-84536d93202e">
+      <a href="#informatiemodel_imibro_logisch_domein_geografische_ruimten_objecttype_bebouwingskern_attribuutsoort_geometrie">
         <title>geometrie</title>
-        <text x="695" y="549" font-size="14" font-weight="600" fill="#000000" textLength="68.98" lengthAdjust="spacingAndGlyphs">geometrie</text>
-        <text x="763.98" y="549" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
-        <text x="772.45" y="549" font-size="14" fill="#000000" textLength="105.58" lengthAdjust="spacingAndGlyphs">VlakOfMultiVlak</text>
+        <text x="695" y="559" font-size="14" font-weight="600" fill="#000000" textLength="68.98" lengthAdjust="spacingAndGlyphs">geometrie</text>
+        <text x="763.98" y="559" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="772.45" y="559" font-size="14" fill="#000000" textLength="105.58" lengthAdjust="spacingAndGlyphs">VlakOfMultiVlak</text>
       </a>
     </g>
-    <g data-md-element="e4041d46-adcd-444f-82b1-9e94e59f6448">
-      <a href="#informatiemodel_imibro_logisch_domein_registratieve_ruimten_objecttype_wijk_attribuutsoort_wijkcode">
-        <title>wijkcode</title>
-        <text x="695" y="569" font-size="14" font-weight="600" fill="#000000" textLength="60.44" lengthAdjust="spacingAndGlyphs">wijkcode</text>
-        <text x="755.44" y="569" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
-        <text x="763.91" y="569" font-size="14" fill="#000000" textLength="104.59" lengthAdjust="spacingAndGlyphs">CharacterString</text>
-      </a>
-    </g>
-    <g data-md-element="181b4847-c03b-41b0-9b7e-c6347da3f0af">
-      <a href="#informatiemodel_imibro_logisch_domein_registratieve_ruimten_objecttype_wijk_attribuutsoort_wijknaam">
-        <title>wijknaam</title>
-        <text x="695" y="589" font-size="14" font-weight="600" fill="#000000" textLength="64.31" lengthAdjust="spacingAndGlyphs">wijknaam</text>
-        <text x="759.31" y="589" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
-        <text x="767.78" y="589" font-size="14" fill="#000000" textLength="104.59" lengthAdjust="spacingAndGlyphs">CharacterString</text>
+    <g data-md-element="43bea7fe-a3f9-48e8-9e23-108656780217">
+      <a href="#informatiemodel_imibro_logisch_domein_geografische_ruimten_objecttype_bebouwingskern_attribuutsoort_type">
+        <title>type</title>
+        <text x="695" y="579" font-size="14" font-weight="600" fill="#000000" textLength="30.5" lengthAdjust="spacingAndGlyphs">type</text>
+        <text x="725.5" y="579" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="733.97" y="579" font-size="14" fill="#000000" textLength="143.72" lengthAdjust="spacingAndGlyphs">TypeBebouwingskern</text>
       </a>
     </g>
   </g>
