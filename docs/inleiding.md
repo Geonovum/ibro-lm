@@ -15,7 +15,7 @@ Het informatiemodel voor de IBRO wordt ontwikkeld als onderdeel van een proeftui
 Onderdeel van het informatiemodel zijn: 
 - een [begrippenkader](https://definities.geostandaarden.nl/ibro/) (MIM niveau 1)
 - een [conceptueel informatiemodel IBRO](https://docs.geostandaarden.nl/ibro/ibro-cm/) (MIM niveau 2)
-- een logisch informatiemodel, beschreven in dit document (MIM niveau 3)
+- een logisch gegevensmodel, beschreven in dit document (MIM niveau 3)
 - technische implementatiebestanden (MIM niveau 4)
 
 ## Logisch gegevensmodel
@@ -24,4 +24,4 @@ Dit document bevat een beschrijving van het logisch gegevensmodel. Het gegevensm
 
 Het conceptueel informatiemodel beschrijft het informatiedomein waar de IBRO over gaat. Het geeft een overzicht van de objecten, hun onderlinge relaties en de attributen die aan deze objecten zijn gekoppeld. Het informatiemodel is een abstracte weergave van de werkelijkheid en legt de basis voor  het logisch gegevensmodel, dat in dit document beschreven wordt. Het logisch gegevensmodel kan direct in een database of applicatie worden geïmplementeerd en de bijbehorende technische standaarden (MIM niveau 4) kunnen eruit worden gegenereerd.
 
-In het logisch gegevensmodel worden er keuzes gemaakt ten behoeve van de implementatie. Zo kan er besloten worden om bepaalde onderdelen van het informatiemodel niet te implementeren, of om onderdelen van het informatiemodel op een andere manier te implementeren. Dit kan bijvoorbeeld het geval zijn als er geen behoefte is aan bepaalde functionaliteit, of als er technische beperkingen zijn.
+In het logisch gegevensmodel worden er keuzes gemaakt ten behoeve van de implementatie. Zo kan er besloten worden om bepaalde onderdelen van het conceptueel informatiemodel niet te implementeren in het logisch gegevensmodel, of om onderdelen van het conceptueel informatiemodel op een andere manier te implementeren. Dit kan bijvoorbeeld het geval zijn als er geen behoefte is aan bepaalde functionaliteit, als er geen onderscheid in eigenschappen is, of als er technische beperkingen zijn.
