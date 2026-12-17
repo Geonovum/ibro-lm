@@ -69,8 +69,6 @@ Het conceptueel informatiemodel IBRO legt slechts generiek vast dat objecttypen 
 | Vlak         | `GM_Surface`                | `GM_MultiSurface`           |
 | Volume       | `GM_Solid`                  | `GM_MultiSolid`             |
 
-Hierbij geldt dat net zoals in CityGML alleen lineaire interpolatie is toegestaan; bogen zijn niet toegestaan.
-
 Voor bepaalde objecttypen kunnen meerdere geometrische representaties (zoals verschillende levels of detail, of voor verschillende doeleinden) worden opgenomen.
 
 Voor netwerken gelden aanvullende eisen aan de geometrie, zoals het vereiste dat het netwerk binnen de contouren van de bijbehorende reële objecten ligt.
